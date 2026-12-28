@@ -1,0 +1,150 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "2c8f719e450e8129b02c25bdb919bc08b007df39873343a8777ba01e1da0d8ca",
+    "lake-manifest.json": "165858eb9e17de03e67e48574fa6a8622f351e2e49219d1cb4550d98d12fb75f",
+    "lakefile.toml": "a8ba4980220a342cf30829bad62929370556e372e59b00d3c1955f076224d226",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "5f0d326d254206c96ef1909dd6f4a79165e36a9807a403f6cb914d056506e8df",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.bennettUpsilon",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.bipartite_square_bound",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+        "details": [
+          "Real.log",
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "NoK1616DiophantineGraphs.large_common_neighbours",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "NoK1616DiophantineGraphs.bipartite_square_bound": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32) (n : ℤ) (_ : n ≠ 0) (A : Finset ℕ) (B : Finset ℕ) (_ : A.Nonempty) (_ : B.Nonempty) (_ : ∀ x ∈ A, 0 < x) (_ : ∀ y ∈ B, 0 < y) (_ : ∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + n)), True",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32) (a : ℕ) (b : ℕ) (c : ℕ) (_ : 0 < a) (_ : a < b) (_ : b < c), True",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32) (V : Finset ℕ+), True",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32) (V : Finset ℕ+), True",
+      "NoK1616DiophantineGraphs.diophantineGraph_free": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32) (s : ℕ) (t : ℕ) (_ : 16 ≤ s) (_ : 16 ≤ t) (V : Finset ℕ+), True",
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32), True",
+      "NoK1616DiophantineGraphs.large_common_neighbours": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32) (n : ℤ) (_ : n ≠ 0) (a : ℕ) (b : ℕ) (c : ℕ) (_ : 0 < a) (_ : a < b) (_ : b < c), True",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": "∃ (n : ℤ) (a : ℕ+) (b : ℕ+) (c : ℕ+) (x : ℕ+) (_ : a < b) (_ : b < c) (_ : c < x), True",
+      "NoK1616DiophantineGraphs.no_square_product_sets": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32), True",
+      "NoK1616DiophantineGraphs.problem_6_5_negative": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32), True",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": "∃ (_ : NoK1616DiophantineGraphs.BennettTheorem32) (s : ℕ) (t : ℕ) (_ : 16 ≤ s) (_ : 16 ≤ t), True",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": "∃ (n : ℤ) (_ : n ≠ 0), True",
+      "NoK1616DiophantineGraphs.two_labels_infinite": "∃ (n : ℤ) (_ : n ≠ 0), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "NoK1616DiophantineGraphs.bipartite_square_bound": "be924432628d0c495b4499ebbc6adb72e477d4e10c0cb041cdf9c3ab23e7b1ed",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": "dc741e0dbc78315f246d1bbc4a2da3c3cf92425dc8ade59492dd2824f3ea5316",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": "75c3d3e30f5b86dfdc1a3156a5f390e3223c4ff5d54f37d8761f5c86b939bed2",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": "2486bbc44e690835287420916b8bae54032b276d82672087d54beb80508ed4b2",
+      "NoK1616DiophantineGraphs.diophantineGraph_free": "5d1c5621f7c1c345ea59a5cbaaf4961556e99309e6987541b0c3592b59d6463a",
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": "a2fc3006d9211925e1cb155a98a4168af0631db96c2983dd5fe5c9fb4df2892e",
+      "NoK1616DiophantineGraphs.large_common_neighbours": "5f26ec221c538239594662f4b131b5c67b6c1b987624a8d66bf222ede1e26624",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": "3a9fbfaafaba8e8f6608459e26c5c8d16122be69b9fdee28fbfd31dee762995b",
+      "NoK1616DiophantineGraphs.no_square_product_sets": "8340ee76748064fd5aafa33ad93f5e4284d7564176c5ae5782c0d8a918f3aad6",
+      "NoK1616DiophantineGraphs.problem_6_5_negative": "73873a459df9e1e1f7e2ace0fa393ba2c6994b965d0bbb08aa02cb614a73bcb9",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": "888011356bed8beb5fe69ea8c47b57ed74ce0f04faf280a2fb70e68e0a94c943",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": "741d63601fe72604b6bfb0bc1045fdd3240187d0257c448f0670c2679bd89471",
+      "NoK1616DiophantineGraphs.two_labels_infinite": "4d5a5530700cb6312ee1cfa538dd4b5f5ada05c50eb42865d5794a34a602aeca"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "NoK1616DiophantineGraphs"
+}

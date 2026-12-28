@@ -1,0 +1,276 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "No Diophantine graph contains K_{16,16}: three labels have at most 13 large common neighbours"
+  description: "For a nonzero integer n, G_n is the graph on the positive integers in which distinct u and v are adjacent when uv + n is a square. Assuming Theorem 3.2 of Bennett (1998), this package proves that three positive integers a < b < c have at most 13 common neighbours in G_n above max(c, (10|n|)^6), and at most 13 above c when n = 1. So G_1 and every Diophantine graph contain no K_{s,t} with s, t >= 16, and Problem 6.5 of Batta, Hajdu and Pongrácz has a negative answer. Two nonempty finite sets of positive integers with every product plus n a square have smaller size at most 34153 log(2 + |n|). A Diophantine graph on m vertices has at most 2m + 15^(1/3) m^(5/3) edges and chromatic number at most 5 + 5 m^(2/3). Unconditionally, the labels 1 and (|n| + 1)^2 - n have infinitely many common neighbours. Lean proves 13 of 13 compared statements, ten assuming Bennett's theorem. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/no-k-16-16-in-diophantine-graphs"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11D09", "05C35", "05C15", "11N36", "11J68"]
+
+sources:
+  - title: "No Diophantine graph contains K_{16,16}: three labels have at most 13 large common neighbours"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25733387"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25733387"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The source numbering in sources/target.md is Theorems 1–3. Three of the thirteen compared statements require no external theorem premise. Lemma 3 assumes positive integers a < b < c < x and allows any integer shift, including zero. Theorem 9 and Corollary 10 both assume a nonzero integer shift. Of article statements 1–10, the remaining seven (1, 2 and 4–8) use Bennett’s Theorem 3.2. The two additional written corollaries also use Bennett’s theorem. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/no-k-16-16-in-diophantine-graphs."
+  - title: "On Diophantine graphs"
+    authors:
+      - "G. Batta"
+      - "L. Hajdu"
+      - "A. Pongrácz"
+    id: "https://arxiv.org/abs/2410.20120"
+    type: paper
+    location: "Problem 6.5, arXiv PDF p. 15; https://doi.org/10.1112/jlms.70163"
+    relationship: background
+    author_endorsement: n/a
+    note: "Asks whether K_{t,t} is a subgraph of a Diophantine graph for every t. Also published in J. London Math. Soc., doi:10.1112/jlms.70163."
+  - title: "On the number of solutions of simultaneous Pell equations"
+    authors:
+      - "M. A. Bennett"
+    id: "https://doi.org/10.1515/crll.1998.049"
+    type: paper
+    location: "Theorem 3.2; J. reine angew. Math. 498 (1998), 173-199"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theorem 3.2 is the hypothesis BennettTheorem32, assumed and not proved. It is used only in the proof of the growth bound."
+  - title: "Bipartite Diophantine tuples and their applications"
+    authors:
+      - "K. M. Tsang"
+      - "C. H. Yip"
+    id: "https://arxiv.org/abs/2512.03441"
+    type: paper
+    location: "Proposition 3.1, Question 1.3 and Theorem 1.4"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "Proposition 3.1, the growth bound b_2 < b_1^120, is proved here as growth_bound from Bennett's theorem. Also published as doi:10.1007/s40993-026-00709-2. The paper leaves boundedness open for squares, and its Theorem 1.4 assumes the ABC conjecture and k >= 3. Assuming Bennett's theorem, the smaller side is at most 15 for n = 1 and at most 34153 log(2 + |n|) for every nonzero n, which bounds it at the shifts 1 and -1 that the paper names."
+  - title: "A larger sieve"
+    authors:
+      - "P. X. Gallagher"
+    id: "https://doi.org/10.4064/aa-18-1-77-81"
+    type: paper
+    location: "Theorem 1; Acta Arith. 18 (1971), 77-81"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The proof specializes the larger sieve to prime moduli and a nonempty set of integers in [1,T]. larger_sieve proves the inequality before division, and larger_sieve_div gives the quotient when its denominator is positive."
+  - title: "Diophantine tuples and product sets in shifted powers"
+    authors:
+      - "E. Croot"
+      - "C. H. Yip"
+    id: "https://arxiv.org/abs/2504.04354"
+    type: paper
+    location: "Theorem 2.7 and Lemma 3.4 (Bugeaud and Gyarmati, On generalizations of a problem of Diophantus, Lemma 4), https://doi.org/10.1112/jlms.70499"
+    relationship: background
+    author_endorsement: n/a
+    note: "Allows squares but bounds the labels by N. Also published in J. London Math. Soc., doi:10.1112/jlms.70499."
+  - title: "Multiplicatively reducible subsets of shifted perfect k-th powers and bipartite Diophantine tuples"
+    authors:
+      - "C. H. Yip"
+    id: "https://arxiv.org/abs/2312.14450"
+    type: paper
+    location: "Theorem 2.2"
+    relationship: background
+    author_endorsement: n/a
+    note: "A logarithmic bipartite bound for k >= 3; squares are excluded."
+  - title: "Multiplicative irreducibility of small perturbations of the set of shifted k-th powers"
+    authors:
+      - "C. H. Yip"
+    id: "https://arxiv.org/abs/2501.16620"
+    type: paper
+    location: "Theorem 1.3 and the discussion after it; https://doi.org/10.1007/s00493-025-00193-9"
+    relationship: background
+    author_endorsement: n/a
+    note: "The methods do not cover k = 2. Also published in Combinatorica 46 (2026), doi:10.1007/s00493-025-00193-9. Row C7 of the dated search log sources/litsearch.md gives the year 2025 beside this DOI. The journal article appeared in 2026, and 2025 is the year of the preprint."
+  - title: "An absolute bound for generalized Diophantine tuples over polynomial rings"
+    authors:
+      - "K. M. Tsang"
+      - "C. H. Yip"
+    id: "https://arxiv.org/abs/2607.01165"
+    type: paper
+    location: "Theorem 1.1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Treats polynomial rings with exponent k >= 18, not integer squares."
+  - title: "On the size of Diophantine m-tuples"
+    authors:
+      - "A. Dujella"
+    id: "https://arxiv.org/abs/math/0002088"
+    type: paper
+    location: "Theorem 1; Math. Proc. Cambridge Philos. Soc. 132 (2002)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Counts large elements of one set in which every pair satisfies the condition; a common neighbour of three labels satisfies only three of the conditions."
+  - title: "On a problem of Diophantus"
+    authors:
+      - "K. Gyarmati"
+    id: "https://doi.org/10.4064/aa97-1-3"
+    type: paper
+    location: "Theorem 1(a); Acta Arith. 97 (2001)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bounds the smaller side by log N / log 2 for squares when the labels are at most N."
+  - title: "A generalization of a theorem of Baker and Davenport"
+    authors:
+      - "A. Dujella"
+      - "A. Pethő"
+    id: "https://doi.org/10.1093/qmathj/49.3.291"
+    type: paper
+    location: "Theorem 1, PDF p. 1 of the authors' copy at https://arato.inf.unideb.hu/petho.attila/cikkek/78_DUPE.pdf"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The family in Dujella and Pethő's Theorem 1 gives infinitely many common neighbours of 1 and 3 at shift one, the shift-one case of our pair construction. Using Pell's equation, two_labels_common_neighbours and two_labels_infinite extend this infinitude to 1 and (|n| + 1)^2 - n for every nonzero integer n."
+  - title: "Determinants and the regularity of Diophantine quadruples"
+    authors:
+      - "A. Dujella"
+      - "M. Kazalicki"
+      - "S. Slijepčević"
+    id: "https://arxiv.org/abs/2612.32603"
+    type: paper
+    location: "Theorem 1.1, PDF p. 3"
+    relationship: background
+    author_endorsement: n/a
+    note: "Concerns quadruples at shift one in which all six pairs satisfy the condition."
+  - title: "On the number of extensions of a Diophantine triple"
+    authors:
+      - "M. Cipu"
+      - "Y. Fujita"
+      - "T. Miyazaki"
+    id: "https://doi.org/10.1142/S1793042118500549"
+    type: paper
+    location: "Abstract; Int. J. Number Theory 14 (2018)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bounds the extensions of a Diophantine triple at shift one, which needs the three conditions inside the triple. Only the abstract was read."
+  - title: "Verification files for Lean proofs of the Alpöge–Anonymous–Claude results"
+    authors:
+      - "A. V. Sutherland"
+    id: "https://math.mit.edu/~drew/alpoge-anon-claude/"
+    type: other
+    location: "Statement UniformMordellCount, project 08; 2026"
+    relationship: background
+    author_endorsement: n/a
+    note: "The statement UniformMordellCount checked there, announced by L. Alpöge, an anonymous collaborator and an AI system in December 2026, is a uniform Mordell bound for curves of genus at least two. The product curve has genus two for five labels and genus one for three. Taking the roots separately also permits four labels as in Pineda Montoya."
+
+  - title: "Additive and multiplicative irreducibility of arithmetic sets under small perturbations"
+    authors: ["B. Hu", "C. H. Yip"]
+    id: "https://arxiv.org/abs/2612.34858"
+    type: paper
+    location: "Spacing of rational numbers"
+    relationship: background
+    author_endorsement: n/a
+    note: "The spacing estimate compares two rows of comparable size and bounds columns up to a cutoff."
+
+  - title: "Shifted perfect powers and the size of Diophantine tuples with varying exponents"
+    authors: ["S. Pineda Montoya"]
+    id: "https://hexagonmath.org/abs/2612.02762v1"
+    type: paper
+    location: "Uniform bounds for positive square columns"
+    relationship: background
+    author_endorsement: n/a
+    note: "Under rational-point uniformity, Pineda Montoya bounds the number of positive square columns using genus two for five fixed rows and genus five for four."
+
+  - title: "The order of the largest Diophantine tuple with varying perfect-power exponents"
+    authors: ["Jingzhi Chen"]
+    id: "https://doi.org/10.5281/zenodo.25480955"
+    type: paper
+    location: "Five-row argument"
+    relationship: background
+    author_endorsement: n/a
+    note: "Jingzhi Chen also uses genus two for five rows under rational-point uniformity."
+
+  - title: "Multiply positive functions, critical exponent phenomena, and the Jain–Karlin–Schoenberg kernel"
+    authors: ["A. Khare"]
+    id: "https://arxiv.org/abs/2008.05121v2"
+    type: paper
+    location: "Nonsingularity criterion"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "After factoring the 3 × 3 square-root matrix, Jain's nonsingularity criterion (Khare, Proposition 3.1) gives Lemma 2.1. Lean proves this case independently in sqrtDet_ne_zero using the algebraic lemma det_ne_zero_of_sq. The gap principle also requires the upper bound in Lemma 2.2."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "NoK1616DiophantineGraphs"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "NoK1616DiophantineGraphs/Verify.lean"
+  sanity_file: "NoK1616DiophantineGraphs/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 13
+  exact_claims: 14
+  total_claims: 14
+  claims_counted_in: "NoK1616DiophantineGraphs/receipt.json"
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 13 compared statements. Ten of them assume Theorem 3.2 of Bennett (1998) as the hypothesis BennettTheorem32. The other three require no external theorem premise. For positive integers a < b < c < x, mem_commonNbrs_iff_adj allows any integer shift, including zero. Both forms of source Theorem 3 require a nonzero integer shift."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
+      prompting_notes: "The statements and the proofs were written from the source statement and its written proof."
+  spend_usd: "not tracked"
+  notes: "AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The human author built and operated the automated workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported the axioms. Challenge.lean contains sorry placeholders for the comparator. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "The statements are those of the source, with the bound 13 in place of 19 and 15 in Theorem 1, and K_{s,t} for all s, t >= 16 in Theorem 2(i). Theorem 3.2 of Bennett (1998) is a hypothesis, stated with the printed hypotheses; the printed q^(-lambda) is read as |q|^(-lambda) for nonzero q, which is the printed statement for positive q. The proof differs from the written one in several steps. The determinant is shown to be nonzero by an algebraic argument instead of Rolle's theorem. The divided differences are computed exactly instead of by the mean value theorem. The exponent chains are run in the natural numbers as tenth powers. Chebyshev's bounds and Pell's equation come from Mathlib. The power mean inequality replaces Hölder's inequality."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "NoK1616DiophantineGraphs"
+  theorems:
+    - name: "large_common_neighbours"
+      informal: "Theorem 1(a) with 13, assuming Bennett's Theorem 3.2. For every nonzero integer n and natural numbers 0 < a < b < c, the elements of N_n(a,b,c) larger than max(c, (10|n|)^6) form a finite set with at most 13 elements."
+    - name: "common_neighbours_shift_one"
+      informal: "Theorem 1(b) with 13, assuming Bennett's Theorem 3.2. For natural numbers 0 < a < b < c, the elements of N_1(a,b,c) larger than c form a finite set with at most 13 elements."
+    - name: "mem_commonNbrs_iff_adj"
+      informal: "For every integer n and positive integers a < b < c < x, x lies in N_n(a,b,c) exactly when x is adjacent to a, b and c in G_n."
+    - name: "shiftGraph_one_free"
+      informal: "Theorem 2(i), assuming Bennett's Theorem 3.2. For all natural numbers s, t >= 16, G_1 contains no copy of K_{s,t}, induced or not."
+    - name: "diophantineGraph_free"
+      informal: "Theorem 2(i), assuming Bennett's Theorem 3.2. For all s, t >= 16 and every finite set V of positive integers, the Diophantine graph D(V) contains no copy of K_{s,t}."
+    - name: "problem_6_5_negative"
+      informal: "Theorem 2(i), assuming Bennett's Theorem 3.2. It is false that for every positive integer t some Diophantine graph D(V) contains a copy of K_{t,t}."
+    - name: "no_square_product_sets"
+      informal: "Theorem 2(i) for sets, assuming Bennett's Theorem 3.2. There are no two finite sets of 16 positive integers each, disjoint or not, with xy + 1 a square for every x in the first and y in the second."
+    - name: "bipartite_square_bound"
+      informal: "Theorem 2(ii), assuming Bennett's Theorem 3.2. For every nonzero integer n and nonempty finite sets A, B of positive integers, not necessarily disjoint, with xy + n a square for all x in A and y in B, min(|A|, |B|) <= 34153 log(2 + |n|)."
+    - name: "diophantineGraph_edges"
+      informal: "Theorem 2(iii), edges, assuming Bennett's Theorem 3.2. For every finite set V of positive integers with m = |V|, D(V) has at most 2m + 15^(1/3) m^(5/3) edges."
+    - name: "diophantineGraph_colorable"
+      informal: "Theorem 2(iii), chromatic number, assuming Bennett's Theorem 3.2. For every finite set V of positive integers with m = |V|, D(V) has a proper colouring with some number k <= 5 + 5 m^(2/3) of colours."
+    - name: "two_labels_common_neighbours"
+      informal: "Theorem 3. For every nonzero integer n, b = (|n| + 1)^2 - n is a positive integer larger than 1, and 1 and b have infinitely many common neighbours in G_n, infinitely many of them larger than both."
+    - name: "two_labels_infinite"
+      informal: "Theorem 3, two labels. For every nonzero integer n, with b = (|n| + 1)^2 - n > 1, infinitely many natural numbers x > max(b, (10|n|)^6) have x + n and bx + n squares, and infinitely many x > b do."
+    - name: "diophantine_graphs_main"
+      informal: "Theorems 1, 2 and 3 in one statement, assuming Bennett's Theorem 3.2: the conjunction of the twelve statements above."

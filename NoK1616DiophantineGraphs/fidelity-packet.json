@@ -1,0 +1,294 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Int.cast : ℤ → ℝ"
+          ],
+          "name": "NoK1616DiophantineGraphs.BennettTheorem32.eq_1",
+          "statement": "NoK1616DiophantineGraphs.BennettTheorem32 = ∀ (a₀ a₁ a₂ p₀ p₁ p₂ q N : ℤ), a₀ < a₁ → a₁ < a₂ → a₀ = 0 ∨ a₁ = 0 ∨ a₂ = 0 → q ≠ 0 → max |a₀| (max |a₁| |a₂|) ^ 9 < N → (130 * (↑N : ℝ) * NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂)⁻¹ * |(↑q : ℝ)| ^ (-NoK1616DiophantineGraphs.bennettLambda a₀ a₁ a₂ N) < max |√(1 + (↑a₀ : ℝ) / (↑N : ℝ)) - (↑p₀ : ℝ) / (↑q : ℝ)| (max |√(1 + (↑a₁ : ℝ) / (↑N : ℝ)) - (↑p₁ : ℝ) / (↑q : ℝ)| |√(1 + (↑a₂ : ℝ) / (↑N : ℝ)) - (↑p₂ : ℝ) / (↑q : ℝ)|)"
+        }
+      ],
+      "kind": "def",
+      "name": "NoK1616DiophantineGraphs.BennettTheorem32",
+      "type": "Prop",
+      "value": "∀ (a₀ a₁ a₂ p₀ p₁ p₂ q N : ℤ),\n  a₀ < a₁ →\n    a₁ < a₂ →\n      a₀ = 0 ∨ a₁ = 0 ∨ a₂ = 0 →\n        q ≠ 0 →\n          max |a₀| (max |a₁| |a₂|) ^ 9 < N →\n            (130 * ↑N * NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂)⁻¹ *\n                |↑q| ^ (-NoK1616DiophantineGraphs.bennettLambda a₀ a₁ a₂ N) <\n              max |√(1 + ↑a₀ / ↑N) - ↑p₀ / ↑q| (max |√(1 + ↑a₁ / ↑N) - ↑p₁ / ↑q| |√(1 + ↑a₂ / ↑N) - ↑p₂ / ↑q|)",
+      "value_typed": "∀ (a₀ a₁ a₂ p₀ p₁ p₂ q N : ℤ),\n  a₀ < a₁ →\n    a₁ < a₂ →\n      a₀ = 0 ∨ a₁ = 0 ∨ a₂ = 0 →\n        q ≠ 0 →\n          max |a₀| (max |a₁| |a₂|) ^ 9 < N →\n            (130 * (↑N : ℝ) * NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂)⁻¹ *\n                |(↑q : ℝ)| ^ (-NoK1616DiophantineGraphs.bennettLambda a₀ a₁ a₂ N) <\n              max |√(1 + (↑a₀ : ℝ) / (↑N : ℝ)) - (↑p₀ : ℝ) / (↑q : ℝ)|\n                (max |√(1 + (↑a₁ : ℝ) / (↑N : ℝ)) - (↑p₁ : ℝ) / (↑q : ℝ)|\n                  |√(1 + (↑a₂ : ℝ) / (↑N : ℝ)) - (↑p₂ : ℝ) / (↑q : ℝ)|)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Int.cast : ℤ → ℝ"
+          ],
+          "name": "NoK1616DiophantineGraphs.bennettLambda.eq_1",
+          "statement": "∀ (a₀ a₁ a₂ N : ℤ), NoK1616DiophantineGraphs.bennettLambda a₀ a₁ a₂ N = 1 + Real.log (33 * (↑N : ℝ) * NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂) / Real.log (1.7 * (↑N : ℝ) ^ 2 / ((↑(a₀ - a₁) : ℝ) ^ 2 * (↑(a₀ - a₂) : ℝ) ^ 2 * (↑(a₁ - a₂) : ℝ) ^ 2))"
+        }
+      ],
+      "kind": "def",
+      "name": "NoK1616DiophantineGraphs.bennettLambda",
+      "type": "ℤ → ℤ → ℤ → ℤ → ℝ",
+      "value": "fun (a₀ a₁ a₂ N : ℤ) =>\n  1 +\n    Real.log (33 * ↑N * NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂) /\n      Real.log (1.7 * ↑N ^ 2 / (↑(a₀ - a₁) ^ 2 * ↑(a₀ - a₂) ^ 2 * ↑(a₁ - a₂) ^ 2))",
+      "value_typed": "fun (a₀ a₁ a₂ N : ℤ) =>\n  1 +\n    Real.log (33 * (↑N : ℝ) * NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂) /\n      Real.log (1.7 * (↑N : ℝ) ^ 2 / ((↑(a₀ - a₁) : ℝ) ^ 2 * (↑(a₀ - a₂) : ℝ) ^ 2 * (↑(a₁ - a₂) : ℝ) ^ 2))"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "NoK1616DiophantineGraphs.bennettUpsilon",
+      "type": "ℤ → ℤ → ℤ → ℝ",
+      "value": "fun (a₀ a₁ a₂ : ℤ) =>\n  if a₁ - a₀ ≤ a₂ - a₁ then ↑(a₂ - a₀) ^ 2 * ↑(a₂ - a₁) ^ 2 / ↑(2 * a₂ - a₀ - a₁)\n  else ↑(a₂ - a₀) ^ 2 * ↑(a₁ - a₀) ^ 2 / ↑(a₁ + a₂ - 2 * a₀)",
+      "value_typed": "fun (a₀ a₁ a₂ : ℤ) =>\n  if a₁ - a₀ ≤ a₂ - a₁ then (↑(a₂ - a₀) : ℝ) ^ 2 * (↑(a₂ - a₁) : ℝ) ^ 2 / (↑(2 * a₂ - a₀ - a₁) : ℝ)\n  else (↑(a₂ - a₀) : ℝ) ^ 2 * (↑(a₁ - a₀) : ℝ) ^ 2 / (↑(a₁ + a₂ - 2 * a₀) : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "NoK1616DiophantineGraphs.commonNbrs",
+      "type": "ℤ → ℕ → ℕ → ℕ → Set ℕ",
+      "value": "fun (n : ℤ) (a b c : ℕ) => {x : ℕ | 0 < x ∧ IsSquare (↑a * ↑x + n) ∧ IsSquare (↑b * ↑x + n) ∧ IsSquare (↑c * ↑x + n)}",
+      "value_typed": "fun (n : ℤ) (a b c : ℕ) =>\n  {x : ℕ |\n    0 < x ∧\n      IsSquare ((↑a : ℤ) * (↑x : ℤ) + n) ∧ IsSquare ((↑b : ℤ) * (↑x : ℤ) + n) ∧ IsSquare ((↑c : ℤ) * (↑x : ℤ) + n)}"
+    },
+    {
+      "kind": "def",
+      "name": "NoK1616DiophantineGraphs.diophantineGraph",
+      "type": "(V : Finset ℕ+) → SimpleGraph ↑↑V",
+      "type_typed": "(V : Finset ℕ+) → SimpleGraph (↑(↑V : Set ℕ+) : Type)",
+      "value": "fun (V : Finset ℕ+) => SimpleGraph.induce (↑V) (NoK1616DiophantineGraphs.shiftGraph 1)",
+      "value_typed": "fun (V : Finset ℕ+) => SimpleGraph.induce (↑V : Set ℕ+) (NoK1616DiophantineGraphs.shiftGraph 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℤ"
+          ],
+          "name": "NoK1616DiophantineGraphs.shiftGraph.eq_1",
+          "statement": "∀ (n : ℤ), NoK1616DiophantineGraphs.shiftGraph n = { Adj := fun (u v : ℕ+) => u ≠ v ∧ IsSquare ((↑(↑u : ℕ) : ℤ) * (↑(↑v : ℕ) : ℤ) + n), symm := ⋯, loopless := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "NoK1616DiophantineGraphs.shiftGraph",
+      "type": "ℤ → SimpleGraph ℕ+",
+      "value": "fun (n : ℤ) => { Adj := fun (u v : ℕ+) => u ≠ v ∧ IsSquare (↑↑u * ↑↑v + n), symm := ⋯, loopless := ⋯ }",
+      "value_typed": "fun (n : ℤ) =>\n  { Adj := fun (u v : ℕ+) => u ≠ v ∧ IsSquare ((↑(↑u : ℕ) : ℤ) * (↑(↑v : ℕ) : ℤ) + n), symm := ⋯, loopless := ⋯ }"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bennettUpsilon",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bipartite_square_bound",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "details": [
+        "Real.log",
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.large_common_neighbours",
+      "details": [
+        "Set.ncard"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ",
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "NoK1616DiophantineGraphs.bipartite_square_bound",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (n : ℤ), n ≠ 0 → ∀ (A B : Finset ℕ), A.Nonempty → B.Nonempty → (∀ x ∈ A, 0 < x) → (∀ y ∈ B, 0 < y) → (∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + n)) → min ↑A.card ↑B.card ≤ 34153 * Real.log (2 + |↑n|)",
+      "statement_sha256": "be924432628d0c495b4499ebbc6adb72e477d4e10c0cb041cdf9c3ab23e7b1ed",
+      "statement_typed": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (n : ℤ), n ≠ 0 → ∀ (A B : Finset ℕ), A.Nonempty → B.Nonempty → (∀ x ∈ A, 0 < x) → (∀ y ∈ B, 0 < y) → (∀ x ∈ A, ∀ y ∈ B, IsSquare ((↑x : ℤ) * (↑y : ℤ) + n)) → min (↑A.card : ℝ) (↑B.card : ℝ) ≤ 34153 * Real.log (2 + |(↑n : ℝ)|)"
+    },
+    {
+      "name": "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.ncard ≤ 13",
+      "statement_sha256": "dc741e0dbc78315f246d1bbc4a2da3c3cf92425dc8ade59492dd2824f3ea5316"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (V : Finset ℕ+), ∃ (k : ℕ), ↑k ≤ 5 + 5 * ↑V.card ^ (2 / 3) ∧ (NoK1616DiophantineGraphs.diophantineGraph V).Colorable k",
+      "statement_sha256": "75c3d3e30f5b86dfdc1a3156a5f390e3223c4ff5d54f37d8761f5c86b939bed2",
+      "statement_typed": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (V : Finset ℕ+), ∃ (k : ℕ), (↑k : ℝ) ≤ 5 + 5 * (↑V.card : ℝ) ^ (2 / 3) ∧ (NoK1616DiophantineGraphs.diophantineGraph V).Colorable k"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (V : Finset ℕ+), ↑(NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard ≤ 2 * ↑V.card + 15 ^ (1 / 3) * ↑V.card ^ (5 / 3)",
+      "statement_sha256": "2486bbc44e690835287420916b8bae54032b276d82672087d54beb80508ed4b2",
+      "statement_typed": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (V : Finset ℕ+), (↑(NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard : ℝ) ≤ 2 * (↑V.card : ℝ) + 15 ^ (1 / 3) * (↑V.card : ℝ) ^ (5 / 3)"
+    },
+    {
+      "name": "NoK1616DiophantineGraphs.diophantineGraph_free",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ∀ (V : Finset ℕ+), ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)",
+      "statement_sha256": "5d1c5621f7c1c345ea59a5cbaaf4961556e99309e6987541b0c3592b59d6463a"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ",
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → (∀ (n : ℤ), n ≠ 0 → ∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.ncard ≤ 13) ∧ (∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.ncard ≤ 13) ∧ (∀ (n : ℤ) (a b c x : ℕ+), a < b → b < c → c < x → (↑x ∈ NoK1616DiophantineGraphs.commonNbrs n ↑a ↑b ↑c ↔ (NoK1616DiophantineGraphs.shiftGraph n).Adj a x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj b x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj c x)) ∧ (∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)) ∧ (∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ∀ (V : Finset ℕ+), ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)) ∧ (¬∀ (t : ℕ), 0 < t → ∃ (V : Finset ℕ+), (completeBipartiteGraph (Fin t) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)) ∧ (¬∃ (A : Finset ℕ) (B : Finset ℕ), A.card = 16 ∧ B.card = 16 ∧ (∀ x ∈ A, 0 < x) ∧ (∀ y ∈ B, 0 < y) ∧ ∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + 1)) ∧ (∀ (n : ℤ), n ≠ 0 → ∀ (A B : Finset ℕ), A.Nonempty → B.Nonempty → (∀ x ∈ A, 0 < x) → (∀ y ∈ B, 0 < y) → (∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + n)) → min ↑A.card ↑B.card ≤ 34153 * Real.log (2 + |↑n|)) ∧ (∀ (V : Finset ℕ+), ↑(NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard ≤ 2 * ↑V.card + 15 ^ (1 / 3) * ↑V.card ^ (5 / 3)) ∧ (∀ (V : Finset ℕ+), ∃ (k : ℕ), ↑k ≤ 5 + 5 * ↑V.card ^ (2 / 3) ∧ (NoK1616DiophantineGraphs.diophantineGraph V).Colorable k) ∧ (∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ+), ↑↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite ∧ {x : ℕ+ | x ∈ (NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b ∧ 1 < x ∧ b < x}.Infinite) ∧ ∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ), ↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ {x : ℕ | max b ((10 * n.natAbs) ^ 6) < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite ∧ {x : ℕ | b < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite",
+      "statement_sha256": "a2fc3006d9211925e1cb155a98a4168af0631db96c2983dd5fe5c9fb4df2892e",
+      "statement_typed": "NoK1616DiophantineGraphs.BennettTheorem32 → (∀ (n : ℤ), n ≠ 0 → ∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.ncard ≤ 13) ∧ (∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.ncard ≤ 13) ∧ (∀ (n : ℤ) (a b c x : ℕ+), a < b → b < c → c < x → ((↑x : ℕ) ∈ NoK1616DiophantineGraphs.commonNbrs n (↑a : ℕ) (↑b : ℕ) (↑c : ℕ) ↔ (NoK1616DiophantineGraphs.shiftGraph n).Adj a x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj b x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj c x)) ∧ (∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)) ∧ (∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ∀ (V : Finset ℕ+), ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)) ∧ (¬∀ (t : ℕ), 0 < t → ∃ (V : Finset ℕ+), (completeBipartiteGraph (Fin t) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)) ∧ (¬∃ (A : Finset ℕ) (B : Finset ℕ), A.card = 16 ∧ B.card = 16 ∧ (∀ x ∈ A, 0 < x) ∧ (∀ y ∈ B, 0 < y) ∧ ∀ x ∈ A, ∀ y ∈ B, IsSquare ((↑x : ℤ) * (↑y : ℤ) + 1)) ∧ (∀ (n : ℤ), n ≠ 0 → ∀ (A B : Finset ℕ), A.Nonempty → B.Nonempty → (∀ x ∈ A, 0 < x) → (∀ y ∈ B, 0 < y) → (∀ x ∈ A, ∀ y ∈ B, IsSquare ((↑x : ℤ) * (↑y : ℤ) + n)) → min (↑A.card : ℝ) (↑B.card : ℝ) ≤ 34153 * Real.log (2 + |(↑n : ℝ)|)) ∧ (∀ (V : Finset ℕ+), (↑(NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard : ℝ) ≤ 2 * (↑V.card : ℝ) + 15 ^ (1 / 3) * (↑V.card : ℝ) ^ (5 / 3)) ∧ (∀ (V : Finset ℕ+), ∃ (k : ℕ), (↑k : ℝ) ≤ 5 + 5 * (↑V.card : ℝ) ^ (2 / 3) ∧ (NoK1616DiophantineGraphs.diophantineGraph V).Colorable k) ∧ (∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ+), (↑(↑b : ℕ) : ℤ) = ((↑n.natAbs : ℤ) + 1) ^ 2 - n ∧ 1 < b ∧ ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite ∧ {x : ℕ+ | x ∈ (NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b ∧ 1 < x ∧ b < x}.Infinite) ∧ ∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ), (↑b : ℤ) = ((↑n.natAbs : ℤ) + 1) ^ 2 - n ∧ 1 < b ∧ {x : ℕ | max b ((10 * n.natAbs) ^ 6) < x ∧ IsSquare (1 * (↑x : ℤ) + n) ∧ IsSquare ((↑b : ℤ) * (↑x : ℤ) + n)}.Infinite ∧ {x : ℕ | b < x ∧ IsSquare (1 * (↑x : ℤ) + n) ∧ IsSquare ((↑b : ℤ) * (↑x : ℤ) + n)}.Infinite"
+    },
+    {
+      "name": "NoK1616DiophantineGraphs.large_common_neighbours",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (n : ℤ), n ≠ 0 → ∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.ncard ≤ 13",
+      "statement_sha256": "5f26ec221c538239594662f4b131b5c67b6c1b987624a8d66bf222ede1e26624"
+    },
+    {
+      "name": "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj",
+      "statement": "∀ (n : ℤ) (a b c x : ℕ+), a < b → b < c → c < x → (↑x ∈ NoK1616DiophantineGraphs.commonNbrs n ↑a ↑b ↑c ↔ (NoK1616DiophantineGraphs.shiftGraph n).Adj a x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj b x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj c x)",
+      "statement_sha256": "3a9fbfaafaba8e8f6608459e26c5c8d16122be69b9fdee28fbfd31dee762995b",
+      "statement_typed": "∀ (n : ℤ) (a b c x : ℕ+), a < b → b < c → c < x → ((↑x : ℕ) ∈ NoK1616DiophantineGraphs.commonNbrs n (↑a : ℕ) (↑b : ℕ) (↑c : ℕ) ↔ (NoK1616DiophantineGraphs.shiftGraph n).Adj a x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj b x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj c x)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "NoK1616DiophantineGraphs.no_square_product_sets",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ¬∃ (A : Finset ℕ) (B : Finset ℕ), A.card = 16 ∧ B.card = 16 ∧ (∀ x ∈ A, 0 < x) ∧ (∀ y ∈ B, 0 < y) ∧ ∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + 1)",
+      "statement_sha256": "8340ee76748064fd5aafa33ad93f5e4284d7564176c5ae5782c0d8a918f3aad6",
+      "statement_typed": "NoK1616DiophantineGraphs.BennettTheorem32 → ¬∃ (A : Finset ℕ) (B : Finset ℕ), A.card = 16 ∧ B.card = 16 ∧ (∀ x ∈ A, 0 < x) ∧ (∀ y ∈ B, 0 < y) ∧ ∀ x ∈ A, ∀ y ∈ B, IsSquare ((↑x : ℤ) * (↑y : ℤ) + 1)"
+    },
+    {
+      "name": "NoK1616DiophantineGraphs.problem_6_5_negative",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ¬∀ (t : ℕ), 0 < t → ∃ (V : Finset ℕ+), (completeBipartiteGraph (Fin t) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)",
+      "statement_sha256": "73873a459df9e1e1f7e2ace0fa393ba2c6994b965d0bbb08aa02cb614a73bcb9"
+    },
+    {
+      "name": "NoK1616DiophantineGraphs.shiftGraph_one_free",
+      "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)",
+      "statement_sha256": "888011356bed8beb5fe69ea8c47b57ed74ce0f04faf280a2fb70e68e0a94c943"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "NoK1616DiophantineGraphs.two_labels_common_neighbours",
+      "statement": "∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ+), ↑↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite ∧ {x : ℕ+ | x ∈ (NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b ∧ 1 < x ∧ b < x}.Infinite",
+      "statement_sha256": "741d63601fe72604b6bfb0bc1045fdd3240187d0257c448f0670c2679bd89471",
+      "statement_typed": "∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ+), (↑(↑b : ℕ) : ℤ) = ((↑n.natAbs : ℤ) + 1) ^ 2 - n ∧ 1 < b ∧ ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite ∧ {x : ℕ+ | x ∈ (NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b ∧ 1 < x ∧ b < x}.Infinite"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "NoK1616DiophantineGraphs.two_labels_infinite",
+      "statement": "∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ), ↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ {x : ℕ | max b ((10 * n.natAbs) ^ 6) < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite ∧ {x : ℕ | b < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite",
+      "statement_sha256": "4d5a5530700cb6312ee1cfa538dd4b5f5ada05c50eb42865d5794a34a602aeca",
+      "statement_typed": "∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ), (↑b : ℤ) = ((↑n.natAbs : ℤ) + 1) ^ 2 - n ∧ 1 < b ∧ {x : ℕ | max b ((10 * n.natAbs) ^ 6) < x ∧ IsSquare (1 * (↑x : ℤ) + n) ∧ IsSquare ((↑b : ℤ) * (↑x : ℤ) + n)}.Infinite ∧ {x : ℕ | b < x ∧ IsSquare (1 * (↑x : ℤ) + n) ∧ IsSquare ((↑b : ℤ) * (↑x : ℤ) + n)}.Infinite"
+    }
+  ]
+}

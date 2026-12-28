@@ -1,0 +1,268 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "de2cb78aa5150c926741559ff65f2f0345eb5d68e8e015f0c4ec837e066854f0",
+  "discipline": "pure-math",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 153,
+    "specification_definitions": 6,
+    "compared_theorems": 13,
+    "supporting": 140,
+    "note": "NoK1616DiophantineGraphs/Verify.lean issues 153 #print axioms queries covering all 13 compared theorems (Main.lean and TwoLabels.lean), all 31 sanity and nonvacuity witness theorems (Sanity.lean), and all 109 supporting proof theorems across the library; every queried theorem uses only standard Lean axioms (propext, Classical.choice, Quot.sound). The 6 specification definitions in Challenge.lean/Defs.lean (shiftGraph, diophantineGraph, commonNbrs, bennettUpsilon, bennettLambda, BennettTheorem32) and the 4 proof-internal definitions (sqrtDet, lowNbrs, nbrsIn, twoLabelSeq) do not have standalone #print axioms queries in Verify.lean, though their dependencies are transitively checked through the 153 queried theorems."
+  },
+  "footgun_signoffs": [
+    {
+      "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+      "kind": "division_operator",
+      "justification": "Real divisions a_i / N, p_i / q and real inverse (130 * N * bennettUpsilon a_0 a_1 a_2)^(-1) occur only under hypotheses q != 0, a_0 < a_1 < a_2 with some a_j = 0, and max(|a_0|, |a_1|, |a_2|)^9 < N. These force N >= 2 and bennettUpsilon > 1 (proved in upsilon_bounds), so no denominator or inverted factor can be zero."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied to 1 + (a_i : R) / (N : R). Under a_0 < a_1 < a_2, some a_j = 0, and M^9 < N with M = max |a_i| >= 1, we have |a_i| <= M < N, so 1 + a_i / N > 0 and Real.sqrt never evaluates on a negative argument."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+      "kind": "division_operator",
+      "justification": "Real divisions by ((a_0 - a_1)^2 * (a_0 - a_2)^2 * (a_1 - a_2)^2) and by Real.log (1.7 * N^2 / prod) are evaluated in BennettTheorem32 only when a_0 < a_1 < a_2, some a_j = 0, and N > M^9. Then the pairwise-difference product is at least 4 (and at most 4 M^6) while 1.7 * N^2 / prod >= 1.7 > 1, so both denominators are strictly positive."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+      "kind": "junk_value_api",
+      "justification": "Real.log is applied to 33 * N * bennettUpsilon and 1.7 * N^2 / prod. Under BennettTheorem32's hypotheses, N >= 2 and bennettUpsilon > 1 give 33 * N * bennettUpsilon > 66 > 1, and 1.7 * N^2 / prod >= 1.7 > 1 (verified on concrete inputs in one_lt_bennettLambda), so neither Real.log hits a nonpositive junk branch."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bennettUpsilon",
+      "kind": "division_operator",
+      "justification": "In the two branches, the real denominators are 2*a_2 - a_0 - a_1 and a_1 + a_2 - 2*a_0. Whenever a_0 < a_1 < a_2, both expressions equal at least 3 > 0 (and upsilon_bounds proves bennettUpsilon > 1), so division by zero never occurs in any theorem use."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.bipartite_square_bound",
+      "kind": "junk_value_api",
+      "justification": "Real.log is evaluated at 2 + |(n : R)|. Because n : Z satisfies n != 0, we have |(n : R)| >= 1 and 2 + |(n : R)| >= 3 > 0, so Real.log always takes a strictly positive real value and never hits a junk branch."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+      "kind": "junk_value_api",
+      "justification": "Set.ncard is explicitly paired with Set.Finite on the exact same set {x in commonNbrs 1 a b c | c < x}. Because finiteness is proved in the same conjunction, Set.ncard cannot return its infinite-set junk value 0 and equals the true finite cardinality."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+      "kind": "division_operator",
+      "justification": "The only division is the real constant ((2 : R) / 3) with nonzero denominator 3 in the exponent of Real.rpow."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "kind": "division_operator",
+      "justification": "The only divisions are the real constants ((1 : R) / 3) and ((5 : R) / 3) with nonzero denominator 3 in the exponents of Real.rpow."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "kind": "junk_value_api",
+      "justification": "Set.ncard is applied to (diophantineGraph V).edgeSet where V : Finset PNat is finite. Since the vertex type (V : Set PNat) is finite, edgeSet is automatically finite (and edgeSet_ncard_eq proves it equals the exact Finset edge count), so Set.ncard never returns the infinite-set junk value 0."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "kind": "division_operator",
+      "justification": "The only divisions in the statement are the real constants ((1 : R) / 3), ((5 : R) / 3), and ((2 : R) / 3) with nonzero denominator 3."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "kind": "junk_value_api",
+      "justification": "Each Set.ncard on commonNbrs subsets is explicitly conjoined with Set.Finite on the same set; (diophantineGraph V).edgeSet is finite because V : Finset PNat is finite; and Real.log is evaluated at 2 + |(n : R)| >= 3 > 0 for n != 0. No junk branch can be hit."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-scanner false positive: in ((n.natAbs : Z) + 1) ^ 2 - n, the operands are explicitly cast to Int before subtraction, so subtraction is exact integer subtraction in Z rather than truncating subtraction in N."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.large_common_neighbours",
+      "kind": "junk_value_api",
+      "justification": "Set.ncard is explicitly paired with Set.Finite on the exact same set {x in commonNbrs n a b c | max c ((10 * n.natAbs) ^ 6) < x}, preventing the infinite-set junk value 0 and ensuring ncard equals the true finite cardinality."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.two_labels_common_neighbours",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-scanner false positive: ((n.natAbs : Z) + 1) ^ 2 - n is subtraction in Z (not Nat), and twoLabel_b_facts proves it is at least 3."
+    },
+    {
+      "declaration": "NoK1616DiophantineGraphs.two_labels_infinite",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-scanner false positive: ((n.natAbs : Z) + 1) ^ 2 - n is subtraction in Z (not Nat), and twoLabel_b_facts proves it is at least 3."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "Let n be a nonzero integer and a < b < c positive integers. (a) At most 19 elements of N_n(a,b,c) exceed max{c, (10|n|)^6}.",
+      "lean_theorem": "NoK1616DiophantineGraphs.large_common_neighbours",
+      "lean_statement_sha256": "5f26ec221c538239594662f4b131b5c67b6c1b987624a8d66bf222ede1e26624",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.large_common_neighbours_nonvacuous",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. For all nonzero n : Z and 0 < a < b < c in N, large_common_neighbours proves that {x in commonNbrs n a b c | max c ((10 * n.natAbs) ^ 6) < x} is finite and has ncard <= 13, which strictly implies <= 19 (also stated directly in common_neighbours_le_nineteen). Finiteness rules out Set.ncard junk values."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "(b) If n = 1, at most 15 elements of N_1(a,b,c) exceed c.",
+      "lean_theorem": "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+      "lean_statement_sha256": "dc741e0dbc78315f246d1bbc4a2da3c3cf92425dc8ade59492dd2824f3ea5316",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.common_neighbours_shift_one_nonvacuous",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. For all 0 < a < b < c in N, common_neighbours_shift_one proves that {x in commonNbrs 1 a b c | c < x} is finite and has ncard <= 13, which strictly implies <= 15 (also stated directly in common_neighbours_shift_one_le_fifteen)."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "Moreover, in both (a) and (b) the number 13 may be put in place of 19 and of 15. [Theorem context: Theorems 1, 2 and 3 in one statement, assuming Bennett's Theorem 3.2: the conjunction of the twelve statements above.]",
+      "lean_theorem": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "lean_statement_sha256": "a2fc3006d9211925e1cb155a98a4168af0631db96c2983dd5fe5c9fb4df2892e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. The first two conjuncts of diophantine_graphs_main (corresponding to large_common_neighbours and common_neighbours_shift_one) state and prove the bound <= 13 directly for both Theorem 1(a) and Theorem 1(b), with explicit finiteness in both parts."
+    },
+    {
+      "id": "C4",
+      "is_main": false,
+      "informal_statement": "The elements of N_n(a,b,c) larger than c are exactly the common neighbours of a, b, c in G_n that are larger than c.",
+      "lean_theorem": "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj",
+      "lean_statement_sha256": "3a9fbfaafaba8e8f6608459e26c5c8d16122be69b9fdee28fbfd31dee762995b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj_nonvacuous",
+      "justification": "Proved unconditionally in Lean (no external theorem premise). For every integer n (including n = 0, more general than n != 0) and all a < b < c < x in PNat, mem_commonNbrs_iff_adj proves (x : N) in commonNbrs n a b c iff x is adjacent to each of a, b, and c in shiftGraph n."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "(i) G_1 does not contain K_{16,16} (in particular it does not contain K_{18,18})",
+      "lean_theorem": "NoK1616DiophantineGraphs.shiftGraph_one_free",
+      "lean_statement_sha256": "888011356bed8beb5fe69ea8c47b57ed74ce0f04faf280a2fb70e68e0a94c943",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.shiftGraph_one_free_nonvacuous",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. For all s, t >= 16, shiftGraph_one_free proves that completeBipartiteGraph (Fin s) (Fin t) is not contained (as a not necessarily induced subgraph) in shiftGraph 1, covering K_{16,16} and K_{18,18} as direct instances."
+    },
+    {
+      "id": "C5_sets",
+      "is_main": false,
+      "informal_statement": "Theorem 2(i) for sets, assuming Bennett's Theorem 3.2. There are no two finite sets of 16 positive integers each, disjoint or not, with xy + 1 a square for every x in the first and y in the second.",
+      "lean_theorem": "NoK1616DiophantineGraphs.no_square_product_sets",
+      "lean_statement_sha256": "8340ee76748064fd5aafa33ad93f5e4284d7564176c5ae5782c0d8a918f3aad6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. no_square_product_sets states the exact set-theoretic nonexistence of 16-element Finset N subsets A, B of positive integers with xy + 1 a square in Z for all x in A, y in B, without requiring disjointness."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "Theorem 2(i), assuming Bennett's Theorem 3.2. For all s, t >= 16 and every finite set V of positive integers, the Diophantine graph D(V) contains no copy of K_{s,t}.",
+      "lean_theorem": "NoK1616DiophantineGraphs.diophantineGraph_free",
+      "lean_statement_sha256": "5d1c5621f7c1c345ea59a5cbaaf4961556e99309e6987541b0c3592b59d6463a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.diophantineGraph_free_nonvacuous",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. For all s, t >= 16 and every V : Finset PNat, diophantineGraph_free proves completeBipartiteGraph (Fin s) (Fin t) is not contained in diophantineGraph V; because subgraph containment is invariant under graph isomorphism, quantifying over all diophantineGraph V covers every Diophantine graph."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "\"and the answer to Problem 6.5 of Batta, Hajdu and Pongracz is negative.\" Problem 6.5 asks: \"is K_{t,t} a subgraph of some Diophantine graph for every positive integer t?\"",
+      "lean_theorem": "NoK1616DiophantineGraphs.problem_6_5_negative",
+      "lean_statement_sha256": "73873a459df9e1e1f7e2ace0fa393ba2c6994b965d0bbb08aa02cb614a73bcb9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. problem_6_5_negative proves the exact negation of 'for every t > 0 there exists V : Finset PNat such that K_{t,t} is contained as a subgraph of diophantineGraph V' (using t = 16 as witness inside the proof)."
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "(ii) For every nonzero integer n and all finite nonempty sets A, B of positive integers, not necessarily disjoint, such that ab + n is a square for every a in A and b in B, min{|A|, |B|} <= 34153 log(2 + |n|).",
+      "lean_theorem": "NoK1616DiophantineGraphs.bipartite_square_bound",
+      "lean_statement_sha256": "be924432628d0c495b4499ebbc6adb72e477d4e10c0cb041cdf9c3ab23e7b1ed",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.bipartite_square_bound_nonvacuous",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. bipartite_square_bound matches every quantifier, positivity and nonemptiness hypothesis, non-disjointness allowance, integer square condition (0 included), natural logarithm Real.log (2 + |n|), and constant 34153 verbatim."
+    },
+    {
+      "id": "C9",
+      "is_main": true,
+      "informal_statement": "(iii) Every Diophantine graph on m vertices has at most 2m + 15^{1/3} m^{5/3} edges",
+      "lean_theorem": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "lean_statement_sha256": "2486bbc44e690835287420916b8bae54032b276d82672087d54beb80508ed4b2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. For every V : Finset PNat, diophantineGraph_edges proves ((diophantineGraph V).edgeSet.ncard : R) <= 2 * V.card + 15^(1/3) * V.card^(5/3), matching edge count (isomorphism-invariant and finite on V) verbatim for all m = V.card."
+    },
+    {
+      "id": "C10",
+      "is_main": true,
+      "informal_statement": "Theorem 2(iii), chromatic number, assuming Bennett's Theorem 3.2. For every finite set V of positive integers with m = |V|, D(V) has a proper colouring with some number k <= 5 + 5 m^(2/3) of colours.",
+      "lean_theorem": "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+      "lean_statement_sha256": "75c3d3e30f5b86dfdc1a3156a5f390e3223c4ff5d54f37d8761f5c86b939bed2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Lean proves this claim only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. For every V : Finset PNat, diophantineGraph_colorable gives k : N with (k : R) <= 5 + 5 * V.card^(2/3) and (diophantineGraph V).Colorable k, which for finite simple graphs is equivalent to chromatic number at most 5 + 5 m^{2/3} (and invariant under isomorphism)."
+    },
+    {
+      "id": "C11",
+      "is_main": true,
+      "informal_statement": "For every nonzero integer n, the two distinct positive integers 1 and (|n| + 1)^2 - n have infinitely many common neighbours in G_n, and in particular infinitely many common neighbours larger than both.",
+      "lean_theorem": "NoK1616DiophantineGraphs.two_labels_common_neighbours",
+      "lean_statement_sha256": "741d63601fe72604b6bfb0bc1045fdd3240187d0257c448f0670c2679bd89471",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.two_labels_common_neighbours_nonvacuous",
+      "justification": "Proved unconditionally in Lean (no external theorem premise). For every n != 0, two_labels_common_neighbours exhibits b : PNat with (b : Z) = (|n| + 1)^2 - n and 1 < b (uniquely pinning b and ensuring distinctness from 1) such that both (shiftGraph n).commonNeighbors 1 b and its subset {x | x in commonNeighbors 1 b and 1 < x and b < x} are infinite."
+    },
+    {
+      "id": "C12",
+      "is_main": true,
+      "informal_statement": "Thus the conclusion of Theorem 1 fails for every n if three labels a < b < c are replaced by two labels.",
+      "lean_theorem": "NoK1616DiophantineGraphs.two_labels_infinite",
+      "lean_statement_sha256": "4d5a5530700cb6312ee1cfa538dd4b5f5ada05c50eb42865d5794a34a602aeca",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "NoK1616DiophantineGraphs.two_labels_infinite_nonvacuous",
+      "justification": "Proved unconditionally in Lean (no external theorem premise). For every n != 0, two_labels_infinite exhibits b : N with (b : Z) = (|n| + 1)^2 - n and 1 < b such that infinitely many x > max b ((10 * |n|)^6) satisfy IsSquare (1 * x + n) and IsSquare (b * x + n) (refuting the two-label analogue of Theorem 1(a)), and infinitely many x > b do so as well (refuting the two-label analogue of Theorem 1(b) at n = 1)."
+    },
+    {
+      "id": "C13",
+      "is_main": true,
+      "informal_statement": "Theorems 1, 2 and 3 together, as quoted in C1 to C12. [Theorem context: Theorems 1, 2 and 3 in one statement, assuming Bennett's Theorem 3.2: the conjunction of the twelve statements above.]",
+      "lean_theorem": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "lean_statement_sha256": "a2fc3006d9211925e1cb155a98a4168af0631db96c2983dd5fe5c9fb4df2892e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Lean proves this combined theorem only under Bennett's Theorem 3.2 (BennettTheorem32, M. A. Bennett, On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498 (1998), Theorem 3.2), passed as the explicit premise hB. diophantine_graphs_main is the exact conjunction of all 12 individual statements above (noting that conjuncts 3, 11, and 12 sit inside the implication from hB here while their standalone theorems mem_commonNbrs_iff_adj, two_labels_common_neighbours, and two_labels_infinite are proved unconditionally)."
+    }
+  ],
+  "external_hypotheses": [
+    {
+      "name": "BennettTheorem32",
+      "class": "external_literature_not_in_mathlib",
+      "citation": "Theorem 3.2 in M. A. Bennett (1998), On the number of solutions of simultaneous Pell equations, J. reine angew. Math. 498, 173–199, doi:10.1515/crll.1998.049"
+    }
+  ],
+  "open_problems": []
+}

@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NoK1616DiophantineGraphs.large_common_neighbours",
+    "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+    "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj",
+    "NoK1616DiophantineGraphs.shiftGraph_one_free",
+    "NoK1616DiophantineGraphs.diophantineGraph_free",
+    "NoK1616DiophantineGraphs.problem_6_5_negative",
+    "NoK1616DiophantineGraphs.no_square_product_sets",
+    "NoK1616DiophantineGraphs.bipartite_square_bound",
+    "NoK1616DiophantineGraphs.diophantineGraph_edges",
+    "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+    "NoK1616DiophantineGraphs.two_labels_common_neighbours",
+    "NoK1616DiophantineGraphs.two_labels_infinite",
+    "NoK1616DiophantineGraphs.diophantine_graphs_main"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

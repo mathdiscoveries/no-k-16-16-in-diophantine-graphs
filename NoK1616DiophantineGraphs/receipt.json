@@ -1,0 +1,2310 @@
+{
+  "status": "PASS",
+  "verify_file": "NoK1616DiophantineGraphs/Verify.lean",
+  "declarations_verified": 153,
+  "axioms_stdout_sha256": "f8726c2404b7bba8f035160fdaaf7533c2b22c1298d5d6670ad7bb80f0b5aaef",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 83,
+      "kind": "division_operator",
+      "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+      "snippet": "max |Real.sqrt (1 + (a₀ : ℝ) / (N : ℝ)) - (p₀ : ℝ) / (q : ℝ)|",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 83,
+      "kind": "junk_value_api",
+      "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+      "api": "Real.sqrt",
+      "snippet": "max |Real.sqrt (1 + (a₀ : ℝ) / (N : ℝ)) - (p₀ : ℝ) / (q : ℝ)|",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "division_operator",
+      "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+      "snippet": "1 + Real.log (33 * (N : ℝ) * bennettUpsilon a₀ a₁ a₂) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "junk_value_api",
+      "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+      "api": "Real.log",
+      "snippet": "1 + Real.log (33 * (N : ℝ) * bennettUpsilon a₀ a₁ a₂) /",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 59,
+      "kind": "division_operator",
+      "declaration": "NoK1616DiophantineGraphs.bennettUpsilon",
+      "snippet": "((a₂ - a₀ : ℤ) : ℝ) ^ 2 * ((a₂ - a₁ : ℤ) : ℝ) ^ 2 / ((2 * a₂ - a₀ - a₁ : ℤ) : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 160,
+      "kind": "junk_value_api",
+      "declaration": "NoK1616DiophantineGraphs.bipartite_square_bound",
+      "api": "Real.log",
+      "snippet": "(min A.card B.card : ℝ) ≤ 34153 * Real.log (2 + |(n : ℝ)|)",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 109,
+      "kind": "junk_value_api",
+      "declaration": "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+      "api": ".ncard",
+      "snippet": "{x ∈ commonNbrs 1 a b c | c < x}.Finite ∧ {x ∈ commonNbrs 1 a b c | c < x}.ncard ≤ 13",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 176,
+      "kind": "division_operator",
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+      "snippet": "∃ k : ℕ, (k : ℝ) ≤ 5 + 5 * (V.card : ℝ) ^ ((2 : ℝ) / 3) ∧ (diophantineGraph V).Colorable k",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 168,
+      "kind": "division_operator",
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "snippet": "2 * V.card + (15 : ℝ) ^ ((1 : ℝ) / 3) * (V.card : ℝ) ^ ((5 : ℝ) / 3)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 167,
+      "kind": "junk_value_api",
+      "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+      "api": ".ncard",
+      "snippet": "((diophantineGraph V).edgeSet.ncard : ℝ) ≤",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 228,
+      "kind": "division_operator",
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "snippet": "2 * V.card + (15 : ℝ) ^ ((1 : ℝ) / 3) * (V.card : ℝ) ^ ((5 : ℝ) / 3)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 211,
+      "kind": "junk_value_api",
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "api": ".ncard",
+      "snippet": "{x ∈ commonNbrs n a b c | max c ((10 * n.natAbs) ^ 6) < x}.ncard ≤ 13) ∧",
+      "details": [
+        ".ncard",
+        "Real.log",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 231,
+      "kind": "nat_truncating_sub",
+      "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+      "snippet": "(∀ n : ℤ, n ≠ 0 → ∃ b : ℕ+, (b : ℤ) = ((n.natAbs : ℤ) + 1) ^ 2 - n ∧ 1 < b ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 101,
+      "kind": "junk_value_api",
+      "declaration": "NoK1616DiophantineGraphs.large_common_neighbours",
+      "api": ".ncard",
+      "snippet": "{x ∈ commonNbrs n a b c | max c ((10 * n.natAbs) ^ 6) < x}.ncard ≤ 13",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 183,
+      "kind": "nat_truncating_sub",
+      "declaration": "NoK1616DiophantineGraphs.two_labels_common_neighbours",
+      "snippet": "∃ b : ℕ+, (b : ℤ) = ((n.natAbs : ℤ) + 1) ^ 2 - n ∧ 1 < b ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 194,
+      "kind": "nat_truncating_sub",
+      "declaration": "NoK1616DiophantineGraphs.two_labels_infinite",
+      "snippet": "∃ b : ℕ, (b : ℤ) = ((n.natAbs : ℤ) + 1) ^ 2 - n ∧ 1 < b ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 14,
+    "exact_lean_claims": 14,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 14,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "NoK1616DiophantineGraphs.shiftGraph_one_free_nonvacuous": "Exists fun s => Exists fun t => Exists fun x => Exists fun x => True",
+      "NoK1616DiophantineGraphs.zero_not_mem_commonNbrs": "Not (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 1 3 8) 0)",
+      "NoK1616DiophantineGraphs.abs_det_three_le": "∀ (p₁ p₂ p₃ q₁ q₂ q₃ r₁ r₂ r₃ U Q₁ Q₂ Q₃ R₁ R₂ R₃ : Real),   Real.instLE.le (abs p₁) U →     Real.instLE.le (abs p₂) U →       Real.instLE.le (abs p₃) U →         Real.instLE.le (abs q₁) Q₁ →           Real.instLE.le (abs q₂) Q₂ →             Real.instLE.le (abs q₃) Q₃ →               Real.instLE.le (abs r₁) R₁ →                 Real.instLE.le (abs r₂) R₂ →                   Real.instLE.le (abs r₃) R₃ →                     Real.instLE.le                       (abs                         (EquivLike.toFunLike.coe Matrix.of                             (Matrix.vecCons (Matrix.vecCons p₁ (Matrix.vecCons q₁ (Matrix.vecCons r₁ Matrix.vecEmpty)))                               (Matrix.vecCons                                 (Matrix.vecCons p₂ (Matrix.vecCons q₂ (Matrix.vecCons r₂ Matrix.vecEmpty)))                                 (Matrix.vecCons                                   (Matrix.vecCons p₃ (Matrix.vecCons q₃ (Matrix.vecCons r₃ Matrix.vecEmpty)))                                   Matrix.vecEmpty)))).det)                       (instHAdd.hAdd                         (instHAdd.hAdd                           (instHAdd.hAdd                             (instHAdd.hAdd                               (instHAdd.hAdd (instHMul.hMul (instHMul.hMul U Q₂) R₃)                                 (instHMul.hMul (instHMul.hMul U Q₃) R₂))                               (instHMul.hMul (instHMul.hMul U Q₁) R₃))                             (instHMul.hMul (instHMul.hMul U Q₃) R₁))                           (instHMul.hMul (instHMul.hMul U Q₁) R₂))                         (instHMul.hMul (instHMul.hMul U Q₂) R₁))",
+      "NoK1616DiophantineGraphs.abs_mul_three_le": "∀ {p q r U Q R : Real},   Real.instLE.le (abs p) U →     Real.instLE.le (abs q) Q →       Real.instLE.le (abs r) R →         Real.instLE.le (abs (instHMul.hMul (instHMul.hMul p q) r)) (instHMul.hMul (instHMul.hMul U Q) R)",
+      "NoK1616DiophantineGraphs.approx_step": "∀ (n a a₁ a₃ b₁ b₂ r s t z : Real),   Real.instLE.le 1 a₁ →     Real.instLE.le a₁ a →       Real.instLT.lt a a₃ →         Real.instLT.lt (abs n) b₁ →           Ne n 0 →             Real.instLT.lt 0 r →               Real.instLT.lt 0 s →                 Real.instLT.lt 0 t →                   Real.instLT.lt 0 z →                     Eq (instHPow.hPow r 2) (instHAdd.hAdd (instHMul.hMul a b₁) n) →                       Eq (instHPow.hPow s 2) (instHAdd.hAdd (instHMul.hMul a b₂) n) →                         Eq (instHPow.hPow t 2) (instHAdd.hAdd (instHMul.hMul a₃ b₁) n) →                           Eq (instHPow.hPow z 2) (instHAdd.hAdd (instHMul.hMul a₃ b₂) n) →                             Real.instLT.lt                               (abs                                 (instHSub.hSub                                   (instHAdd.hAdd 1                                       (instHDiv.hDiv (instHMul.hMul n (instHSub.hSub a₃ a))                                         (instHMul.hMul a (instHPow.hPow t 2)))).sqrt                                   (instHDiv.hDiv (instHMul.hMul (instHMul.hMul a₃ r) s)                                     (instHMul.hMul (instHMul.hMul a t) z))))                               (instHDiv.hDiv (instHMul.hMul a₃ (abs n)) (instHMul.hMul a₁ (instHPow.hPow z 2)))",
+      "NoK1616DiophantineGraphs.bennettLambda_ne_one": "Ne (NoK1616DiophantineGraphs.bennettLambda 0 1 2 1000) 1",
+      "NoK1616DiophantineGraphs.bennettUpsilon_zero_one_two": "Eq (NoK1616DiophantineGraphs.bennettUpsilon 0 1 2) (4 / 3)",
+      "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three": "Eq (NoK1616DiophantineGraphs.bennettUpsilon 0 2 3) (36 / 5)",
+      "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three_ne": "Ne (NoK1616DiophantineGraphs.bennettUpsilon 0 2 3) (9 / 4)",
+      "NoK1616DiophantineGraphs.bennett_excludes_exact": "Not   (And NoK1616DiophantineGraphs.BennettTheorem32     (Exists fun p₀ =>       Exists fun p₁ =>         Exists fun p₂ =>           Exists fun q =>             And (Ne q 0)               (Eq                 (Real.instMax.max                   (abs                     (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv (Int.cast 0) (Int.cast 1000))).sqrt                       (instHDiv.hDiv p₀.cast q.cast)))                   (Real.instMax.max                     (abs                       (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv (Int.cast 1) (Int.cast 1000))).sqrt                         (instHDiv.hDiv p₁.cast q.cast)))                     (abs                       (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv (Int.cast 2) (Int.cast 1000))).sqrt                         (instHDiv.hDiv p₂.cast q.cast)))))                 0)))",
+      "NoK1616DiophantineGraphs.bennett_zero_one_two": "NoK1616DiophantineGraphs.BennettTheorem32 →   Real.instLT.lt     (instHMul.hMul       (Real.instInv.inv         (instHMul.hMul (instHMul.hMul 130 (Int.cast 1000)) (NoK1616DiophantineGraphs.bennettUpsilon 0 1 2)))       (instHPow.hPow (abs (Int.cast 1)) (Real.instNeg.neg (NoK1616DiophantineGraphs.bennettLambda 0 1 2 1000))))     (Real.instMax.max       (abs         (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv (Int.cast 0) (Int.cast 1000))).sqrt           (instHDiv.hDiv (Int.cast 1) (Int.cast 1))))       (Real.instMax.max         (abs           (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv (Int.cast 1) (Int.cast 1000))).sqrt             (instHDiv.hDiv (Int.cast 1) (Int.cast 1))))         (abs           (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv (Int.cast 2) (Int.cast 1000))).sqrt             (instHDiv.hDiv (Int.cast 1) (Int.cast 1))))))",
+      "NoK1616DiophantineGraphs.biclique_core": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (A B : Finset Nat),     instLENat.le 16 B.card →       (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x) →         (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y) →           (∀ (x : Nat),               SetLike.instMembership.mem A x →                 ∀ (y : Nat),                   SetLike.instMembership.mem B y → IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) 1)) →             ∀ (a₁ a₂ a₃ : Nat),               SetLike.instMembership.mem A a₁ →                 SetLike.instMembership.mem A a₂ →                   SetLike.instMembership.mem A a₃ →                     instLTNat.lt a₁ a₂ →                       instLTNat.lt a₂ a₃ →                         ∀ (b₁ b₂ b₃ : Nat),                           (∀ (s : Nat), SetLike.instMembership.mem B s → instLTNat.lt s b₃ → Or (Eq s b₁) (Eq s b₂)) →                             instLTNat.lt a₃ b₃ → False",
+      "NoK1616DiophantineGraphs.bipartite_core": "∀ (n : Int),   Ne n 0 →     (∀ (a b c : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               And                 (Set.ofPred fun x =>                     And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                       (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).Finite                 (instLENat.le                   (Set.ofPred fun x =>                       And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                         (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).ncard                   19)) →       ∀ (A B : Finset Nat),         (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x) →           (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y) →             (∀ (x : Nat),                 SetLike.instMembership.mem A x →                   ∀ (y : Nat),                     SetLike.instMembership.mem B y → IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) n)) →               instLENat.le 23 A.card →                 instLENat.le 23 B.card →                   ∀ (a₁ a₂ a₃ b₁ b₂ b₃ : Nat),                     SetLike.instMembership.mem A a₁ →                       SetLike.instMembership.mem A a₂ →                         SetLike.instMembership.mem A a₃ →                           instLTNat.lt a₁ a₂ →                             instLTNat.lt a₂ a₃ →                               SetLike.instMembership.mem B b₁ →                                 SetLike.instMembership.mem B b₂ →                                   SetLike.instMembership.mem B b₃ →                                     instLTNat.lt b₁ b₂ →                                       instLTNat.lt b₂ b₃ →                                         (∀ (s : Nat),                                             SetLike.instMembership.mem B s →                                               instLTNat.lt s b₃ → Or (Eq s b₁) (Eq s b₂)) →                                           instLENat.le a₃ b₃ →                                             Real.instLE.le (Real.instMin.min A.card.cast B.card.cast)                                               (instHMul.hMul 34153 (Real.log (instHAdd.hAdd 2 (abs n.cast))))",
+      "NoK1616DiophantineGraphs.bipartite_square_bound": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (A B : Finset Nat),         A.Nonempty →           B.Nonempty →             (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x) →               (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y) →                 (∀ (x : Nat),                     SetLike.instMembership.mem A x →                       ∀ (y : Nat),                         SetLike.instMembership.mem B y → IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) n)) →                   Real.instLE.le (Real.instMin.min A.card.cast B.card.cast)                     (instHMul.hMul 34153 (Real.log (instHAdd.hAdd 2 (abs n.cast))))",
+      "NoK1616DiophantineGraphs.bipartite_square_bound_nonvacuous": "Exists fun n =>   Exists fun x =>     Exists fun A => Exists fun B => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "NoK1616DiophantineGraphs.bipartite_square_bound_of": "∀ (n : Int),   Ne n 0 →     (∀ (a b c : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               And                 (Set.ofPred fun x =>                     And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                       (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).Finite                 (instLENat.le                   (Set.ofPred fun x =>                       And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                         (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).ncard                   19)) →       ∀ (A B : Finset Nat),         A.Nonempty →           B.Nonempty →             (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x) →               (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y) →                 (∀ (x : Nat),                     SetLike.instMembership.mem A x →                       ∀ (y : Nat),                         SetLike.instMembership.mem B y → IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) n)) →                   Real.instLE.le (Real.instMin.min A.card.cast B.card.cast)                     (instHMul.hMul 34153 (Real.log (instHAdd.hAdd 2 (abs n.cast))))",
+      "NoK1616DiophantineGraphs.bounded_bipartite_bound": "∀ (n : Int),   Ne n 0 →     ∀ (A' B' : Finset Nat),       A'.Nonempty →         B'.Nonempty →           (∀ (a : Nat),               SetLike.instMembership.mem A' a →                 And (instLENat.le 1 a) (instLENat.le a (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6))) →             (∀ (b : Nat),                 SetLike.instMembership.mem B' b →                   And (instLENat.le 1 b) (instLENat.le b (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6))) →               (∀ (a : Nat),                   SetLike.instMembership.mem A' a →                     ∀ (b : Nat),                       SetLike.instMembership.mem B' b → IsSquare (instHAdd.hAdd (instHMul.hMul a.cast b.cast) n)) →                 Real.instLE.le (Real.instMin.min A'.card.cast B'.card.cast)                   (instHDiv.hDiv (instHMul.hMul 102400 (Real.log (instHAdd.hAdd 2 (abs n.cast)))) 3)",
+      "NoK1616DiophantineGraphs.card_filter_ge_third": "∀ (S : Finset Nat) (u₁ u₂ u₃ : Nat),   (∀ (s : Nat), SetLike.instMembership.mem S s → instLTNat.lt s u₃ → Or (Eq s u₁) (Eq s u₂)) →     instLENat.le (instHSub.hSub S.card 2) (Finset.filter (fun s => instLENat.le u₃ s) S).card",
+      "NoK1616DiophantineGraphs.card_filter_gt_third": "∀ (S : Finset Nat) (u₁ u₂ u₃ : Nat),   (∀ (s : Nat), SetLike.instMembership.mem S s → instLTNat.lt s u₃ → Or (Eq s u₁) (Eq s u₂)) →     instLENat.le (instHSub.hSub S.card 3) (Finset.filter (fun s => instLTNat.lt u₃ s) S).card",
+      "NoK1616DiophantineGraphs.card_filter_subset_lowNbrs_le": "(∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               15)) →   ∀ (W T : Finset PNat),     Eq T.card 3 →       instLENat.le (Finset.filter (fun v => Finset.instPartialOrder.le T (NoK1616DiophantineGraphs.lowNbrs W v)) W).card         15",
+      "NoK1616DiophantineGraphs.card_pairs_eq": "∀ (S : Finset Nat) (p : Nat),   Eq (Finset.filter (fun q => Eq q.fst.cast q.snd.cast) (Finset.instSProd.sprod S S)).card     (instHAdd.hAdd S.card (Finset.filter (fun q => Eq q.fst.cast q.snd.cast) S.offDiag).card)",
+      "NoK1616DiophantineGraphs.chain_H": "∀ (H : Nat),   instLENat.le 1 H →     ∀ (x : Nat → Nat),       instLTNat.lt H (x 0) →         instLTNat.lt H (x 1) →           instLTNat.lt (x 6) (x 7) →             (∀ (i : Nat),                 instLTNat.lt (instHAdd.hAdd i 2) 14 →                   instLTNat.lt (instHMul.hMul (instHPow.hPow (x i) 3) (x (instHAdd.hAdd i 1)))                     (instHMul.hMul (instHPow.hPow H 2) (x (instHAdd.hAdd i 2)))) →               (instLTNat.lt (instHPow.hPow H 22) (x 6) → instLTNat.lt (x 13) (instHPow.hPow (x 6) 120)) → False",
+      "NoK1616DiophantineGraphs.chain_c": "∀ (c : Nat),   instLENat.le 1 c →     ∀ (x : Nat → Nat),       instLTNat.lt c (x 0) →         instLTNat.lt c (x 1) →           instLTNat.lt (x 6) (x 7) →             (∀ (i : Nat),                 instLTNat.lt (instHAdd.hAdd i 2) 14 →                   instLTNat.lt (instHMul.hMul (instHMul.hMul 7 (instHPow.hPow (x i) 3)) (x (instHAdd.hAdd i 1)))                     (instHMul.hMul c (x (instHAdd.hAdd i 2)))) →               (instLTNat.lt (instHMul.hMul (instHPow.hPow 9 27) (instHPow.hPow c 17)) (x 6) →                   instLTNat.lt (x 13) (instHPow.hPow (x 6) 120)) →                 False",
+      "NoK1616DiophantineGraphs.chain_phase_two": "∀ (d : Nat),   instLENat.le 1 d →     ∀ (x : Nat → Nat),       Eq (x 6) d →         instLTNat.lt (x 6) (x 7) →           (∀ (i : Nat),               instLENat.le 6 i →                 instLTNat.lt (instHAdd.hAdd i 2) 14 →                   instLTNat.lt (instHMul.hMul (instHPow.hPow (x i) 30) (instHPow.hPow (x (instHAdd.hAdd i 1)) 10))                     (instHMul.hMul d (instHPow.hPow (x (instHAdd.hAdd i 2)) 10))) →             instLTNat.lt (x 13) (instHPow.hPow d 120) → False",
+      "NoK1616DiophantineGraphs.chain_step_H": "∀ {H xi xj xk ei ej ek : Nat},   instLTNat.lt 0 H →     instLENat.le (instHPow.hPow H ei) xi →       instLENat.le (instHPow.hPow H ej) xj →         instLTNat.lt (instHMul.hMul (instHPow.hPow xi 3) xj) (instHMul.hMul (instHPow.hPow H 2) xk) →           Eq (instHAdd.hAdd (instHMul.hMul 3 ei) ej) (instHAdd.hAdd ek 2) → instLTNat.lt (instHPow.hPow H ek) xk",
+      "NoK1616DiophantineGraphs.chain_step_c": "∀ {c xi xj xk fi fj fk ei ej ek : Nat},   instLTNat.lt 0 c →     instLENat.le (instHMul.hMul (instHPow.hPow 7 fi) (instHPow.hPow c ei)) xi →       instLENat.le (instHMul.hMul (instHPow.hPow 7 fj) (instHPow.hPow c ej)) xj →         instLTNat.lt (instHMul.hMul (instHMul.hMul 7 (instHPow.hPow xi 3)) xj) (instHMul.hMul c xk) →           Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 3 fi) fj) 1) fk →             Eq (instHAdd.hAdd (instHMul.hMul 3 ei) ej) (instHAdd.hAdd ek 1) →               instLTNat.lt (instHMul.hMul (instHPow.hPow 7 fk) (instHPow.hPow c ek)) xk",
+      "NoK1616DiophantineGraphs.chain_step_d": "∀ {d xi xj xk ei ej ek : Nat},   instLENat.le (instHPow.hPow d ei) (instHPow.hPow xi 10) →     instLENat.le (instHPow.hPow d ej) (instHPow.hPow xj 10) →       instLTNat.lt (instHMul.hMul (instHPow.hPow xi 30) (instHPow.hPow xj 10)) (instHMul.hMul d (instHPow.hPow xk 10)) →         Eq (instHAdd.hAdd (instHMul.hMul 3 ei) ej) (instHAdd.hAdd ek 1) →           instLTNat.lt (instHPow.hPow d ek) (instHPow.hPow xk 10)",
+      "NoK1616DiophantineGraphs.charSum_ge": "∀ {F : Type u_1} [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (n : F) {u : F},   Ne u 0 →     ∀ (V : Finset F),       (∀ (v : F), SetLike.instMembership.mem V v → IsSquare (instHAdd.hAdd (instHMul.hMul u v) n)) →         Int.instLEInt.le (instHSub.hSub V.card.cast 1)           (V.sum fun v => (MulChar.instFunLike F Int).coe (quadraticChar F) (instHAdd.hAdd (instHMul.hMul u v) n))",
+      "NoK1616DiophantineGraphs.col_relation": "∀ {α β γ ra rb rc a b c j n : Real},   Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul α ra) (instHMul.hMul β rb)) (instHMul.hMul γ rc)) 0 →     Eq (instHPow.hPow ra 2) (instHAdd.hAdd (instHMul.hMul a j) n) →       Eq (instHPow.hPow rb 2) (instHAdd.hAdd (instHMul.hMul b j) n) →         Eq (instHPow.hPow rc 2) (instHAdd.hAdd (instHMul.hMul c j) n) →           Eq             (instHAdd.hAdd               (instHAdd.hAdd                 (instHMul.hMul                   (instHSub.hSub                     (instHMul.hMul                       (instHMul.hMul (instHMul.hMul (instHMul.hMul 4 (instHPow.hPow α 2)) (instHPow.hPow β 2)) a) b)                     (instHPow.hPow                       (instHSub.hSub                         (instHSub.hSub (instHMul.hMul (instHPow.hPow γ 2) c) (instHMul.hMul (instHPow.hPow α 2) a))                         (instHMul.hMul (instHPow.hPow β 2) b))                       2))                   (instHPow.hPow j 2))                 (instHMul.hMul                   (instHSub.hSub                     (instHMul.hMul                       (instHMul.hMul (instHMul.hMul (instHMul.hMul 4 (instHPow.hPow α 2)) (instHPow.hPow β 2)) n)                       (instHAdd.hAdd a b))                     (instHMul.hMul                       (instHMul.hMul 2                         (instHSub.hSub                           (instHSub.hSub (instHMul.hMul (instHPow.hPow γ 2) c) (instHMul.hMul (instHPow.hPow α 2) a))                           (instHMul.hMul (instHPow.hPow β 2) b)))                       (instHMul.hMul n                         (instHSub.hSub (instHSub.hSub (instHPow.hPow γ 2) (instHPow.hPow α 2)) (instHPow.hPow β 2)))))                   j))               (instHSub.hSub                 (instHMul.hMul (instHMul.hMul (instHMul.hMul 4 (instHPow.hPow α 2)) (instHPow.hPow β 2))                   (instHPow.hPow n 2))                 (instHPow.hPow                   (instHMul.hMul n                     (instHSub.hSub (instHSub.hSub (instHPow.hPow γ 2) (instHPow.hPow α 2)) (instHPow.hPow β 2)))                   2)))             0",
+      "NoK1616DiophantineGraphs.commonNbrs_growth": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (a b c d e : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) d →                 Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) e →                   instLTNat.lt d e →                     instLTNat.lt                         (instHMul.hMul (instHPow.hPow (instHMul.hMul 9 c) 17)                           (instHPow.hPow (instHMul.hMul 9 n.natAbs) 10))                         d →                       instLTNat.lt e (instHPow.hPow d 120)",
+      "NoK1616DiophantineGraphs.common_neighbours_le_nineteen": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (a b c : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               And                 (Set.ofPred fun x =>                     And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                       (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).Finite                 (instLENat.le                   (Set.ofPred fun x =>                       And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                         (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).ncard                   19)",
+      "NoK1616DiophantineGraphs.common_neighbours_le_thirteen": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (a b c : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               And                 (Set.ofPred fun x =>                     And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                       (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).Finite                 (instLENat.le                   (Set.ofPred fun x =>                       And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                         (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).ncard                   13)",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               13)",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one_le_fifteen": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               15)",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one_le_thirteen": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               13)",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one_nonvacuous": "Exists fun a => Exists fun b => Exists fun c => Exists fun x => Exists fun x => Exists fun x => True",
+      "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_diophantineGraph": "(completeBipartiteGraph (Fin 2) (Fin 2)).IsContained   (NoK1616DiophantineGraphs.diophantineGraph     (Finset.instInsert.insert 1       (Finset.instInsert.insert 3 (Finset.instInsert.insert 8 (Finset.instSingleton.singleton 120)))))",
+      "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_shiftGraph_one": "(completeBipartiteGraph (Fin 2) (Fin 2)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)",
+      "NoK1616DiophantineGraphs.core_Omega": "∀ (m a₁ a₂ a₃ b₁ T U : Real),   Real.instLE.le 1 m →     Real.instLE.le 1 a₁ →       Real.instLE.le (instHAdd.hAdd a₁ 1) a₂ →         Real.instLE.le (instHAdd.hAdd a₂ 1) a₃ →           Real.instLE.le 7 a₃ →             Real.instLT.lt (instHMul.hMul (instHPow.hPow a₃ 17) (instHPow.hPow m 10)) b₁ →               Real.instLT.lt 0 T →                 Real.instLT.lt T (instHMul.hMul (instHMul.hMul 2 a₃) b₁) →                   Real.instLT.lt 0 U →                     Real.instLT.lt U                         (instHDiv.hDiv (instHPow.hPow (instHMul.hMul (instHMul.hMul m (instHSub.hSub a₃ a₁)) a₂) 3) 2) →                       Real.instLT.lt                         (instHMul.hMul                           (instHMul.hMul                             (instHMul.hMul                               (instHMul.hMul                                 (instHMul.hMul (instHMul.hMul 130 (instHPow.hPow a₁ 2)) (instHPow.hPow a₂ 3)) a₃)                               (instHPow.hPow T 2))                             m)                           U)                         (instHPow.hPow b₁ 3)",
+      "NoK1616DiophantineGraphs.core_X": "∀ (m a₁ a₂ a₃ b₁ T : Real),   Real.instLE.le 1 m →     Real.instLE.le 1 a₁ →       Real.instLE.le (instHAdd.hAdd a₁ 1) a₂ →         Real.instLE.le (instHAdd.hAdd a₂ 1) a₃ →           Real.instLE.le 7 a₃ →             Real.instLT.lt m b₁ →               Real.instLT.lt 0 T →                 Real.instLE.le T (instHAdd.hAdd (instHMul.hMul a₃ b₁) m) →                   Real.instLT.lt                     (instHDiv.hDiv (instHMul.hMul 1.7 (instHPow.hPow (instHMul.hMul (instHMul.hMul a₁ a₂) T) 2))                       (instHMul.hMul (instHPow.hPow m 6)                         (instHMul.hMul                           (instHMul.hMul                             (instHMul.hMul                               (instHMul.hMul (instHMul.hMul (instHPow.hPow a₁ 2) (instHPow.hPow a₂ 2))                                 (instHPow.hPow a₃ 2))                               (instHPow.hPow (instHSub.hSub a₃ a₁) 2))                             (instHPow.hPow (instHSub.hSub a₃ a₂) 2))                           (instHPow.hPow (instHSub.hSub a₂ a₁) 2))))                     (instHPow.hPow b₁ 2)",
+      "NoK1616DiophantineGraphs.core_Y": "∀ (m a₁ a₂ a₃ b₁ T U : Real),   Real.instLE.le 1 m →     Real.instLE.le 1 a₁ →       Real.instLE.le (instHAdd.hAdd a₁ 1) a₂ →         Real.instLE.le (instHAdd.hAdd a₂ 1) a₃ →           Real.instLT.lt (instHMul.hMul (instHPow.hPow a₃ 17) (instHPow.hPow m 10)) b₁ →             Real.instLT.lt (instHDiv.hDiv (instHMul.hMul a₃ b₁) 2) T →               Real.instLT.lt 0 U →                 Real.instLT.lt U                     (instHDiv.hDiv (instHPow.hPow (instHMul.hMul (instHMul.hMul m (instHSub.hSub a₃ a₁)) a₂) 3) 2) →                   Real.instLT.lt b₁                     (instHPow.hPow                       (instHDiv.hDiv                         (instHDiv.hDiv (instHMul.hMul 1.7 (instHPow.hPow (instHMul.hMul (instHMul.hMul a₁ a₂) T) 2))                           (instHMul.hMul (instHPow.hPow m 6)                             (instHMul.hMul                               (instHMul.hMul                                 (instHMul.hMul                                   (instHMul.hMul (instHMul.hMul (instHPow.hPow a₁ 2) (instHPow.hPow a₂ 2))                                     (instHPow.hPow a₃ 2))                                   (instHPow.hPow (instHSub.hSub a₃ a₁) 2))                                 (instHPow.hPow (instHSub.hSub a₃ a₂) 2))                               (instHPow.hPow (instHSub.hSub a₂ a₁) 2))))                         (instHMul.hMul (instHMul.hMul 33 (instHMul.hMul (instHMul.hMul a₁ a₂) T)) U))                       10)",
+      "NoK1616DiophantineGraphs.core_product_le": "∀ (a₁ a₂ a₃ : Real),   Real.instLE.le 1 a₁ →     Real.instLE.le (instHAdd.hAdd a₁ 1) a₂ →       Real.instLE.le (instHAdd.hAdd a₂ 1) a₃ →         Real.instLE.le           (instHMul.hMul             (instHMul.hMul               (instHMul.hMul (instHMul.hMul a₁ (instHPow.hPow a₂ 4)) (instHPow.hPow (instHSub.hSub a₃ a₁) 5))               (instHPow.hPow (instHSub.hSub a₃ a₂) 2))             (instHPow.hPow (instHSub.hSub a₂ a₁) 2))           (instHDiv.hDiv (instHPow.hPow a₃ 14) 64)",
+      "NoK1616DiophantineGraphs.det_divided_differences": "∀ (F₁₁ F₁₂ F₁₃ F₂₁ F₂₂ F₂₃ F₃₁ F₃₂ F₃₃ t₁ t₂ t₃ : Real),   Ne (instHSub.hSub t₂ t₁) 0 →     Ne (instHSub.hSub t₃ t₂) 0 →       Ne (instHSub.hSub t₃ t₁) 0 →         Eq           (EquivLike.toFunLike.coe Matrix.of               (Matrix.vecCons (Matrix.vecCons F₁₁ (Matrix.vecCons F₁₂ (Matrix.vecCons F₁₃ Matrix.vecEmpty)))                 (Matrix.vecCons (Matrix.vecCons F₂₁ (Matrix.vecCons F₂₂ (Matrix.vecCons F₂₃ Matrix.vecEmpty)))                   (Matrix.vecCons (Matrix.vecCons F₃₁ (Matrix.vecCons F₃₂ (Matrix.vecCons F₃₃ Matrix.vecEmpty)))                     Matrix.vecEmpty)))).det           (instHMul.hMul             (instHMul.hMul (instHMul.hMul (instHSub.hSub t₂ t₁) (instHSub.hSub t₃ t₂)) (instHSub.hSub t₃ t₁))             (EquivLike.toFunLike.coe Matrix.of                 (Matrix.vecCons                   (Matrix.vecCons F₁₁                     (Matrix.vecCons (instHDiv.hDiv (instHSub.hSub F₁₂ F₁₁) (instHSub.hSub t₂ t₁))                       (Matrix.vecCons                         (instHDiv.hDiv                           (instHSub.hSub (instHDiv.hDiv (instHSub.hSub F₁₃ F₁₂) (instHSub.hSub t₃ t₂))                             (instHDiv.hDiv (instHSub.hSub F₁₂ F₁₁) (instHSub.hSub t₂ t₁)))                           (instHSub.hSub t₃ t₁))                         Matrix.vecEmpty)))                   (Matrix.vecCons                     (Matrix.vecCons F₂₁                       (Matrix.vecCons (instHDiv.hDiv (instHSub.hSub F₂₂ F₂₁) (instHSub.hSub t₂ t₁))                         (Matrix.vecCons                           (instHDiv.hDiv                             (instHSub.hSub (instHDiv.hDiv (instHSub.hSub F₂₃ F₂₂) (instHSub.hSub t₃ t₂))                               (instHDiv.hDiv (instHSub.hSub F₂₂ F₂₁) (instHSub.hSub t₂ t₁)))                             (instHSub.hSub t₃ t₁))                           Matrix.vecEmpty)))                     (Matrix.vecCons                       (Matrix.vecCons F₃₁                         (Matrix.vecCons (instHDiv.hDiv (instHSub.hSub F₃₂ F₃₁) (instHSub.hSub t₂ t₁))                           (Matrix.vecCons                             (instHDiv.hDiv                               (instHSub.hSub (instHDiv.hDiv (instHSub.hSub F₃₃ F₃₂) (instHSub.hSub t₃ t₂))                                 (instHDiv.hDiv (instHSub.hSub F₃₂ F₃₁) (instHSub.hSub t₂ t₁)))                               (instHSub.hSub t₃ t₁))                             Matrix.vecEmpty)))                       Matrix.vecEmpty)))).det)",
+      "NoK1616DiophantineGraphs.det_ne_zero_of_sq": "∀ (n : Real),   Ne n 0 →     ∀ (ℓ κ : Fin 3 → Real),       Function.Injective ℓ →         Function.Injective κ →           ∀ (M : Matrix (Fin 3) (Fin 3) Real),             (∀ (i j : Fin 3), Eq (instHPow.hPow (M i j) 2) (instHAdd.hAdd (instHMul.hMul (ℓ i) (κ j)) n)) → Ne M.det 0",
+      "NoK1616DiophantineGraphs.diophantineGraph_adj_iff": "∀ (V : Finset PNat) (u v : (Finset.instSetLike.coe V).Elem),   Iff ((NoK1616DiophantineGraphs.diophantineGraph V).Adj u v) ((NoK1616DiophantineGraphs.shiftGraph 1).Adj u.val v.val)",
+      "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three": "(NoK1616DiophantineGraphs.diophantineGraph       (Finset.instInsert.insert 1 (Finset.instInsert.insert 3 (Finset.instSingleton.singleton 8)))).Adj   ⟨1, NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_1⟩   ⟨3, NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_2⟩",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (V : Finset PNat),     Exists fun k =>       And (Real.instLE.le k.cast (instHAdd.hAdd 5 (instHMul.hMul 5 (instHPow.hPow V.card.cast (2 / 3)))))         ((NoK1616DiophantineGraphs.diophantineGraph V).Colorable k)",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable_nonvacuous": "Exists fun V => True",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable_of": "(∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               15)) →   ∀ (V : Finset PNat),     Exists fun k =>       And (Real.instLE.le k.cast (instHAdd.hAdd 5 (instHMul.hMul 5 (instHPow.hPow V.card.cast (2 / 3)))))         ((NoK1616DiophantineGraphs.diophantineGraph V).Colorable k)",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (V : Finset PNat),     Real.instLE.le (NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard.cast       (instHAdd.hAdd (instHMul.hMul 2 V.card.cast)         (instHMul.hMul (instHPow.hPow 15 (1 / 3)) (instHPow.hPow V.card.cast (5 / 3))))",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges_nonvacuous": "Exists fun V => True",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges_of": "(∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               15)) →   ∀ (V : Finset PNat),     Real.instLE.le (NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard.cast       (instHAdd.hAdd (instHMul.hMul 2 V.card.cast)         (instHMul.hMul (instHPow.hPow 15 (1 / 3)) (instHPow.hPow V.card.cast (5 / 3))))",
+      "NoK1616DiophantineGraphs.diophantineGraph_free": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (s t : Nat),     instLENat.le 16 s →       instLENat.le 16 t →         ∀ (V : Finset PNat),           Not ((completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V))",
+      "NoK1616DiophantineGraphs.diophantineGraph_free_nonvacuous": "Exists fun s => Exists fun t => Exists fun x => Exists fun x => Exists fun V => True",
+      "NoK1616DiophantineGraphs.diophantineGraph_free_of": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (s t : Nat),     instLENat.le 16 s →       instLENat.le 16 t →         ∀ (V : Finset PNat),           Not ((completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V))",
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": "NoK1616DiophantineGraphs.BennettTheorem32 →   And     (∀ (n : Int),       Ne n 0 →         ∀ (a b c : Nat),           instLTNat.lt 0 a →             instLTNat.lt a b →               instLTNat.lt b c →                 And                   (Set.ofPred fun x =>                       And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                         (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).Finite                   (instLENat.le                     (Set.ofPred fun x =>                         And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                           (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).ncard                     13))     (And       (∀ (a b c : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               And                 (Set.ofPred fun x =>                     And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x)                       (instLTNat.lt c x)).Finite                 (instLENat.le                   (Set.ofPred fun x =>                       And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x)                         (instLTNat.lt c x)).ncard                   13))       (And         (∀ (n : Int) (a b c x : PNat),           instDistribLatticeOfLinearOrder.toSemilatticeInf.lt a b →             instDistribLatticeOfLinearOrder.toSemilatticeInf.lt b c →               instDistribLatticeOfLinearOrder.toSemilatticeInf.lt c x →                 Iff (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a.val b.val c.val) x.val)                   (And ((NoK1616DiophantineGraphs.shiftGraph n).Adj a x)                     (And ((NoK1616DiophantineGraphs.shiftGraph n).Adj b x)                       ((NoK1616DiophantineGraphs.shiftGraph n).Adj c x))))         (And           (∀ (s t : Nat),             instLENat.le 16 s →               instLENat.le 16 t →                 Not ((completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)))           (And             (∀ (s t : Nat),               instLENat.le 16 s →                 instLENat.le 16 t →                   ∀ (V : Finset PNat),                     Not                       ((completeBipartiteGraph (Fin s) (Fin t)).IsContained                         (NoK1616DiophantineGraphs.diophantineGraph V)))             (And               (Not                 (∀ (t : Nat),                   instLTNat.lt 0 t →                     Exists fun V =>                       (completeBipartiteGraph (Fin t) (Fin t)).IsContained                         (NoK1616DiophantineGraphs.diophantineGraph V)))               (And                 (Not                   (Exists fun A =>                     Exists fun B =>                       And (Eq A.card 16)                         (And (Eq B.card 16)                           (And (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x)                             (And (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y)                               (∀ (x : Nat),                                 SetLike.instMembership.mem A x →                                   ∀ (y : Nat),                                     SetLike.instMembership.mem B y →                                       IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) 1)))))))                 (And                   (∀ (n : Int),                     Ne n 0 →                       ∀ (A B : Finset Nat),                         A.Nonempty →                           B.Nonempty →                             (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x) →                               (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y) →                                 (∀ (x : Nat),                                     SetLike.instMembership.mem A x →                                       ∀ (y : Nat),                                         SetLike.instMembership.mem B y →                                           IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) n)) →                                   Real.instLE.le (Real.instMin.min A.card.cast B.card.cast)                                     (instHMul.hMul 34153 (Real.log (instHAdd.hAdd 2 (abs n.cast)))))                   (And                     (∀ (V : Finset PNat),                       Real.instLE.le (NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard.cast                         (instHAdd.hAdd (instHMul.hMul 2 V.card.cast)                           (instHMul.hMul (instHPow.hPow 15 (1 / 3)) (instHPow.hPow V.card.cast (5 / 3)))))                     (And                       (∀ (V : Finset PNat),                         Exists fun k =>                           And                             (Real.instLE.le k.cast                               (instHAdd.hAdd 5 (instHMul.hMul 5 (instHPow.hPow V.card.cast (2 / 3)))))                             ((NoK1616DiophantineGraphs.diophantineGraph V).Colorable k))                       (And                         (∀ (n : Int),                           Ne n 0 →                             Exists fun b =>                               And (Eq b.val.cast (instHSub.hSub (instHPow.hPow (instHAdd.hAdd n.natAbs.cast 1) 2) n))                                 (And (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt 1 b)                                   (And ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite                                     (Set.ofPred fun x =>                                         And                                           (Set.instMembership.mem                                             ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b) x)                                           (And (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt 1 x)                                             (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt b x))).Infinite)))                         (∀ (n : Int),                           Ne n 0 →                             Exists fun b =>                               And (Eq b.cast (instHSub.hSub (instHPow.hPow (instHAdd.hAdd n.natAbs.cast 1) 2) n))                                 (And (instLTNat.lt 1 b)                                   (And                                     (Set.ofPred fun x =>                                         And                                           (instLTNat.lt                                             (Nat.instMax.max b (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)                                           (And (IsSquare (instHAdd.hAdd (instHMul.hMul 1 x.cast) n))                                             (IsSquare (instHAdd.hAdd (instHMul.hMul b.cast x.cast) n)))).Infinite                                     (Set.ofPred fun x =>                                         And (instLTNat.lt b x)                                           (And (IsSquare (instHAdd.hAdd (instHMul.hMul 1 x.cast) n))                                             (IsSquare                                               (instHAdd.hAdd (instHMul.hMul b.cast x.cast) n)))).Infinite)))))))))))))",
+      "NoK1616DiophantineGraphs.divided_difference_one": "∀ {m t₁ t₂ F₁ F₂ : Real},   Eq (instHPow.hPow F₁ 2) (instHAdd.hAdd 1 (instHMul.hMul m t₁)) →     Eq (instHPow.hPow F₂ 2) (instHAdd.hAdd 1 (instHMul.hMul m t₂)) →       Real.instLT.lt 0 F₁ →         Real.instLT.lt 0 F₂ →           Ne (instHSub.hSub t₂ t₁) 0 →             Eq (instHDiv.hDiv (instHSub.hSub F₂ F₁) (instHSub.hSub t₂ t₁)) (instHDiv.hDiv m (instHAdd.hAdd F₁ F₂))",
+      "NoK1616DiophantineGraphs.divided_difference_two": "∀ {m t₁ t₂ t₃ F₁ F₂ F₃ : Real},   Eq (instHPow.hPow F₁ 2) (instHAdd.hAdd 1 (instHMul.hMul m t₁)) →     Eq (instHPow.hPow F₂ 2) (instHAdd.hAdd 1 (instHMul.hMul m t₂)) →       Eq (instHPow.hPow F₃ 2) (instHAdd.hAdd 1 (instHMul.hMul m t₃)) →         Real.instLT.lt 0 F₁ →           Real.instLT.lt 0 F₂ →             Real.instLT.lt 0 F₃ →               Ne (instHSub.hSub t₂ t₁) 0 →                 Ne (instHSub.hSub t₃ t₂) 0 →                   Ne (instHSub.hSub t₃ t₁) 0 →                     Eq                       (instHDiv.hDiv                         (instHSub.hSub (instHDiv.hDiv (instHSub.hSub F₃ F₂) (instHSub.hSub t₃ t₂))                           (instHDiv.hDiv (instHSub.hSub F₂ F₁) (instHSub.hSub t₂ t₁)))                         (instHSub.hSub t₃ t₁))                       (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow m 2))                         (instHMul.hMul (instHMul.hMul (instHAdd.hAdd F₁ F₂) (instHAdd.hAdd F₂ F₃))                           (instHAdd.hAdd F₁ F₃)))",
+      "NoK1616DiophantineGraphs.edgeSet_ncard_eq": "∀ (V : Finset PNat),   Eq (NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard     (V.sum fun v => (NoK1616DiophantineGraphs.lowNbrs V v).card)",
+      "NoK1616DiophantineGraphs.example_2_4": "And (Eq (NoK1616DiophantineGraphs.sqrtDet 3 1 6 286 1 13 253) (-12))   (Real.instLT.lt 144     (instHMul.hMul       (instHMul.hMul (instHMul.hMul (9 / 64) (instHAdd.hAdd 1 (instHDiv.hDiv 3 (instHMul.hMul 1 1))))         (instHPow.hPow 3 6))       (instHDiv.hDiv (instHMul.hMul 286 253)         (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHPow.hPow 1 3) 6) (instHPow.hPow 1 3)) 13))))",
+      "NoK1616DiophantineGraphs.exists_increasing_of_card": "∀ (F : Finset Nat),   Eq F.card 14 →     Exists fun x =>       And (∀ (i : Nat), instLTNat.lt i 14 → SetLike.instMembership.mem F (x i))         (∀ (i j : Nat), instLTNat.lt i j → instLTNat.lt j 14 → instLTNat.lt (x i) (x j))",
+      "NoK1616DiophantineGraphs.exists_lt_lt_of_card_eq_three": "∀ {T : Finset PNat},   Eq T.card 3 →     Exists fun a =>       Exists fun b =>         Exists fun c =>           And (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt a b)             (And (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt b c)               (Eq T (Finset.instInsert.insert a (Finset.instInsert.insert b (Finset.instSingleton.singleton c)))))",
+      "NoK1616DiophantineGraphs.exists_pos_root": "∀ {m : Int}, IsSquare m → Int.instLTInt.lt 0 m → Exists fun r => And (Int.instLTInt.lt 0 r) (Eq (instHPow.hPow r 2) m)",
+      "NoK1616DiophantineGraphs.exists_small_degree": "(∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               15)) →   ∀ (V W : Finset PNat),     Finset.instPartialOrder.le W V →       W.Nonempty →         Exists fun v =>           And (SetLike.instMembership.mem W v)             (Real.instLE.le (NoK1616DiophantineGraphs.nbrsIn W v).card.cast               (instHAdd.hAdd 4 (instHMul.hMul 5 (instHPow.hPow V.card.cast (2 / 3)))))",
+      "NoK1616DiophantineGraphs.exists_three_smallest": "∀ (S : Finset Nat),   instLENat.le 3 S.card →     Exists fun u₁ =>       And (SetLike.instMembership.mem S u₁)         (Exists fun u₂ =>           And (SetLike.instMembership.mem S u₂)             (Exists fun u₃ =>               And (SetLike.instMembership.mem S u₃)                 (And (instLTNat.lt u₁ u₂)                   (And (instLTNat.lt u₂ u₃)                     (∀ (s : Nat), SetLike.instMembership.mem S s → instLTNat.lt s u₃ → Or (Eq s u₁) (Eq s u₂))))))",
+      "NoK1616DiophantineGraphs.finite_ncard_le_of_no_fourteen": "∀ (S : Set Nat),   (∀ (F : Finset Nat),       Eq F.card 14 → (∀ (x : Nat), SetLike.instMembership.mem F x → Set.instMembership.mem S x) → False) →     And S.Finite (instLENat.le S.ncard 13)",
+      "NoK1616DiophantineGraphs.finset_card_le_of_subset_set": "∀ {X : Set Nat} {k : Nat},   And X.Finite (instLENat.le X.ncard k) →     ∀ (F : Finset Nat),       (∀ (x : Nat), SetLike.instMembership.mem F x → Set.instMembership.mem X x) → instLENat.le F.card k",
+      "NoK1616DiophantineGraphs.gap_principle_a": "∀ (n : Int),   Ne n 0 →     ∀ (a b c x y z : Nat),       instLTNat.lt 0 a →         instLTNat.lt a b →           instLTNat.lt b c →             instLTNat.lt x y →               instLTNat.lt y z →                 Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x →                   Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) y →                     Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) z →                       instLENat.le (instHMul.hMul 2 n.natAbs) (instHMul.hMul a x) →                         instLTNat.lt                           (instHMul.hMul                             (instHMul.hMul (instHMul.hMul (instHMul.hMul 4 (instHPow.hPow a 3)) b) (instHPow.hPow x 3))                             y)                           (instHMul.hMul (instHMul.hMul (instHMul.hMul 9 (instHPow.hPow n.natAbs 6)) c) z)",
+      "NoK1616DiophantineGraphs.gap_principle_a_consequences": "∀ (n : Int),   Ne n 0 →     ∀ (a b c x y z : Nat),       instLTNat.lt 0 a →         instLTNat.lt a b →           instLTNat.lt b c →             instLTNat.lt x y →               instLTNat.lt y z →                 Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x →                   Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) y →                     Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) z →                       instLENat.le (instHMul.hMul 2 n.natAbs) (instHMul.hMul a x) →                         And                           (Real.instLT.lt                             (instHDiv.hDiv (instHMul.hMul (instHMul.hMul 8 (instHPow.hPow x.cast 3)) y.cast)                               (instHMul.hMul (instHMul.hMul 9 (instHPow.hPow n.natAbs.cast 6)) c.cast))                             z.cast)                           (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x →                             And                               (instLTNat.lt (instHMul.hMul (instHPow.hPow x 3) y)                                 (instHMul.hMul                                   (instHPow.hPow (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) 2)                                   z))                               (instLTNat.lt (instHMul.hMul x y) z))",
+      "NoK1616DiophantineGraphs.gap_principle_b": "∀ (a b c x y z : Nat),   instLTNat.lt 0 a →     instLTNat.lt a b →       instLTNat.lt b c →         instLTNat.lt x y →           instLTNat.lt y z →             Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x →               Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) y →                 Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) z →                   instLTNat.lt                     (instHMul.hMul                       (instHMul.hMul (instHMul.hMul (instHMul.hMul 32 (instHPow.hPow a 3)) b) (instHPow.hPow x 3)) y)                     (instHMul.hMul (instHMul.hMul 9 c) z)",
+      "NoK1616DiophantineGraphs.gap_principle_b_consequences": "∀ (a b c x y z : Nat),   instLTNat.lt 0 a →     instLTNat.lt a b →       instLTNat.lt b c →         instLTNat.lt x y →           instLTNat.lt y z →             Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x →               Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) y →                 Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) z →                   And                     (Real.instLT.lt                       (instHDiv.hDiv (instHMul.hMul (instHMul.hMul 64 (instHPow.hPow x.cast 3)) y.cast)                         (instHMul.hMul 9 c.cast))                       z.cast)                     (And (instLTNat.lt (instHMul.hMul (instHMul.hMul 7 (instHPow.hPow x 3)) y) (instHMul.hMul c z))                       (instLTNat.lt c x → instLTNat.lt (instHMul.hMul (instHMul.hMul 7 (instHPow.hPow x 2)) y) z))",
+      "NoK1616DiophantineGraphs.growth_M9": "∀ (n : Int),   Ne n 0 →     ∀ (a₁ a₂ a₃ b₁ : Nat),       instLTNat.lt 0 a₁ →         instLTNat.lt a₁ a₂ →           instLTNat.lt a₂ a₃ →             instLENat.le 7 a₃ →               ∀ (t : Int),                 Eq (instHPow.hPow t 2) (instHAdd.hAdd (instHMul.hMul a₃.cast b₁.cast) n) →                   Int.instLTInt.lt (abs n) b₁.cast →                     Int.instLTInt.lt (instHMul.hMul (instHPow.hPow a₃.cast 17) (instHPow.hPow (abs n) 10)) b₁.cast →                       Int.instLTInt.lt                         (instHPow.hPow (instHMul.hMul (instHMul.hMul (abs n) (instHSub.hSub a₃.cast a₁.cast)) a₂.cast)                           9)                         (instHMul.hMul (instHMul.hMul a₁.cast a₂.cast) (instHPow.hPow t 2))",
+      "NoK1616DiophantineGraphs.growth_bound": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (a₁ a₂ a₃ b₁ b₂ : Nat),         instLTNat.lt 0 a₁ →           instLTNat.lt a₁ a₂ →             instLTNat.lt a₂ a₃ →               instLTNat.lt b₁ b₂ →                 IsSquare (instHAdd.hAdd (instHMul.hMul a₁.cast b₁.cast) n) →                   IsSquare (instHAdd.hAdd (instHMul.hMul a₂.cast b₁.cast) n) →                     IsSquare (instHAdd.hAdd (instHMul.hMul a₃.cast b₁.cast) n) →                       IsSquare (instHAdd.hAdd (instHMul.hMul a₁.cast b₂.cast) n) →                         IsSquare (instHAdd.hAdd (instHMul.hMul a₂.cast b₂.cast) n) →                           IsSquare (instHAdd.hAdd (instHMul.hMul a₃.cast b₂.cast) n) →                             instLENat.le 7 a₃ →                               instLTNat.lt (instHMul.hMul (instHPow.hPow a₃ 17) (instHPow.hPow n.natAbs 10)) b₁ →                                 instLTNat.lt b₂ (instHPow.hPow b₁ 120)",
+      "NoK1616DiophantineGraphs.growth_c_abs": "∀ (n : Int) (a₁ a₂ a₃ : Nat),   instLTNat.lt 0 a₁ →     instLTNat.lt a₁ a₂ →       instLTNat.lt a₂ a₃ →         And           (Eq (abs (instHMul.hMul (instHMul.hMul n (instHSub.hSub a₃.cast a₁.cast)) a₂.cast))             (instHMul.hMul (instHMul.hMul (abs n) (instHSub.hSub a₃.cast a₁.cast)) a₂.cast))           (Int.instLEInt.le (abs (instHMul.hMul (instHMul.hMul n (instHSub.hSub a₃.cast a₂.cast)) a₁.cast))             (instHMul.hMul (instHMul.hMul (abs n) (instHSub.hSub a₃.cast a₁.cast)) a₂.cast))",
+      "NoK1616DiophantineGraphs.growth_core": "∀ (n a₁ a₂ a₃ b₁ t z N q Pi U lam : Real),   Real.instLE.le 1 (abs n) →     Real.instLE.le 1 a₁ →       Real.instLE.le (instHAdd.hAdd a₁ 1) a₂ →         Real.instLE.le (instHAdd.hAdd a₂ 1) a₃ →           Real.instLE.le 7 a₃ →             Real.instLT.lt (instHMul.hMul (instHPow.hPow a₃ 17) (instHPow.hPow (abs n) 10)) b₁ →               Eq (instHPow.hPow t 2) (instHAdd.hAdd (instHMul.hMul a₃ b₁) n) →                 Real.instLT.lt 0 t →                   Real.instLE.le 1 z →                     Eq N (instHMul.hMul (instHMul.hMul a₁ a₂) (instHPow.hPow t 2)) →                       Eq q (instHMul.hMul (instHMul.hMul (instHMul.hMul a₁ a₂) t) z) →                         Eq Pi                             (instHMul.hMul                               (instHMul.hMul                                 (instHPow.hPow (instHMul.hMul (instHMul.hMul n (instHSub.hSub a₃ a₁)) a₂) 2)                                 (instHPow.hPow (instHMul.hMul (instHMul.hMul n (instHSub.hSub a₃ a₂)) a₁) 2))                               (instHPow.hPow (instHMul.hMul (instHMul.hMul n a₃) (instHSub.hSub a₂ a₁)) 2)) →                           Real.instLT.lt 1 U →                             Real.instLT.lt U                                 (instHDiv.hDiv                                   (instHPow.hPow (instHMul.hMul (instHMul.hMul (abs n) (instHSub.hSub a₃ a₁)) a₂) 3)                                   2) →                               Eq lam                                   (instHAdd.hAdd 1                                     (instHDiv.hDiv (Real.log (instHMul.hMul (instHMul.hMul 33 N) U))                                       (Real.log (instHDiv.hDiv (instHMul.hMul 1.7 (instHPow.hPow N 2)) Pi)))) →                                 Real.instLT.lt                                     (instHMul.hMul (Real.instInv.inv (instHMul.hMul (instHMul.hMul 130 N) U))                                       (instHPow.hPow (abs q) (Real.instNeg.neg lam)))                                     (instHDiv.hDiv (instHMul.hMul a₃ (abs n)) (instHMul.hMul a₁ (instHPow.hPow z 2))) →                                   Real.instLT.lt z (instHPow.hPow b₁ 60)",
+      "NoK1616DiophantineGraphs.growth_e_bounds": "∀ (n : Int),   Ne n 0 →     ∀ (a₁ a₂ a₃ b₁ b₂ : Nat),       instLTNat.lt 0 a₁ →         instLTNat.lt a₁ a₂ →           instLTNat.lt a₂ a₃ →             Int.instLTInt.lt (abs n) b₁.cast →               ∀ (r₁ r₂ t s₁ s₂ z : Int),                 Int.instLTInt.lt 0 r₁ →                   Int.instLTInt.lt 0 r₂ →                     Int.instLTInt.lt 0 t →                       Int.instLTInt.lt 0 s₁ →                         Int.instLTInt.lt 0 s₂ →                           Int.instLTInt.lt 0 z →                             Eq (instHPow.hPow r₁ 2) (instHAdd.hAdd (instHMul.hMul a₁.cast b₁.cast) n) →                               Eq (instHPow.hPow r₂ 2) (instHAdd.hAdd (instHMul.hMul a₂.cast b₁.cast) n) →                                 Eq (instHPow.hPow t 2) (instHAdd.hAdd (instHMul.hMul a₃.cast b₁.cast) n) →                                   Eq (instHPow.hPow s₁ 2) (instHAdd.hAdd (instHMul.hMul a₁.cast b₂.cast) n) →                                     Eq (instHPow.hPow s₂ 2) (instHAdd.hAdd (instHMul.hMul a₂.cast b₂.cast) n) →                                       Eq (instHPow.hPow z 2) (instHAdd.hAdd (instHMul.hMul a₃.cast b₂.cast) n) →                                         And                                           (Real.instLT.lt                                             (abs                                               (instHSub.hSub                                                 (instHAdd.hAdd 1                                                     (instHDiv.hDiv                                                       (instHMul.hMul (instHMul.hMul n (instHSub.hSub a₃.cast a₁.cast))                                                           a₂.cast).cast                                                       (instHMul.hMul (instHMul.hMul a₁.cast a₂.cast)                                                           (instHPow.hPow t 2)).cast)).sqrt                                                 (instHDiv.hDiv                                                   (instHMul.hMul (instHMul.hMul (instHMul.hMul a₂.cast a₃.cast) r₁)                                                       s₁).cast                                                   (instHMul.hMul (instHMul.hMul (instHMul.hMul a₁.cast a₂.cast) t)                                                       z).cast)))                                             (instHDiv.hDiv (instHMul.hMul a₃.cast (abs n.cast))                                               (instHMul.hMul a₁.cast (instHPow.hPow z.cast 2))))                                           (Real.instLT.lt                                             (abs                                               (instHSub.hSub                                                 (instHAdd.hAdd 1                                                     (instHDiv.hDiv                                                       (instHMul.hMul (instHMul.hMul n (instHSub.hSub a₃.cast a₂.cast))                                                           a₁.cast).cast                                                       (instHMul.hMul (instHMul.hMul a₁.cast a₂.cast)                                                           (instHPow.hPow t 2)).cast)).sqrt                                                 (instHDiv.hDiv                                                   (instHMul.hMul (instHMul.hMul (instHMul.hMul a₁.cast a₃.cast) r₂)                                                       s₂).cast                                                   (instHMul.hMul (instHMul.hMul (instHMul.hMul a₁.cast a₂.cast) t)                                                       z).cast)))                                             (instHDiv.hDiv (instHMul.hMul a₃.cast (abs n.cast))                                               (instHMul.hMul a₁.cast (instHPow.hPow z.cast 2))))",
+      "NoK1616DiophantineGraphs.growth_hyp_of_H": "∀ (n : Int),   Ne n 0 →     ∀ (c d : Nat),       instLTNat.lt 0 c →         instLTNat.lt (instHPow.hPow (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) 22) d →           instLTNat.lt             (instHMul.hMul (instHPow.hPow (instHMul.hMul 9 c) 17) (instHPow.hPow (instHMul.hMul 9 n.natAbs) 10)) d",
+      "NoK1616DiophantineGraphs.growth_hyp_shift_one": "∀ (c d : Nat),   instLTNat.lt (instHMul.hMul (instHPow.hPow 9 27) (instHPow.hPow c 17)) d →     instLTNat.lt       (instHMul.hMul (instHPow.hPow (instHMul.hMul 9 c) 17) (instHPow.hPow (instHMul.hMul 9 (Int.natAbs 1)) 10)) d",
+      "NoK1616DiophantineGraphs.growth_hyp_shift_one_of_pow": "∀ (c d : Nat),   instLENat.le 3 c →     instLTNat.lt (instHPow.hPow c 71) d → instLTNat.lt (instHMul.hMul (instHPow.hPow 9 27) (instHPow.hPow c 17)) d",
+      "NoK1616DiophantineGraphs.growth_z_bound": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (a₁ a₂ a₃ b₁ b₂ : Nat),         instLTNat.lt 0 a₁ →           instLTNat.lt a₁ a₂ →             instLTNat.lt a₂ a₃ →               instLENat.le 7 a₃ →                 Int.instLTInt.lt (abs n) b₁.cast →                   Int.instLTInt.lt (instHMul.hMul (instHPow.hPow a₃.cast 17) (instHPow.hPow (abs n) 10)) b₁.cast →                     ∀ (r₁ r₂ t s₁ s₂ z : Int),                       Int.instLTInt.lt 0 r₁ →                         Int.instLTInt.lt 0 r₂ →                           Int.instLTInt.lt 0 t →                             Int.instLTInt.lt 0 s₁ →                               Int.instLTInt.lt 0 s₂ →                                 Int.instLTInt.lt 0 z →                                   Eq (instHPow.hPow r₁ 2) (instHAdd.hAdd (instHMul.hMul a₁.cast b₁.cast) n) →                                     Eq (instHPow.hPow r₂ 2) (instHAdd.hAdd (instHMul.hMul a₂.cast b₁.cast) n) →                                       Eq (instHPow.hPow t 2) (instHAdd.hAdd (instHMul.hMul a₃.cast b₁.cast) n) →                                         Eq (instHPow.hPow s₁ 2) (instHAdd.hAdd (instHMul.hMul a₁.cast b₂.cast) n) →                                           Eq (instHPow.hPow s₂ 2) (instHAdd.hAdd (instHMul.hMul a₂.cast b₂.cast) n) →                                             Eq (instHPow.hPow z 2) (instHAdd.hAdd (instHMul.hMul a₃.cast b₂.cast) n) →                                               Real.instLT.lt z.cast (instHPow.hPow b₁.cast 60)",
+      "NoK1616DiophantineGraphs.half_le_theta": "∀ {x : Real}, Real.instLE.le (instHPow.hPow 10 4) x → Real.instLE.le (instHDiv.hDiv x 2) (Chebyshev.theta x)",
+      "NoK1616DiophantineGraphs.inv_add_inv_ge": "∀ (r s p : Nat),   instLENat.le 1 r →     instLENat.le 1 s →       instLTNat.lt 0 p →         instLENat.le (instHMul.hMul r s) (instHMul.hMul 16 p) →           Real.instLE.le (instHDiv.hDiv 1 (instHMul.hMul 2 p.cast.sqrt))             (instHAdd.hAdd (instHDiv.hDiv 1 r.cast) (instHDiv.hDiv 1 s.cast))",
+      "NoK1616DiophantineGraphs.large_common_neighbours": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (a b c : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               And                 (Set.ofPred fun x =>                     And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                       (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).Finite                 (instLENat.le                   (Set.ofPred fun x =>                       And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                         (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)).ncard                   13)",
+      "NoK1616DiophantineGraphs.large_common_neighbours_nonvacuous": "Exists fun n =>   Exists fun x => Exists fun a => Exists fun b => Exists fun c => Exists fun x => Exists fun x => Exists fun x => True",
+      "NoK1616DiophantineGraphs.larger_sieve": "∀ (S : Finset Nat),   S.Nonempty →     ∀ (T : Nat),       (∀ (s : Nat), SetLike.instMembership.mem S s → And (instLENat.le 1 s) (instLENat.le s T)) →         ∀ (P : Finset Nat),           (∀ (p : Nat), SetLike.instMembership.mem P p → Nat.Prime p) →             Real.instLE.le               (instHMul.hMul S.card.cast                 (P.sum fun p => instHDiv.hDiv (Real.log p.cast) (Finset.image (fun s => s.cast) S).card.cast))               (instHAdd.hAdd (P.sum fun p => Real.log p.cast)                 (instHMul.hMul (instHSub.hSub S.card.cast 1) (Real.log T.cast)))",
+      "NoK1616DiophantineGraphs.larger_sieve_div": "∀ (S : Finset Nat),   S.Nonempty →     ∀ (T : Nat),       (∀ (s : Nat), SetLike.instMembership.mem S s → And (instLENat.le 1 s) (instLENat.le s T)) →         ∀ (P : Finset Nat),           (∀ (p : Nat), SetLike.instMembership.mem P p → Nat.Prime p) →             Real.instLT.lt (Real.log T.cast)                 (P.sum fun p => instHDiv.hDiv (Real.log p.cast) (Finset.image (fun s => s.cast) S).card.cast) →               Real.instLE.le S.card.cast                 (instHDiv.hDiv (instHSub.hSub (P.sum fun p => Real.log p.cast) (Real.log T.cast))                   (instHSub.hSub                     (P.sum fun p => instHDiv.hDiv (Real.log p.cast) (Finset.image (fun s => s.cast) S).card.cast)                     (Real.log T.cast)))",
+      "NoK1616DiophantineGraphs.le_cbrt_of_pow_three_le": "∀ {S M : Real},   Real.instLE.le 0 S →     Real.instLE.le 0 M →       Real.instLE.le (instHPow.hPow S 3) (instHMul.hMul 15 (instHPow.hPow M 5)) →         Real.instLE.le S (instHMul.hMul (instHPow.hPow 15 (1 / 3)) (instHPow.hPow M (5 / 3)))",
+      "NoK1616DiophantineGraphs.log_bounds": "∀ (n : Int),   Ne n 0 →     And (Real.instLT.lt 1 (Real.log (instHAdd.hAdd 2 (abs n.cast))))       (And         (Real.instLE.le (instHMul.hMul 6 (Real.log (instHAdd.hAdd 2 (abs n.cast))))           (Real.log (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6).cast))         (Real.instLE.le (Real.log (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6).cast)           (instHMul.hMul 19 (Real.log (instHAdd.hAdd 2 (abs n.cast))))))",
+      "NoK1616DiophantineGraphs.log_hundred_lt": "Real.instLT.lt (Real.log 100) 4.621",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": "∀ (n : Int) (a b c x : PNat),   instDistribLatticeOfLinearOrder.toSemilatticeInf.lt a b →     instDistribLatticeOfLinearOrder.toSemilatticeInf.lt b c →       instDistribLatticeOfLinearOrder.toSemilatticeInf.lt c x →         Iff (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a.val b.val c.val) x.val)           (And ((NoK1616DiophantineGraphs.shiftGraph n).Adj a x)             (And ((NoK1616DiophantineGraphs.shiftGraph n).Adj b x) ((NoK1616DiophantineGraphs.shiftGraph n).Adj c x)))",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj_nonvacuous": "Exists fun n =>   Exists fun a =>     Exists fun b => Exists fun c => Exists fun x => Exists fun x_1 => Exists fun x_2 => Exists fun x => True",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_one_three_eight": "Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 1 3 8) 120",
+      "NoK1616DiophantineGraphs.no_fourteen_large": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (n : Int),     Ne n 0 →       ∀ (a b c : Nat),         instLTNat.lt 0 a →           instLTNat.lt a b →             instLTNat.lt b c →               ∀ (F : Finset Nat),                 Eq F.card 14 →                   (∀ (x : Nat),                       SetLike.instMembership.mem F x →                         And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x)                           (instLTNat.lt (Nat.instMax.max c (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)) →                     False",
+      "NoK1616DiophantineGraphs.no_fourteen_shift_one": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           ∀ (F : Finset Nat),             Eq F.card 14 →               (∀ (x : Nat),                   SetLike.instMembership.mem F x →                     And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)) →                 False",
+      "NoK1616DiophantineGraphs.no_square_product_sets": "NoK1616DiophantineGraphs.BennettTheorem32 →   Not     (Exists fun A =>       Exists fun B =>         And (Eq A.card 16)           (And (Eq B.card 16)             (And (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x)               (And (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y)                 (∀ (x : Nat),                   SetLike.instMembership.mem A x →                     ∀ (y : Nat),                       SetLike.instMembership.mem B y → IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) 1))))))",
+      "NoK1616DiophantineGraphs.no_square_product_sets_of_le": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (A B : Finset Nat),     instLENat.le 16 A.card →       instLENat.le 16 B.card →         (∀ (x : Nat), SetLike.instMembership.mem A x → instLTNat.lt 0 x) →           (∀ (y : Nat), SetLike.instMembership.mem B y → instLTNat.lt 0 y) →             (∀ (x : Nat),                 SetLike.instMembership.mem A x →                   ∀ (y : Nat),                     SetLike.instMembership.mem B y → IsSquare (instHAdd.hAdd (instHMul.hMul x.cast y.cast) 1)) →               False",
+      "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two": "Not   ((NoK1616DiophantineGraphs.diophantineGraph (Finset.instInsert.insert 1 (Finset.instSingleton.singleton 2))).Adj     ⟨1, NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_1⟩     ⟨2, NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_2⟩)",
+      "NoK1616DiophantineGraphs.not_isSquare_mul_self_add_one": "∀ {x : Nat}, instLTNat.lt 0 x → Not (IsSquare (instHAdd.hAdd (instHMul.hMul x.cast x.cast) 1))",
+      "NoK1616DiophantineGraphs.not_shiftGraph_one_adj_one_two": "Not ((NoK1616DiophantineGraphs.shiftGraph 1).Adj 1 2)",
+      "NoK1616DiophantineGraphs.not_shiftGraph_three_adj_self": "Not ((NoK1616DiophantineGraphs.shiftGraph 3).Adj 1 1)",
+      "NoK1616DiophantineGraphs.one_le_sqrtDet_sq": "∀ (n : Int),   Ne n 0 →     ∀ (a b c x y z : Nat),       instLTNat.lt 0 a →         instLTNat.lt a b →           instLTNat.lt b c →             instLTNat.lt x y →               instLTNat.lt y z →                 Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) x →                   Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) y →                     Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs n a b c) z →                       Int.instLTInt.lt 0 (instHAdd.hAdd (instHMul.hMul a.cast x.cast) n) →                         Real.instLE.le 1                           (instHPow.hPow                             (NoK1616DiophantineGraphs.sqrtDet n.cast a.cast b.cast c.cast x.cast y.cast z.cast) 2)",
+      "NoK1616DiophantineGraphs.one_lt_bennettLambda": "Real.instLT.lt 1 (NoK1616DiophantineGraphs.bennettLambda 0 1 2 1000)",
+      "NoK1616DiophantineGraphs.one_mem_commonNbrs_neg_one": "Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs (-1) 1 2 5) 1",
+      "NoK1616DiophantineGraphs.problem_6_5_negative": "NoK1616DiophantineGraphs.BennettTheorem32 →   Not     (∀ (t : Nat),       instLTNat.lt 0 t →         Exists fun V =>           (completeBipartiteGraph (Fin t) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V))",
+      "NoK1616DiophantineGraphs.problem_6_5_negative_of": "NoK1616DiophantineGraphs.BennettTheorem32 →   Not     (∀ (t : Nat),       instLTNat.lt 0 t →         Exists fun V =>           (completeBipartiteGraph (Fin t) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V))",
+      "NoK1616DiophantineGraphs.quad_coeffs_eq_zero": "∀ {A B C x y z : Real},   Ne x y →     Ne x z →       Ne y z →         Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul A (instHPow.hPow x 2)) (instHMul.hMul B x)) C) 0 →           Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul A (instHPow.hPow y 2)) (instHMul.hMul B y)) C) 0 →             Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul A (instHPow.hPow z 2)) (instHMul.hMul B z)) C) 0 →               And (Eq A 0) (And (Eq B 0) (Eq C 0))",
+      "NoK1616DiophantineGraphs.quadraticChar_nonneg_of_isSquare": "∀ {F : Type u_1} [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] {x : F},   IsSquare x → Int.instLEInt.le 0 ((MulChar.instFunLike F Int).coe (quadraticChar F) x)",
+      "NoK1616DiophantineGraphs.quadraticChar_sq_mul": "∀ {F : Type u_1} [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F] (a x : F),   Ne a 0 →     Eq ((MulChar.instFunLike F Int).coe (quadraticChar F) (instHMul.hMul (instHPow.hPow a 2) x))       ((MulChar.instFunLike F Int).coe (quadraticChar F) x)",
+      "NoK1616DiophantineGraphs.residue_product_bound": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   Ne p 2 →     ∀ (n : ZMod p),       Ne n 0 →         ∀ (U V : Finset (ZMod p)),           (∀ (u : ZMod p),               SetLike.instMembership.mem U u →                 ∀ (v : ZMod p), SetLike.instMembership.mem V v → IsSquare (instHAdd.hAdd (instHMul.hMul u v) n)) →             instLENat.le (instHMul.hMul U.card V.card) (instHMul.hMul 16 p)",
+      "NoK1616DiophantineGraphs.row_bounds": "∀ {n i x y z L U : Real},   Real.instLT.lt 0 i →     Real.instLT.lt 0 x →       Real.instLT.lt x y →         Real.instLT.lt y z →           Real.instLT.lt 0 L →             Real.instLE.le (instHPow.hPow L 2) (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i x))) →               Real.instLE.le (instHPow.hPow L 2) (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i y))) →                 Real.instLE.le (instHPow.hPow L 2) (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i z))) →                   Real.instLE.le (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i x))) (instHPow.hPow U 2) →                     Real.instLE.le 0 U →                       And (Real.instLE.le (abs (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i x))).sqrt) U)                         (And                           (Real.instLE.le                             (abs                               (instHDiv.hDiv                                 (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i y))).sqrt                                   (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i x))).sqrt)                                 (instHSub.hSub (instHDiv.hDiv 1 y) (instHDiv.hDiv 1 x))))                             (instHDiv.hDiv (abs n) (instHMul.hMul (instHMul.hMul 2 i) L)))                           (Real.instLE.le                             (abs                               (instHDiv.hDiv                                 (instHSub.hSub                                   (instHDiv.hDiv                                     (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i z))).sqrt                                       (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i y))).sqrt)                                     (instHSub.hSub (instHDiv.hDiv 1 z) (instHDiv.hDiv 1 y)))                                   (instHDiv.hDiv                                     (instHSub.hSub (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i y))).sqrt                                       (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i x))).sqrt)                                     (instHSub.hSub (instHDiv.hDiv 1 y) (instHDiv.hDiv 1 x))))                                 (instHSub.hSub (instHDiv.hDiv 1 z) (instHDiv.hDiv 1 x))))                             (instHDiv.hDiv (instHPow.hPow n 2)                               (instHMul.hMul (instHMul.hMul 8 (instHPow.hPow i 2)) (instHPow.hPow L 3)))))",
+      "NoK1616DiophantineGraphs.shiftGraph_adj_iff": "∀ (n : Int) (u v : PNat),   Iff ((NoK1616DiophantineGraphs.shiftGraph n).Adj u v)     (And (Ne u v) (IsSquare (instHAdd.hAdd (instHMul.hMul u.val.cast v.val.cast) n)))",
+      "NoK1616DiophantineGraphs.shiftGraph_neg_one_adj_one_two": "(NoK1616DiophantineGraphs.shiftGraph (-1)).Adj 1 2",
+      "NoK1616DiophantineGraphs.shiftGraph_one_adj_one_three": "(NoK1616DiophantineGraphs.shiftGraph 1).Adj 1 3",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (s t : Nat),     instLENat.le 16 s →       instLENat.le 16 t →         Not ((completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1))",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free_of": "NoK1616DiophantineGraphs.BennettTheorem32 →   ∀ (s t : Nat),     instLENat.le 16 s →       instLENat.le 16 t →         Not ((completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1))",
+      "NoK1616DiophantineGraphs.sieve_side": "∀ (n : Int),   Ne n 0 →     ∀ (S : Finset Nat),       S.Nonempty →         (∀ (s : Nat),             SetLike.instMembership.mem S s →               And (instLENat.le 1 s) (instLENat.le s (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6))) →           ∀ (P : Finset Nat),             Finset.instPartialOrder.le P                 (Finset.filter Nat.Prime                   (Finset.Ioc 0                     (Nat.floor (instHMul.hMul 102400 (instHPow.hPow (Real.log (instHAdd.hAdd 2 (abs n.cast))) 2))))) →               Real.instLE.le (instHMul.hMul 2 (Real.log (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6).cast))                   (P.sum fun p => instHDiv.hDiv (Real.log p.cast) (Finset.image (fun s => s.cast) S).card.cast) →                 Real.instLE.le S.card.cast                   (instHDiv.hDiv (instHMul.hMul 102400 (Real.log (instHAdd.hAdd 2 (abs n.cast)))) 3)",
+      "NoK1616DiophantineGraphs.six_mul_choose_three_le": "∀ (m : Nat), instLENat.le (instHMul.hMul 6 (m.choose 3)) (instHPow.hPow m 3)",
+      "NoK1616DiophantineGraphs.sq_card_le_residues_mul_pairs": "∀ (S : Finset Nat) (p : Nat),   instLENat.le (instHPow.hPow S.card 2)     (instHMul.hMul (Finset.image (fun s => s.cast) S).card       (Finset.filter (fun q => Eq q.fst.cast q.snd.cast) (Finset.instSProd.sprod S S)).card)",
+      "NoK1616DiophantineGraphs.sqrtDet_eq_int": "∀ (n : Int) (a b c x y z : Nat),   IsSquare (instHAdd.hAdd (instHMul.hMul a.cast x.cast) n) →     IsSquare (instHAdd.hAdd (instHMul.hMul a.cast y.cast) n) →       IsSquare (instHAdd.hAdd (instHMul.hMul a.cast z.cast) n) →         IsSquare (instHAdd.hAdd (instHMul.hMul b.cast x.cast) n) →           IsSquare (instHAdd.hAdd (instHMul.hMul b.cast y.cast) n) →             IsSquare (instHAdd.hAdd (instHMul.hMul b.cast z.cast) n) →               IsSquare (instHAdd.hAdd (instHMul.hMul c.cast x.cast) n) →                 IsSquare (instHAdd.hAdd (instHMul.hMul c.cast y.cast) n) →                   IsSquare (instHAdd.hAdd (instHMul.hMul c.cast z.cast) n) →                     Exists fun k =>                       Eq (NoK1616DiophantineGraphs.sqrtDet n.cast a.cast b.cast c.cast x.cast y.cast z.cast) k.cast",
+      "NoK1616DiophantineGraphs.sqrtDet_ne_zero": "∀ {n a b c x y z : Real},   Ne n 0 →     Real.instLT.lt 0 a →       Real.instLT.lt a b →         Real.instLT.lt b c →           Real.instLT.lt 0 x →             Real.instLT.lt x y →               Real.instLT.lt y z →                 Real.instLT.lt 0 (instHAdd.hAdd (instHMul.hMul a x) n) →                   Ne (NoK1616DiophantineGraphs.sqrtDet n a b c x y z) 0",
+      "NoK1616DiophantineGraphs.sqrtDet_sq_lt_general": "∀ {n a b c x y z L U : Real},   Ne n 0 →     Real.instLT.lt 0 a →       Real.instLT.lt a b →         Real.instLT.lt b c →           Real.instLT.lt 0 x →             Real.instLT.lt x y →               Real.instLT.lt y z →                 Real.instLT.lt 0 L →                   (∀ (i : Real),                       Set.instMembership.mem                           (Set.instInsert.insert a (Set.instInsert.insert b (Set.instSingletonSet.singleton c))) i →                         ∀ (j : Real),                           Set.instMembership.mem                               (Set.instInsert.insert x (Set.instInsert.insert y (Set.instSingletonSet.singleton z))) j →                             Real.instLE.le (instHPow.hPow L 2)                               (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i j)))) →                     (∀ (i : Real),                         Set.instMembership.mem                             (Set.instInsert.insert a (Set.instInsert.insert b (Set.instSingletonSet.singleton c))) i →                           Real.instLE.le (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i x))) (instHPow.hPow U 2)) →                       Real.instLE.le 0 U →                         Real.instLT.lt (instHPow.hPow (NoK1616DiophantineGraphs.sqrtDet n a b c x y z) 2)                           (instHMul.hMul                             (instHMul.hMul (instHMul.hMul (9 / 64) (instHPow.hPow n 6))                               (instHDiv.hDiv (instHPow.hPow U 2) (instHPow.hPow L 8)))                             (instHDiv.hDiv (instHMul.hMul c z)                               (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHPow.hPow a 3) b) (instHPow.hPow x 3))                                 y)))",
+      "NoK1616DiophantineGraphs.sqrtDet_sq_lt_neg": "∀ {n a b c x y z : Real},   Real.instLT.lt n 0 →     Real.instLT.lt 0 a →       Real.instLT.lt a b →         Real.instLT.lt b c →           Real.instLT.lt 0 x →             Real.instLT.lt x y →               Real.instLT.lt y z →                 Real.instLT.lt (abs n) (instHMul.hMul a x) →                   Real.instLT.lt (instHPow.hPow (NoK1616DiophantineGraphs.sqrtDet n a b c x y z) 2)                     (instHMul.hMul                       (instHMul.hMul                         (instHMul.hMul (9 / 64)                           (Real.instInv.inv                             (instHPow.hPow (instHSub.hSub 1 (instHDiv.hDiv (abs n) (instHMul.hMul a x))) 4)))                         (instHPow.hPow n 6))                       (instHDiv.hDiv (instHMul.hMul c z)                         (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHPow.hPow a 3) b) (instHPow.hPow x 3)) y)))",
+      "NoK1616DiophantineGraphs.sqrtDet_sq_lt_of_two_le": "∀ {n a b c x y z : Real},   Ne n 0 →     Real.instLT.lt 0 a →       Real.instLT.lt a b →         Real.instLT.lt b c →           Real.instLT.lt 0 x →             Real.instLT.lt x y →               Real.instLT.lt y z →                 Real.instLE.le (instHMul.hMul 2 (abs n)) (instHMul.hMul a x) →                   Real.instLT.lt (instHPow.hPow (NoK1616DiophantineGraphs.sqrtDet n a b c x y z) 2)                     (instHMul.hMul (instHMul.hMul (9 / 4) (instHPow.hPow n 6))                       (instHDiv.hDiv (instHMul.hMul c z)                         (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHPow.hPow a 3) b) (instHPow.hPow x 3)) y)))",
+      "NoK1616DiophantineGraphs.sqrtDet_sq_lt_one": "∀ {a b c x y z : Real},   Real.instLT.lt 0 a →     Real.instLT.lt a b →       Real.instLT.lt b c →         Real.instLT.lt 0 x →           Real.instLT.lt x y →             Real.instLT.lt y z →               Real.instLE.le 1 (instHMul.hMul a x) →                 Real.instLT.lt (instHPow.hPow (NoK1616DiophantineGraphs.sqrtDet 1 a b c x y z) 2)                   (instHMul.hMul (9 / 32)                     (instHDiv.hDiv (instHMul.hMul c z)                       (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHPow.hPow a 3) b) (instHPow.hPow x 3)) y)))",
+      "NoK1616DiophantineGraphs.sqrtDet_sq_lt_pos": "∀ {n a b c x y z : Real},   Real.instLT.lt 0 n →     Real.instLT.lt 0 a →       Real.instLT.lt a b →         Real.instLT.lt b c →           Real.instLT.lt 0 x →             Real.instLT.lt x y →               Real.instLT.lt y z →                 Real.instLT.lt (instHPow.hPow (NoK1616DiophantineGraphs.sqrtDet n a b c x y z) 2)                   (instHMul.hMul                     (instHMul.hMul (instHMul.hMul (9 / 64) (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul a x))))                       (instHPow.hPow n 6))                     (instHDiv.hDiv (instHMul.hMul c z)                       (instHMul.hMul (instHMul.hMul (instHMul.hMul (instHPow.hPow a 3) b) (instHPow.hPow x 3)) y)))",
+      "NoK1616DiophantineGraphs.sqrt_cast_of_isSquare": "∀ {m : Int}, IsSquare m → Exists fun r => Eq m.cast.sqrt r.cast",
+      "NoK1616DiophantineGraphs.sqrt_entry": "∀ {n i j : Real},   Real.instLT.lt 0 i →     Real.instLT.lt 0 j →       Eq (instHAdd.hAdd (instHMul.hMul i j) n).sqrt         (instHMul.hMul (instHMul.hMul i.sqrt j.sqrt) (instHAdd.hAdd 1 (instHDiv.hDiv n (instHMul.hMul i j))).sqrt)",
+      "NoK1616DiophantineGraphs.sub_two_pow_three_le": "∀ (d : Nat), instLENat.le (instHPow.hPow (instHSub.hSub d 2) 3) (instHMul.hMul 6 (d.choose 3))",
+      "NoK1616DiophantineGraphs.sum_affine": "∀ {F : Type u_1} [inst : Field F] [inst_1 : Fintype F] [DecidableEq F] (g : F → Int) (a b : F),   Ne a 0 → Eq (Finset.univ.sum fun u => g (instHAdd.hAdd (instHMul.hMul a u) b)) (Finset.univ.sum fun y => g y)",
+      "NoK1616DiophantineGraphs.sum_card_lowNbrs_le": "(∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               15)) →   ∀ (W : Finset PNat),     Real.instLE.le (W.sum fun v => (NoK1616DiophantineGraphs.lowNbrs W v).card).cast       (instHAdd.hAdd (instHMul.hMul 2 W.card.cast)         (instHMul.hMul (instHPow.hPow 15 (1 / 3)) (instHPow.hPow W.card.cast (5 / 3))))",
+      "NoK1616DiophantineGraphs.sum_card_nbrsIn": "∀ (W : Finset PNat),   Eq (W.sum fun v => (NoK1616DiophantineGraphs.nbrsIn W v).card)     (instHMul.hMul 2 (W.sum fun v => (NoK1616DiophantineGraphs.lowNbrs W v).card))",
+      "NoK1616DiophantineGraphs.sum_choose_lowNbrs_le": "(∀ (a b c : Nat),     instLTNat.lt 0 a →       instLTNat.lt a b →         instLTNat.lt b c →           And             (Set.ofPred fun x =>                 And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).Finite             (instLENat.le               (Set.ofPred fun x =>                   And (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 a b c) x) (instLTNat.lt c x)).ncard               15)) →   ∀ (W : Finset PNat),     instLENat.le (W.sum fun v => (NoK1616DiophantineGraphs.lowNbrs W v).card.choose 3)       (instHMul.hMul 15 (W.card.choose 3))",
+      "NoK1616DiophantineGraphs.sum_inv_pairs_lt": "∀ {a b c : Real},   Real.instLT.lt 0 a →     Real.instLT.lt a b →       Real.instLT.lt b c →         Real.instLT.lt           (instHAdd.hAdd             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHAdd.hAdd (instHDiv.hDiv 1 (instHMul.hMul b (instHPow.hPow c 2)))                     (instHDiv.hDiv 1 (instHMul.hMul c (instHPow.hPow b 2))))                   (instHDiv.hDiv 1 (instHMul.hMul a (instHPow.hPow c 2))))                 (instHDiv.hDiv 1 (instHMul.hMul c (instHPow.hPow a 2))))               (instHDiv.hDiv 1 (instHMul.hMul a (instHPow.hPow b 2))))             (instHDiv.hDiv 1 (instHMul.hMul b (instHPow.hPow a 2))))           (instHDiv.hDiv 6 (instHMul.hMul (instHPow.hPow a 2) b))",
+      "NoK1616DiophantineGraphs.sum_log_div_sqrt_ge": "∀ {Q : Real},   Real.instLE.le (instHPow.hPow 10 4) Q →     Real.instLE.le (instHDiv.hDiv Q.sqrt 2)       ((Finset.filter Nat.Prime (Finset.Ioc 0 (Nat.floor Q))).sum fun p => instHDiv.hDiv (Real.log p.cast) p.cast.sqrt)",
+      "NoK1616DiophantineGraphs.sum_log_primes_dvd_le": "∀ (P : Finset Nat),   (∀ (p : Nat), SetLike.instMembership.mem P p → Nat.Prime p) →     ∀ (T s s' : Nat),       And (instLENat.le 1 s) (instLENat.le s T) →         And (instLENat.le 1 s') (instLENat.le s' T) →           Ne s s' →             Real.instLE.le ((Finset.filter (fun p => Eq s.cast s'.cast) P).sum fun p => Real.log p.cast)               (Real.log T.cast)",
+      "NoK1616DiophantineGraphs.sum_log_primes_dvd_two_n": "∀ (n : Int),   Ne n 0 →     ∀ (N : Nat),       Real.instLE.le         ((Finset.filter (fun p => Int.instDvd.dvd p.cast (instHMul.hMul 2 n))               (Finset.filter Nat.Prime (Finset.Ioc 0 N))).sum           fun p => instHDiv.hDiv (Real.log p.cast) p.cast.sqrt)         (instHMul.hMul 2 (Real.log (instHAdd.hAdd 2 (abs n.cast))))",
+      "NoK1616DiophantineGraphs.sum_quadraticChar_mul_add": "∀ {F : Type u_1} [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F],   Ne (ringChar F) 2 →     ∀ (d : F),       Ne d 0 →         Eq           (Finset.univ.sum fun y =>             (MulChar.instFunLike F Int).coe (quadraticChar F) (instHMul.hMul y (instHAdd.hAdd y d)))           (-1)",
+      "NoK1616DiophantineGraphs.sum_quadraticChar_pair": "∀ {F : Type u_1} [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F],   Ne (ringChar F) 2 →     ∀ (n : F),       Ne n 0 →         ∀ {v v' : F},           Ne v 0 →             Ne v' 0 →               Eq                 (Finset.univ.sum fun u =>                   (MulChar.instFunLike F Int).coe (quadraticChar F)                     (instHMul.hMul (instHAdd.hAdd (instHMul.hMul u v) n) (instHAdd.hAdd (instHMul.hMul u v') n)))                 (instHSub.hSub (ite (Eq v v') (Fintype.card F).cast 0)                   (instHMul.hMul ((MulChar.instFunLike F Int).coe (quadraticChar F) v)                     ((MulChar.instFunLike F Int).coe (quadraticChar F) v')))",
+      "NoK1616DiophantineGraphs.sum_sq_charSum_le": "∀ {F : Type u_1} [inst : Field F] [inst_1 : Fintype F] [inst_2 : DecidableEq F],   Ne (ringChar F) 2 →     ∀ (n : F),       Ne n 0 →         ∀ (V : Finset F),           (∀ (v : F), SetLike.instMembership.mem V v → Ne v 0) →             Int.instLEInt.le               (Finset.univ.sum fun u =>                 instHPow.hPow                   (V.sum fun v =>                     (MulChar.instFunLike F Int).coe (quadraticChar F) (instHAdd.hAdd (instHMul.hMul u v) n))                   2)               (instHMul.hMul V.card.cast (Fintype.card F).cast)",
+      "NoK1616DiophantineGraphs.theta_lt_mul_log_four": "∀ {x : Real}, Real.instLE.le 1 x → Real.instLT.lt (Chebyshev.theta x) (instHMul.hMul x (Real.log 4))",
+      "NoK1616DiophantineGraphs.twoLabelSeq_spec": "∀ (b U V X₀ Y₀ : Int),   Int.instLTInt.lt 0 b →     Int.instLEInt.le 1 U →       Int.instLEInt.le 1 V →         Eq (instHSub.hSub (instHPow.hPow U 2) (instHMul.hMul b (instHPow.hPow V 2))) 1 →           Int.instLTInt.lt 0 X₀ →             Int.instLEInt.le 1 Y₀ →               ∀ (k : Nat),                 And (Int.instLTInt.lt 0 (NoK1616DiophantineGraphs.twoLabelSeq b U V X₀ Y₀ k).fst)                   (And                     (Int.instLEInt.le (instHAdd.hAdd k.cast 1) (NoK1616DiophantineGraphs.twoLabelSeq b U V X₀ Y₀ k).snd)                     (Eq                       (instHSub.hSub (instHPow.hPow (NoK1616DiophantineGraphs.twoLabelSeq b U V X₀ Y₀ k).fst 2)                         (instHMul.hMul b (instHPow.hPow (NoK1616DiophantineGraphs.twoLabelSeq b U V X₀ Y₀ k).snd 2)))                       (instHSub.hSub (instHPow.hPow X₀ 2) (instHMul.hMul b (instHPow.hPow Y₀ 2)))))",
+      "NoK1616DiophantineGraphs.twoLabel_b_facts": "∀ (n : Int),   Ne n 0 →     And (Int.instLEInt.le 3 (instHSub.hSub (instHPow.hPow (instHAdd.hAdd n.natAbs.cast 1) 2) n))       (Not (IsSquare (instHSub.hSub (instHPow.hPow (instHAdd.hAdd n.natAbs.cast 1) 2) n)))",
+      "NoK1616DiophantineGraphs.twoLabel_exists_gt": "∀ (n : Int),   Ne n 0 →     ∀ (M : Nat),       Exists fun x =>         And (instLTNat.lt M x)           (And (IsSquare (instHAdd.hAdd (instHMul.hMul 1 x.cast) n))             (IsSquare               (instHAdd.hAdd (instHMul.hMul (instHSub.hSub (instHPow.hPow (instHAdd.hAdd n.natAbs.cast 1) 2) n) x.cast)                 n)))",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": "∀ (n : Int),   Ne n 0 →     Exists fun b =>       And (Eq b.val.cast (instHSub.hSub (instHPow.hPow (instHAdd.hAdd n.natAbs.cast 1) 2) n))         (And (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt 1 b)           (And ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite             (Set.ofPred fun x =>                 And (Set.instMembership.mem ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b) x)                   (And (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt 1 x)                     (instDistribLatticeOfLinearOrder.toSemilatticeInf.lt b x))).Infinite))",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours_nonvacuous": "Exists fun n => Exists fun x => True",
+      "NoK1616DiophantineGraphs.two_labels_infinite": "∀ (n : Int),   Ne n 0 →     Exists fun b =>       And (Eq b.cast (instHSub.hSub (instHPow.hPow (instHAdd.hAdd n.natAbs.cast 1) 2) n))         (And (instLTNat.lt 1 b)           (And             (Set.ofPred fun x =>                 And (instLTNat.lt (Nat.instMax.max b (instHPow.hPow (instHMul.hMul 10 n.natAbs) 6)) x)                   (And (IsSquare (instHAdd.hAdd (instHMul.hMul 1 x.cast) n))                     (IsSquare (instHAdd.hAdd (instHMul.hMul b.cast x.cast) n)))).Infinite             (Set.ofPred fun x =>                 And (instLTNat.lt b x)                   (And (IsSquare (instHAdd.hAdd (instHMul.hMul 1 x.cast) n))                     (IsSquare (instHAdd.hAdd (instHMul.hMul b.cast x.cast) n)))).Infinite))",
+      "NoK1616DiophantineGraphs.two_labels_infinite_nonvacuous": "Exists fun n => Exists fun x => True",
+      "NoK1616DiophantineGraphs.two_le_cube_mul": "∀ {a b : Nat}, instLTNat.lt 0 a → instLTNat.lt a b → instLENat.le 2 (instHMul.hMul (instHPow.hPow a 3) b)",
+      "NoK1616DiophantineGraphs.two_mul_cbrt_fifteen_le": "Real.instLE.le (instHMul.hMul 2 (instHPow.hPow 15 (1 / 3))) 5",
+      "NoK1616DiophantineGraphs.two_not_mem_commonNbrs": "Not (Set.instMembership.mem (NoK1616DiophantineGraphs.commonNbrs 1 1 3 8) 2)",
+      "NoK1616DiophantineGraphs.two_rows_zero": "∀ {β γ b c n x y rbx rby rcx rcy : Real},   Ne n 0 →     Ne b c →       Ne x y →         Eq (instHAdd.hAdd (instHMul.hMul β rbx) (instHMul.hMul γ rcx)) 0 →           Eq (instHAdd.hAdd (instHMul.hMul β rby) (instHMul.hMul γ rcy)) 0 →             Eq (instHPow.hPow rbx 2) (instHAdd.hAdd (instHMul.hMul b x) n) →               Eq (instHPow.hPow rby 2) (instHAdd.hAdd (instHMul.hMul b y) n) →                 Eq (instHPow.hPow rcx 2) (instHAdd.hAdd (instHMul.hMul c x) n) →                   Eq (instHPow.hPow rcy 2) (instHAdd.hAdd (instHMul.hMul c y) n) → And (Eq β 0) (Eq γ 0)",
+      "NoK1616DiophantineGraphs.upsilon_bounds": "∀ (a₀ a₁ a₂ : Int),   Int.instLTInt.lt a₀ a₁ →     Int.instLTInt.lt a₁ a₂ →       And (Real.instLT.lt 1 (NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂))         (Real.instLT.lt (NoK1616DiophantineGraphs.bennettUpsilon a₀ a₁ a₂)           (instHDiv.hDiv (instHPow.hPow (instHSub.hSub a₂ a₀).cast 3) 2))",
+      "NoK1616DiophantineGraphs.vandermonde_lt": "∀ {x y z : Real},   Real.instLT.lt 0 x →     Real.instLT.lt x y →       Real.instLT.lt y z →         Real.instLT.lt           (abs             (instHMul.hMul               (instHMul.hMul (instHSub.hSub (instHDiv.hDiv 1 y) (instHDiv.hDiv 1 x))                 (instHSub.hSub (instHDiv.hDiv 1 z) (instHDiv.hDiv 1 y)))               (instHSub.hSub (instHDiv.hDiv 1 z) (instHDiv.hDiv 1 x))))           (instHDiv.hDiv 1 (instHMul.hMul (instHPow.hPow x 2) y))"
+    },
+    "verify_axiom_queries_count": 153,
+    "trusted_definition_surface": [
+      "NoK1616DiophantineGraphs.BennettTheorem32 (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.BennettTheorem32._proof_1 (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.bennettLambda (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.bennettLambda._proof_1 (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.bennettUpsilon (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.commonNbrs (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.diophantineGraph (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_1 (NoK1616DiophantineGraphs.Sanity)",
+      "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_2 (NoK1616DiophantineGraphs.Sanity)",
+      "NoK1616DiophantineGraphs.lowNbrs (NoK1616DiophantineGraphs.Edges)",
+      "NoK1616DiophantineGraphs.nbrsIn (NoK1616DiophantineGraphs.Edges)",
+      "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_1 (NoK1616DiophantineGraphs.Sanity)",
+      "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_2 (NoK1616DiophantineGraphs.Sanity)",
+      "NoK1616DiophantineGraphs.shiftGraph (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.shiftGraph._proof_1 (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.shiftGraph._proof_2 (NoK1616DiophantineGraphs.Defs)",
+      "NoK1616DiophantineGraphs.sqrtDet (NoK1616DiophantineGraphs.Determinant)",
+      "NoK1616DiophantineGraphs.twoLabelSeq (NoK1616DiophantineGraphs.TwoLabels)",
+      "NoK1616DiophantineGraphs.twoLabelSeq._f (NoK1616DiophantineGraphs.TwoLabels)",
+      "_private.NoK1616DiophantineGraphs.TwoLabels.0.NoK1616DiophantineGraphs.twoLabelSeq.match_1 (NoK1616DiophantineGraphs.TwoLabels)"
+    ],
+    "custom_definition_count": 20,
+    "spec_comparator_checked": 23,
+    "spec_comparator_theorems_checked": 13,
+    "spec_comparator_definitions_checked": 10,
+    "spec_helpers_compared": [],
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "NoK1616DiophantineGraphs.large_common_neighbours": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (n : ℤ), n ≠ 0 → ∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.ncard ≤ 13",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.ncard ≤ 13",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": "∀ (n : ℤ) (a b c x : ℕ+), a < b → b < c → c < x → (↑x ∈ NoK1616DiophantineGraphs.commonNbrs n ↑a ↑b ↑c ↔ (NoK1616DiophantineGraphs.shiftGraph n).Adj a x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj b x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj c x)",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)",
+      "NoK1616DiophantineGraphs.diophantineGraph_free": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ∀ (V : Finset ℕ+), ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)",
+      "NoK1616DiophantineGraphs.problem_6_5_negative": "NoK1616DiophantineGraphs.BennettTheorem32 → ¬∀ (t : ℕ), 0 < t → ∃ (V : Finset ℕ+), (completeBipartiteGraph (Fin t) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)",
+      "NoK1616DiophantineGraphs.no_square_product_sets": "NoK1616DiophantineGraphs.BennettTheorem32 → ¬∃ (A : Finset ℕ) (B : Finset ℕ), A.card = 16 ∧ B.card = 16 ∧ (∀ x ∈ A, 0 < x) ∧ (∀ y ∈ B, 0 < y) ∧ ∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + 1)",
+      "NoK1616DiophantineGraphs.bipartite_square_bound": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (n : ℤ), n ≠ 0 → ∀ (A B : Finset ℕ), A.Nonempty → B.Nonempty → (∀ x ∈ A, 0 < x) → (∀ y ∈ B, 0 < y) → (∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + n)) → min ↑A.card ↑B.card ≤ 34153 * Real.log (2 + |↑n|)",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (V : Finset ℕ+), ↑(NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard ≤ 2 * ↑V.card + 15 ^ (1 / 3) * ↑V.card ^ (5 / 3)",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": "NoK1616DiophantineGraphs.BennettTheorem32 → ∀ (V : Finset ℕ+), ∃ (k : ℕ), ↑k ≤ 5 + 5 * ↑V.card ^ (2 / 3) ∧ (NoK1616DiophantineGraphs.diophantineGraph V).Colorable k",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": "∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ+), ↑↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite ∧ {x : ℕ+ | x ∈ (NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b ∧ 1 < x ∧ b < x}.Infinite",
+      "NoK1616DiophantineGraphs.two_labels_infinite": "∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ), ↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ {x : ℕ | max b ((10 * n.natAbs) ^ 6) < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite ∧ {x : ℕ | b < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite",
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": "NoK1616DiophantineGraphs.BennettTheorem32 → (∀ (n : ℤ), n ≠ 0 → ∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs n a b c ∧ max c ((10 * n.natAbs) ^ 6) < x}.ncard ≤ 13) ∧ (∀ (a b c : ℕ), 0 < a → a < b → b < c → {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.Finite ∧ {x : ℕ | x ∈ NoK1616DiophantineGraphs.commonNbrs 1 a b c ∧ c < x}.ncard ≤ 13) ∧ (∀ (n : ℤ) (a b c x : ℕ+), a < b → b < c → c < x → (↑x ∈ NoK1616DiophantineGraphs.commonNbrs n ↑a ↑b ↑c ↔ (NoK1616DiophantineGraphs.shiftGraph n).Adj a x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj b x ∧ (NoK1616DiophantineGraphs.shiftGraph n).Adj c x)) ∧ (∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)) ∧ (∀ (s t : ℕ), 16 ≤ s → 16 ≤ t → ∀ (V : Finset ℕ+), ¬(completeBipartiteGraph (Fin s) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)) ∧ (¬∀ (t : ℕ), 0 < t → ∃ (V : Finset ℕ+), (completeBipartiteGraph (Fin t) (Fin t)).IsContained (NoK1616DiophantineGraphs.diophantineGraph V)) ∧ (¬∃ (A : Finset ℕ) (B : Finset ℕ), A.card = 16 ∧ B.card = 16 ∧ (∀ x ∈ A, 0 < x) ∧ (∀ y ∈ B, 0 < y) ∧ ∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + 1)) ∧ (∀ (n : ℤ), n ≠ 0 → ∀ (A B : Finset ℕ), A.Nonempty → B.Nonempty → (∀ x ∈ A, 0 < x) → (∀ y ∈ B, 0 < y) → (∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + n)) → min ↑A.card ↑B.card ≤ 34153 * Real.log (2 + |↑n|)) ∧ (∀ (V : Finset ℕ+), ↑(NoK1616DiophantineGraphs.diophantineGraph V).edgeSet.ncard ≤ 2 * ↑V.card + 15 ^ (1 / 3) * ↑V.card ^ (5 / 3)) ∧ (∀ (V : Finset ℕ+), ∃ (k : ℕ), ↑k ≤ 5 + 5 * ↑V.card ^ (2 / 3) ∧ (NoK1616DiophantineGraphs.diophantineGraph V).Colorable k) ∧ (∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ+), ↑↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ ((NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b).Infinite ∧ {x : ℕ+ | x ∈ (NoK1616DiophantineGraphs.shiftGraph n).commonNeighbors 1 b ∧ 1 < x ∧ b < x}.Infinite) ∧ ∀ (n : ℤ), n ≠ 0 → ∃ (b : ℕ), ↑b = (↑n.natAbs + 1) ^ 2 - n ∧ 1 < b ∧ {x : ℕ | max b ((10 * n.natAbs) ^ 6) < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite ∧ {x : ℕ | b < x ∧ IsSquare (1 * ↑x + n) ∧ IsSquare (↑b * ↑x + n)}.Infinite"
+    },
+    "statement_sha256": {
+      "NoK1616DiophantineGraphs.large_common_neighbours": "5f26ec221c538239594662f4b131b5c67b6c1b987624a8d66bf222ede1e26624",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": "dc741e0dbc78315f246d1bbc4a2da3c3cf92425dc8ade59492dd2824f3ea5316",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": "3a9fbfaafaba8e8f6608459e26c5c8d16122be69b9fdee28fbfd31dee762995b",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": "888011356bed8beb5fe69ea8c47b57ed74ce0f04faf280a2fb70e68e0a94c943",
+      "NoK1616DiophantineGraphs.diophantineGraph_free": "5d1c5621f7c1c345ea59a5cbaaf4961556e99309e6987541b0c3592b59d6463a",
+      "NoK1616DiophantineGraphs.problem_6_5_negative": "73873a459df9e1e1f7e2ace0fa393ba2c6994b965d0bbb08aa02cb614a73bcb9",
+      "NoK1616DiophantineGraphs.no_square_product_sets": "8340ee76748064fd5aafa33ad93f5e4284d7564176c5ae5782c0d8a918f3aad6",
+      "NoK1616DiophantineGraphs.bipartite_square_bound": "be924432628d0c495b4499ebbc6adb72e477d4e10c0cb041cdf9c3ab23e7b1ed",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": "2486bbc44e690835287420916b8bae54032b276d82672087d54beb80508ed4b2",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": "75c3d3e30f5b86dfdc1a3156a5f390e3223c4ff5d54f37d8761f5c86b939bed2",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": "741d63601fe72604b6bfb0bc1045fdd3240187d0257c448f0670c2679bd89471",
+      "NoK1616DiophantineGraphs.two_labels_infinite": "4d5a5530700cb6312ee1cfa538dd4b5f5ada05c50eb42865d5794a34a602aeca",
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": "a2fc3006d9211925e1cb155a98a4168af0631db96c2983dd5fe5c9fb4df2892e"
+    },
+    "binders": {
+      "NoK1616DiophantineGraphs.large_common_neighbours": 8,
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": 6,
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": 8,
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": 4,
+      "NoK1616DiophantineGraphs.diophantineGraph_free": 5,
+      "NoK1616DiophantineGraphs.problem_6_5_negative": 0,
+      "NoK1616DiophantineGraphs.no_square_product_sets": 0,
+      "NoK1616DiophantineGraphs.bipartite_square_bound": 9,
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": 1,
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": 1,
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": 2,
+      "NoK1616DiophantineGraphs.two_labels_infinite": 2,
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": 0
+    },
+    "witness_coverage": {
+      "NoK1616DiophantineGraphs.large_common_neighbours": "required",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": "required",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": "required",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": "required",
+      "NoK1616DiophantineGraphs.diophantineGraph_free": "required",
+      "NoK1616DiophantineGraphs.problem_6_5_negative": "inapplicable",
+      "NoK1616DiophantineGraphs.no_square_product_sets": "inapplicable",
+      "NoK1616DiophantineGraphs.bipartite_square_bound": "required",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": "inapplicable",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": "inapplicable",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": "required",
+      "NoK1616DiophantineGraphs.two_labels_infinite": "required",
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": "inapplicable"
+    },
+    "nonvacuity": {
+      "NoK1616DiophantineGraphs.large_common_neighbours": "∃ (n : ℤ) (_ : n ≠ 0) (a : ℕ) (b : ℕ) (c : ℕ) (_ : 0 < a) (_ : a < b) (_ : b < c), True",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": "∃ (a : ℕ) (b : ℕ) (c : ℕ) (_ : 0 < a) (_ : a < b) (_ : b < c), True",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": "∃ (n : ℤ) (a : ℕ+) (b : ℕ+) (c : ℕ+) (x : ℕ+) (_ : a < b) (_ : b < c) (_ : c < x), True",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": "∃ (s : ℕ) (t : ℕ) (_ : 16 ≤ s) (_ : 16 ≤ t), True",
+      "NoK1616DiophantineGraphs.diophantineGraph_free": "∃ (s : ℕ) (t : ℕ) (_ : 16 ≤ s) (_ : 16 ≤ t) (V : Finset ℕ+), True",
+      "NoK1616DiophantineGraphs.problem_6_5_negative": "True",
+      "NoK1616DiophantineGraphs.no_square_product_sets": "True",
+      "NoK1616DiophantineGraphs.bipartite_square_bound": "∃ (n : ℤ) (_ : n ≠ 0) (A : Finset ℕ) (B : Finset ℕ) (_ : A.Nonempty) (_ : B.Nonempty) (_ : ∀ x ∈ A, 0 < x) (_ : ∀ y ∈ B, 0 < y) (_ : ∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + n)), True",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": "∃ (V : Finset ℕ+), True",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": "∃ (V : Finset ℕ+), True",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": "∃ (n : ℤ) (_ : n ≠ 0), True",
+      "NoK1616DiophantineGraphs.two_labels_infinite": "∃ (n : ℤ) (_ : n ≠ 0), True",
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": "True"
+    },
+    "witnesses": {
+      "NoK1616DiophantineGraphs.bipartite_square_bound": [
+        "NoK1616DiophantineGraphs.bipartite_square_bound_nonvacuous"
+      ],
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": [
+        "NoK1616DiophantineGraphs.common_neighbours_shift_one_nonvacuous"
+      ],
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": [],
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": [],
+      "NoK1616DiophantineGraphs.diophantineGraph_free": [
+        "NoK1616DiophantineGraphs.diophantineGraph_free_nonvacuous"
+      ],
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": [],
+      "NoK1616DiophantineGraphs.large_common_neighbours": [
+        "NoK1616DiophantineGraphs.large_common_neighbours_nonvacuous"
+      ],
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj": [
+        "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj_nonvacuous"
+      ],
+      "NoK1616DiophantineGraphs.no_square_product_sets": [],
+      "NoK1616DiophantineGraphs.problem_6_5_negative": [],
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": [
+        "NoK1616DiophantineGraphs.shiftGraph_one_free_nonvacuous"
+      ],
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours": [
+        "NoK1616DiophantineGraphs.two_labels_common_neighbours_nonvacuous",
+        "NoK1616DiophantineGraphs.two_labels_infinite_nonvacuous"
+      ],
+      "NoK1616DiophantineGraphs.two_labels_infinite": [
+        "NoK1616DiophantineGraphs.two_labels_common_neighbours_nonvacuous",
+        "NoK1616DiophantineGraphs.two_labels_infinite_nonvacuous"
+      ]
+    },
+    "surface": [
+      "NoK1616DiophantineGraphs.commonNbrs",
+      "NoK1616DiophantineGraphs.BennettTheorem32",
+      "NoK1616DiophantineGraphs.bennettLambda",
+      "NoK1616DiophantineGraphs.bennettUpsilon",
+      "NoK1616DiophantineGraphs.shiftGraph",
+      "NoK1616DiophantineGraphs.diophantineGraph"
+    ],
+    "domain_model_surface": [
+      "NoK1616DiophantineGraphs.commonNbrs",
+      "NoK1616DiophantineGraphs.BennettTheorem32",
+      "NoK1616DiophantineGraphs.bennettLambda",
+      "NoK1616DiophantineGraphs.bennettUpsilon",
+      "NoK1616DiophantineGraphs.shiftGraph",
+      "NoK1616DiophantineGraphs.diophantineGraph"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NoK1616DiophantineGraphs.BennettTheorem32",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NoK1616DiophantineGraphs.bennettLambda",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "NoK1616DiophantineGraphs.bennettUpsilon",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NoK1616DiophantineGraphs.bipartite_square_bound",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NoK1616DiophantineGraphs.common_neighbours_shift_one",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "NoK1616DiophantineGraphs.diophantineGraph_colorable",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NoK1616DiophantineGraphs.diophantineGraph_edges",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NoK1616DiophantineGraphs.diophantine_graphs_main",
+        "details": [
+          "Real.log",
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NoK1616DiophantineGraphs.large_common_neighbours",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.diophantineGraph",
+          "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_1",
+          "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_2"
+        ],
+        "name": "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three",
+        "statement": "(NoK1616DiophantineGraphs.diophantineGraph {1, 3, 8}).Adj ⟨1, NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_1⟩ ⟨3, NoK1616DiophantineGraphs.diophantineGraph_adj_one_three._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.diophantineGraph",
+          "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_1",
+          "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_2"
+        ],
+        "name": "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two",
+        "statement": "¬(NoK1616DiophantineGraphs.diophantineGraph {1, 2}).Adj ⟨1, NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_1⟩ ⟨2, NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj_nonvacuous",
+        "statement": "∃ (n : ℤ) (a : ℕ+) (b : ℕ+) (c : ℕ+) (x : ℕ+) (_ : a < b) (_ : b < c) (_ : c < x), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.large_common_neighbours_nonvacuous",
+        "statement": "∃ (n : ℤ) (_ : n ≠ 0) (a : ℕ) (b : ℕ) (c : ℕ) (_ : 0 < a) (_ : a < b) (_ : b < c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.diophantineGraph_free_nonvacuous",
+        "statement": "∃ (s : ℕ) (t : ℕ) (_ : 16 ≤ s) (_ : 16 ≤ t) (V : Finset ℕ+), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.diophantineGraph_colorable_nonvacuous",
+        "statement": "∃ (V : Finset ℕ+), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.common_neighbours_shift_one_nonvacuous",
+        "statement": "∃ (a : ℕ) (b : ℕ) (c : ℕ) (_ : 0 < a) (_ : a < b) (_ : b < c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.bennettUpsilon"
+        ],
+        "name": "NoK1616DiophantineGraphs.bennettUpsilon_zero_one_two",
+        "statement": "NoK1616DiophantineGraphs.bennettUpsilon 0 1 2 = 4 / 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.two_labels_infinite_nonvacuous",
+        "statement": "∃ (n : ℤ) (_ : n ≠ 0), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.shiftGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.shiftGraph_neg_one_adj_one_two",
+        "statement": "(NoK1616DiophantineGraphs.shiftGraph (-1)).Adj 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.bennettUpsilon"
+        ],
+        "name": "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three_ne",
+        "statement": "NoK1616DiophantineGraphs.bennettUpsilon 0 2 3 ≠ 9 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.bennettLambda"
+        ],
+        "name": "NoK1616DiophantineGraphs.one_lt_bennettLambda",
+        "statement": "1 < NoK1616DiophantineGraphs.bennettLambda 0 1 2 1000"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.shiftGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.shiftGraph_adj_iff",
+        "statement": "∀ (n : ℤ) (u v : ℕ+), (NoK1616DiophantineGraphs.shiftGraph n).Adj u v ↔ u ≠ v ∧ IsSquare (↑↑u * ↑↑v + n)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.diophantineGraph_edges_nonvacuous",
+        "statement": "∃ (V : Finset ℕ+), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.shiftGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.not_shiftGraph_one_adj_one_two",
+        "statement": "¬(NoK1616DiophantineGraphs.shiftGraph 1).Adj 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.two_labels_common_neighbours_nonvacuous",
+        "statement": "∃ (n : ℤ) (_ : n ≠ 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.bennettUpsilon",
+          "NoK1616DiophantineGraphs.bennettLambda"
+        ],
+        "name": "NoK1616DiophantineGraphs.bennett_zero_one_two",
+        "statement": "NoK1616DiophantineGraphs.BennettTheorem32 → (130 * ↑1000 * NoK1616DiophantineGraphs.bennettUpsilon 0 1 2)⁻¹ * |↑1| ^ (-NoK1616DiophantineGraphs.bennettLambda 0 1 2 1000) < max |√(1 + ↑0 / ↑1000) - ↑1 / ↑1| (max |√(1 + ↑1 / ↑1000) - ↑1 / ↑1| |√(1 + ↑2 / ↑1000) - ↑1 / ↑1|)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.shiftGraph_one_free_nonvacuous",
+        "statement": "∃ (s : ℕ) (t : ℕ) (_ : 16 ≤ s) (_ : 16 ≤ t), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.diophantineGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_diophantineGraph",
+        "statement": "(completeBipartiteGraph (Fin 2) (Fin 2)).IsContained (NoK1616DiophantineGraphs.diophantineGraph {1, 3, 8, 120})"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.shiftGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.not_shiftGraph_three_adj_self",
+        "statement": "¬(NoK1616DiophantineGraphs.shiftGraph 3).Adj 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.bennettUpsilon"
+        ],
+        "name": "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three",
+        "statement": "NoK1616DiophantineGraphs.bennettUpsilon 0 2 3 = 36 / 5"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.shiftGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.shiftGraph_one_adj_one_three",
+        "statement": "(NoK1616DiophantineGraphs.shiftGraph 1).Adj 1 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.commonNbrs"
+        ],
+        "name": "NoK1616DiophantineGraphs.two_not_mem_commonNbrs",
+        "statement": "2 ∉ NoK1616DiophantineGraphs.commonNbrs 1 1 3 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.commonNbrs"
+        ],
+        "name": "NoK1616DiophantineGraphs.one_mem_commonNbrs_neg_one",
+        "statement": "1 ∈ NoK1616DiophantineGraphs.commonNbrs (-1) 1 2 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.BennettTheorem32"
+        ],
+        "name": "NoK1616DiophantineGraphs.bennett_excludes_exact",
+        "statement": "¬(NoK1616DiophantineGraphs.BennettTheorem32 ∧ ∃ (p₀ : ℤ) (p₁ : ℤ) (p₂ : ℤ) (q : ℤ), q ≠ 0 ∧ max |√(1 + ↑0 / ↑1000) - ↑p₀ / ↑q| (max |√(1 + ↑1 / ↑1000) - ↑p₁ / ↑q| |√(1 + ↑2 / ↑1000) - ↑p₂ / ↑q|) = 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "NoK1616DiophantineGraphs.bipartite_square_bound_nonvacuous",
+        "statement": "∃ (n : ℤ) (_ : n ≠ 0) (A : Finset ℕ) (B : Finset ℕ) (_ : A.Nonempty) (_ : B.Nonempty) (_ : ∀ x ∈ A, 0 < x) (_ : ∀ y ∈ B, 0 < y) (_ : ∀ x ∈ A, ∀ y ∈ B, IsSquare (↑x * ↑y + n)), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.commonNbrs"
+        ],
+        "name": "NoK1616DiophantineGraphs.zero_not_mem_commonNbrs",
+        "statement": "0 ∉ NoK1616DiophantineGraphs.commonNbrs 1 1 3 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.commonNbrs"
+        ],
+        "name": "NoK1616DiophantineGraphs.mem_commonNbrs_one_three_eight",
+        "statement": "120 ∈ NoK1616DiophantineGraphs.commonNbrs 1 1 3 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NoK1616DiophantineGraphs.bennettLambda"
+        ],
+        "name": "NoK1616DiophantineGraphs.bennettLambda_ne_one",
+        "statement": "NoK1616DiophantineGraphs.bennettLambda 0 1 2 1000 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.diophantineGraph",
+          "NoK1616DiophantineGraphs.shiftGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.diophantineGraph_adj_iff",
+        "statement": "∀ (V : Finset ℕ+) (u v : ↑↑V), (NoK1616DiophantineGraphs.diophantineGraph V).Adj u v ↔ (NoK1616DiophantineGraphs.shiftGraph 1).Adj ↑u ↑v"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NoK1616DiophantineGraphs.shiftGraph"
+        ],
+        "name": "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_shiftGraph_one",
+        "statement": "(completeBipartiteGraph (Fin 2) (Fin 2)).IsContained (NoK1616DiophantineGraphs.shiftGraph 1)"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "NoK1616DiophantineGraphs.bennettUpsilon_zero_one_two",
+        "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three",
+        "NoK1616DiophantineGraphs.bennett_zero_one_two",
+        "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_diophantineGraph",
+        "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_shiftGraph_one",
+        "NoK1616DiophantineGraphs.diophantineGraph_adj_iff",
+        "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three",
+        "NoK1616DiophantineGraphs.mem_commonNbrs_one_three_eight",
+        "NoK1616DiophantineGraphs.one_lt_bennettLambda",
+        "NoK1616DiophantineGraphs.one_mem_commonNbrs_neg_one",
+        "NoK1616DiophantineGraphs.shiftGraph_adj_iff",
+        "NoK1616DiophantineGraphs.shiftGraph_neg_one_adj_one_two",
+        "NoK1616DiophantineGraphs.shiftGraph_one_adj_one_three"
+      ],
+      "negative": [
+        "NoK1616DiophantineGraphs.bennettLambda_ne_one",
+        "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three_ne",
+        "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two",
+        "NoK1616DiophantineGraphs.not_shiftGraph_one_adj_one_two",
+        "NoK1616DiophantineGraphs.not_shiftGraph_three_adj_self",
+        "NoK1616DiophantineGraphs.two_not_mem_commonNbrs",
+        "NoK1616DiophantineGraphs.zero_not_mem_commonNbrs"
+      ]
+    },
+    "cited_hypotheses": [
+      "NoK1616DiophantineGraphs.BennettTheorem32"
+    ],
+    "cited_binders": {
+      "NoK1616DiophantineGraphs.bipartite_square_bound": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.diophantineGraph_edges": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.diophantineGraph_free": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.diophantine_graphs_main": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.large_common_neighbours": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.no_square_product_sets": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.problem_6_5_negative": [
+        "hB"
+      ],
+      "NoK1616DiophantineGraphs.shiftGraph_one_free": [
+        "hB"
+      ]
+    }
+  },
+  "target": "NoK1616DiophantineGraphs",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "NoK1616DiophantineGraphs/Sanity.lean",
+  "source_files": 14,
+  "sources_sha256": "de2cb78aa5150c926741559ff65f2f0345eb5d68e8e015f0c4ec837e066854f0",
+  "per_file_sha256": {
+    "NoK1616DiophantineGraphs.lean": "940c872f4648de05c60228a2e4f139f3074fa7175dfe929eb16d849fc694af93",
+    "NoK1616DiophantineGraphs/Biclique.lean": "c2f37ab04e403b3ab5d6a1a13ed75d1c534a4a4f2ef388cb7be57a773c41cf79",
+    "NoK1616DiophantineGraphs/Bipartite.lean": "b2a3da0f022f20f7c7641a9abe67d9e49e1671c8961b142e4a1861f7ff8e2638",
+    "NoK1616DiophantineGraphs/Defs.lean": "a50b5e20eab2f5c451b0c96686b9c66c83da94730b20106939ad96066eb043b5",
+    "NoK1616DiophantineGraphs/Determinant.lean": "59e2552dcd81a5e950a1527f17fdaa6bf8dfdc29877df33f151f85c9213a5166",
+    "NoK1616DiophantineGraphs/Edges.lean": "aa7f335b49d644eaab46316db2b787f2dc5a4226df1a8ee1bd5bc9217e39e423",
+    "NoK1616DiophantineGraphs/Growth.lean": "0414d25b9567be4ff6906adb9e55ad59d77582966079e569358e6e22a98afb28",
+    "NoK1616DiophantineGraphs/Main.lean": "6b0a38fc0070491b8033a54479e08e6a1d511e004b12045c813a0f95496eb1fc",
+    "NoK1616DiophantineGraphs/Residues.lean": "ab3f855f7ffe11629afe9c17bb6793969c73b9a300bfcd3062a4015d6b80bfa3",
+    "NoK1616DiophantineGraphs/Sanity.lean": "3d3bfc6c781b6452ad7ff62b66ad979025578da90e720b80d9c449032d83cb66",
+    "NoK1616DiophantineGraphs/Sieve.lean": "b973088de6726497d0fb903a8d928e50639b91e856e854cbc9bcae24104373c2",
+    "NoK1616DiophantineGraphs/ThreeLabels.lean": "f7f6a79e3c2a0ff072d064cbdac80fbfb189cbd665b7d17d8a63b1eb5f298fbb",
+    "NoK1616DiophantineGraphs/TwoLabels.lean": "813a90e00255cf3e0b9a826b374a05d7f5cec3abd8fa13b2e75c4a6a84c60925",
+    "NoK1616DiophantineGraphs/Verify.lean": "0b4d3076bfe1ceb1b9d06c7ebf982138f1d8601ee3f4fe1b62dc0f0b8d1cef17"
+  },
+  "inputs_sha256": {
+    "NoK1616DiophantineGraphs/Verify.lean": "0b4d3076bfe1ceb1b9d06c7ebf982138f1d8601ee3f4fe1b62dc0f0b8d1cef17",
+    "NoK1616DiophantineGraphs.lean": "940c872f4648de05c60228a2e4f139f3074fa7175dfe929eb16d849fc694af93",
+    "NoK1616DiophantineGraphs/Biclique.lean": "c2f37ab04e403b3ab5d6a1a13ed75d1c534a4a4f2ef388cb7be57a773c41cf79",
+    "NoK1616DiophantineGraphs/Bipartite.lean": "b2a3da0f022f20f7c7641a9abe67d9e49e1671c8961b142e4a1861f7ff8e2638",
+    "NoK1616DiophantineGraphs/Defs.lean": "a50b5e20eab2f5c451b0c96686b9c66c83da94730b20106939ad96066eb043b5",
+    "NoK1616DiophantineGraphs/Determinant.lean": "59e2552dcd81a5e950a1527f17fdaa6bf8dfdc29877df33f151f85c9213a5166",
+    "NoK1616DiophantineGraphs/Edges.lean": "aa7f335b49d644eaab46316db2b787f2dc5a4226df1a8ee1bd5bc9217e39e423",
+    "NoK1616DiophantineGraphs/Growth.lean": "0414d25b9567be4ff6906adb9e55ad59d77582966079e569358e6e22a98afb28",
+    "NoK1616DiophantineGraphs/Main.lean": "6b0a38fc0070491b8033a54479e08e6a1d511e004b12045c813a0f95496eb1fc",
+    "NoK1616DiophantineGraphs/Residues.lean": "ab3f855f7ffe11629afe9c17bb6793969c73b9a300bfcd3062a4015d6b80bfa3",
+    "NoK1616DiophantineGraphs/Sanity.lean": "3d3bfc6c781b6452ad7ff62b66ad979025578da90e720b80d9c449032d83cb66",
+    "NoK1616DiophantineGraphs/Sieve.lean": "b973088de6726497d0fb903a8d928e50639b91e856e854cbc9bcae24104373c2",
+    "NoK1616DiophantineGraphs/ThreeLabels.lean": "f7f6a79e3c2a0ff072d064cbdac80fbfb189cbd665b7d17d8a63b1eb5f298fbb",
+    "NoK1616DiophantineGraphs/TwoLabels.lean": "813a90e00255cf3e0b9a826b374a05d7f5cec3abd8fa13b2e75c4a6a84c60925",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "165858eb9e17de03e67e48574fa6a8622f351e2e49219d1cb4550d98d12fb75f"
+  },
+  "per_file_code_signatures": {
+    "NoK1616DiophantineGraphs.lean": {
+      "code_sha256": "f527e56c6647a10ab7d2e25f93bebb7c112e59e0a0d63f263b58df4e0399ad45",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Biclique.lean": {
+      "code_sha256": "40e775dd15eec5c945fc42022e9718c08f580fc1e89625fd47e09f08f98083b7",
+      "code_lines": 76,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Bipartite.lean": {
+      "code_sha256": "c229652d876b500f3f71e342771891ff732e8d5fee6b0a1cb73530a37c603dbd",
+      "code_lines": 356,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Defs.lean": {
+      "code_sha256": "6df4e72dfddabc658560e739e0759365a11ff595e36f4c31cfd46dde055eda7f",
+      "code_lines": 34,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Determinant.lean": {
+      "code_sha256": "0dd89675ac8f63e8d5fbea492af608e999f8bf8731972ba70eaa60ca398ae802",
+      "code_lines": 662,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          285,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          425,
+          false,
+          "decl_doc"
+        ],
+        [
+          460,
+          false,
+          "decl_doc"
+        ],
+        [
+          474,
+          false,
+          "mod_doc"
+        ],
+        [
+          474,
+          false,
+          "decl_doc"
+        ],
+        [
+          478,
+          false,
+          "decl_doc"
+        ],
+        [
+          502,
+          false,
+          "decl_doc"
+        ],
+        [
+          518,
+          false,
+          "decl_doc"
+        ],
+        [
+          551,
+          false,
+          "decl_doc"
+        ],
+        [
+          574,
+          false,
+          "decl_doc"
+        ],
+        [
+          577,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "decl_doc"
+        ],
+        [
+          644,
+          false,
+          "mod_doc"
+        ],
+        [
+          644,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Edges.lean": {
+      "code_sha256": "576060fd6db44afc2f4a926482698f3adf6a563c6d3e493c71d3b267988ac8d8",
+      "code_lines": 266,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Growth.lean": {
+      "code_sha256": "17cd5c5a6715c5b7d0612f26a80f2d6269a616b6a8561180ff532404069ec3f8",
+      "code_lines": 730,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          429,
+          false,
+          "decl_doc"
+        ],
+        [
+          435,
+          false,
+          "decl_doc"
+        ],
+        [
+          474,
+          false,
+          "decl_doc"
+        ],
+        [
+          524,
+          false,
+          "decl_doc"
+        ],
+        [
+          540,
+          false,
+          "decl_doc"
+        ],
+        [
+          633,
+          false,
+          "decl_doc"
+        ],
+        [
+          674,
+          false,
+          "decl_doc"
+        ],
+        [
+          689,
+          false,
+          "decl_doc"
+        ],
+        [
+          716,
+          false,
+          "decl_doc"
+        ],
+        [
+          721,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Main.lean": {
+      "code_sha256": "653729537f1f7d56b766fba1a21c2d52a2ab6bb874a7d894ea6cb13c685450e6",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Residues.lean": {
+      "code_sha256": "2ac597690fbbd88b7edd27dc121cde4da714abf0f20c4ce23b834dde5323a4d9",
+      "code_lines": 195,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Sanity.lean": {
+      "code_sha256": "3498c8beae8a877db4d439583333d186298382d9b6d99688078e2aa5ba0e2a52",
+      "code_lines": 124,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "mod_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Sieve.lean": {
+      "code_sha256": "134385e511f9f02e5c3eb646dea4ec7e7ca6c2334c6a80f50f268705517ca45c",
+      "code_lines": 185,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "mod_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/ThreeLabels.lean": {
+      "code_sha256": "4e4f1c7db01e7d83b332b0b6939bdfeb3432adf79cabb484cacafb6e37351184",
+      "code_lines": 221,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "mod_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "mod_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/TwoLabels.lean": {
+      "code_sha256": "4c628b41828910e010e510025673fbcdc8927e34be16c995aac56d72a45a47f2",
+      "code_lines": 129,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NoK1616DiophantineGraphs/Verify.lean": {
+      "code_sha256": "b2d03e186cd6ea94a594fb0cfe2627cd60f1466ac2143c5f7a51dc56007a913a",
+      "code_lines": 155,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "165858eb9e17de03e67e48574fa6a8622f351e2e49219d1cb4550d98d12fb75f",
+    "lakefile.toml": "a8ba4980220a342cf30829bad62929370556e372e59b00d3c1955f076224d226"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "NoK1616DiophantineGraphs.diophantineGraph_adj_one_three",
+      "NoK1616DiophantineGraphs.not_diophantineGraph_adj_one_two",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_iff_adj_nonvacuous",
+      "NoK1616DiophantineGraphs.large_common_neighbours_nonvacuous",
+      "NoK1616DiophantineGraphs.diophantineGraph_free_nonvacuous",
+      "NoK1616DiophantineGraphs.diophantineGraph_colorable_nonvacuous",
+      "NoK1616DiophantineGraphs.common_neighbours_shift_one_nonvacuous",
+      "NoK1616DiophantineGraphs.bennettUpsilon_zero_one_two",
+      "NoK1616DiophantineGraphs.two_labels_infinite_nonvacuous",
+      "NoK1616DiophantineGraphs.shiftGraph_neg_one_adj_one_two",
+      "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three_ne",
+      "NoK1616DiophantineGraphs.one_lt_bennettLambda",
+      "NoK1616DiophantineGraphs.shiftGraph_adj_iff",
+      "NoK1616DiophantineGraphs.diophantineGraph_edges_nonvacuous",
+      "NoK1616DiophantineGraphs.not_shiftGraph_one_adj_one_two",
+      "NoK1616DiophantineGraphs.two_labels_common_neighbours_nonvacuous",
+      "NoK1616DiophantineGraphs.bennett_zero_one_two",
+      "NoK1616DiophantineGraphs.shiftGraph_one_free_nonvacuous",
+      "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_diophantineGraph",
+      "NoK1616DiophantineGraphs.not_shiftGraph_three_adj_self",
+      "NoK1616DiophantineGraphs.bennettUpsilon_zero_two_three",
+      "NoK1616DiophantineGraphs.shiftGraph_one_adj_one_three",
+      "NoK1616DiophantineGraphs.two_not_mem_commonNbrs",
+      "NoK1616DiophantineGraphs.one_mem_commonNbrs_neg_one",
+      "NoK1616DiophantineGraphs.bennett_excludes_exact",
+      "NoK1616DiophantineGraphs.bipartite_square_bound_nonvacuous",
+      "NoK1616DiophantineGraphs.zero_not_mem_commonNbrs",
+      "NoK1616DiophantineGraphs.mem_commonNbrs_one_three_eight",
+      "NoK1616DiophantineGraphs.bennettLambda_ne_one",
+      "NoK1616DiophantineGraphs.diophantineGraph_adj_iff",
+      "NoK1616DiophantineGraphs.completeBipartite_two_two_isContained_shiftGraph_one"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 13,
+    "negative_tests": 7,
+    "errors": []
+  }
+}
