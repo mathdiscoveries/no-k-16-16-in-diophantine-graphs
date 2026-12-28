@@ -1,0 +1,51 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "first_squares",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "second_squares",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "third_squares",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "first": {
+      "auxiliary": false,
+      "key": "first",
+      "note": "Positive Pell term for the pair 1 and 3",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "middleRoot": {
+      "auxiliary": false,
+      "key": "middleRoot",
+      "note": "Second positive step, root of w plus one",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "third": {
+      "auxiliary": false,
+      "key": "third",
+      "note": "Positive Pell term for the pair 1 and 3",
+      "ratio": null,
+      "raw": "1680",
+      "tex": "1680",
+      "word": "one thousand six hundred eighty"
+    }
+  }
+}
