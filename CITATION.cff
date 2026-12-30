@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "No Diophantine graph contains K_{16,16}: three labels have at most 13 large common neighbours"
+title: "No K_{16,16} in Diophantine graphs"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
