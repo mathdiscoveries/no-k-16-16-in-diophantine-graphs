@@ -9,14 +9,26 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 ## What rests on a program
 
-The paper's list of its claims ties no statement to a program.
+Programs may also serve as cross-checks. A cross-check repeats a result established independently.
+
+| Statement | Proof and assumptions | Program and role |
+| --- | --- | --- |
+| Let $n$ be a nonzero integer and $a<b<c$ positive integers. Put $T=(10\|n\|)^6$ and $H=\max\{c,T\}$. The members of $N_n(a,b,c)$ strictly above $H$ form a finite set of size at most $13$. | Lean proof assuming Bennett, Thm. 3.2 Nonzero integer shift and three increasing positive integers. Bennett’s simultaneous approximation theorem is assumed. | none named |
+| For positive integers $a<b<c$, the members of $N_1(a,b,c)$ strictly above $c$ form a finite set of size at most $13$. | Lean proof assuming Bennett, Thm. 3.2 Three increasing positive integers and shift one. Bennett’s simultaneous approximation theorem is assumed. | none named |
+| For $s,t\ge16$ the graph $G_1$ contains no $K_{s,t}$, even as an ordinary subgraph. | Lean proof assuming Bennett, Thm. 3.2 Each part has at least sixteen vertices. Bennett’s simultaneous approximation theorem is assumed. | none named |
+| For any finite set $V$ of positive integers and all $s,t\ge16$, the induced graph $D(V)$ contains no $K_{s,t}$ as a subgraph. | Lean proof assuming Bennett, Thm. 3.2 Finite positive label set and both parts of size at least sixteen. Bennett’s simultaneous approximation theorem is assumed. | none named |
+| For $n\ne0$ integral, let $A,B$ be nonempty finite sets of positive integers, possibly overlapping, with $uv+n$ square for all $u\in A,v\in B$. Then \[ \min\{\|A\|,\|B\|\}\le34153\log(2+\|n\|), \] where the logarithm is natural. | Lean proof assuming Bennett, Thm. 3.2 Nonzero integer shift and two nonempty finite positive label sets with every shifted cross product square, allowing overlap. Bennett’s simultaneous approximation theorem is assumed. | none named |
+| For any finite set $V$ of positive integers, with $m=\|V\|$, the graph $D(V)$ has at most $2m+15^{1/3}m^{5/3}$ edges. | Lean proof assuming Bennett, Thm. 3.2 Any finite set of positive integers, including the empty set. Bennett’s simultaneous approximation theorem is assumed. | none named |
+| For every such $V$, including the empty set, $D(V)$ has a proper vertex colouring with some integer number of colours $k\le5+5m^{2/3}$. | Lean proof assuming Bennett, Thm. 3.2 A finite positive label set of arbitrary cardinality. Bennett’s simultaneous approximation theorem is assumed. | none named |
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+Start Python programs with `python3` from the directory containing the program.
+The timed programs ran in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+The timed runs used Python 3.11.2.
 The Python import scan found no third-party imports.
 
-These files belong to the edition 2026-12-28-v3 of the paper.
+These files belong to the edition 2026-12-30-v4 of the paper.
 
 ## Checksums
 
