@@ -10,11 +10,15 @@ natural logarithm, and $p$ always denotes a prime in Section 5. All definitions
 In particular, for positive integers $a<b<c$,
 $$\mathcal N_n(a,b,c)=\{x\in\mathbb Z_{>0}: ax+n,\ bx+n,\ cx+n \text{ are squares}\}.$$
 
-The only result used without proof is a theorem of Bennett on simultaneous
-rational approximation (Theorem 3.1 below), quoted with its exact hypotheses.
-Everything else (a determinant estimate, a quadratic character sum,
-Gallagher's larger sieve, Chebyshev-type prime bounds, Pell's equation) is
-proved here.
+The only specialized result taken from the literature without proof is a
+theorem of Bennett on simultaneous rational approximation (Theorem 3.1 below),
+quoted with its exact hypotheses. The auxiliary lemmas (a determinant estimate,
+a quadratic character sum, Gallagher's larger sieve, Chebyshev-type prime
+bounds, Pell's equation) are proved here. Standard textbook facts are used
+without proof, among them the mean value theorem and Rolle's theorem, the
+Cauchy–Schwarz and Hölder inequalities, Legendre's formula for the exponent of
+a prime in a factorial, and the basic properties of the quadratic character of
+$\mathbb F_p$.
 
 **Plan.**
 Section 1: elementary facts on divided differences.
