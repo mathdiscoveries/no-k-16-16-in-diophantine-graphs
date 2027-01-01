@@ -591,7 +591,13 @@ reduces to the finite divisor problem $(X-mY)(X+mY)=-na(b-a)$;
 agreement with brute force for all $x\le10^6$) found at most
 $2$ elements above $c$ and at most $1$ above $\max\{c,(10|n|)^6\}$ for every
 triple; the external script re-checks each of the $66\,623$ recorded elements above
-$c$ exactly and recomputes these maxima. This search is evidence only; the
+$c$ exactly and recomputes these maxima. For $ab=m^2$ the right side
+$-na(b-a)$ is not $0$ and $X+mY>0$, so $X=(u+v)/2$ and $Y=(v-u)/(2m)$ for one of
+the finitely many factorizations $uv=-na(b-a)$ with $v>0$. The external script runs
+through all of them for the $401$ pairs $a<b\le300$ with $ab$ a square and all
+$1\le|n|\le8$: every positive integer $x$ obtained is at most $368$, and the elements above the largest
+label that arise for triples containing such a pair are exactly the $36$
+recorded for those triples. This search is evidence only; the
 theorems do not depend on it.
 
 ## References
