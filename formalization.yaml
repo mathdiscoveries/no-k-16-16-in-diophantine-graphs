@@ -31,17 +31,17 @@ sources:
       - "A. Pongrácz"
     id: "https://arxiv.org/abs/2410.20120"
     type: paper
-    location: "Problem 6.5, arXiv PDF p. 15; https://doi.org/10.1112/jlms.70163"
-    relationship: background
+    location: "Theorem 2.1(iii) and Problem 6.5, arXiv PDF p. 15; https://doi.org/10.1112/jlms.70163"
+    relationship: adapts
     author_endorsement: n/a
-    note: "Asks whether K_{t,t} is a subgraph of a Diophantine graph for every t. Also published in J. London Math. Soc., doi:10.1112/jlms.70163."
+    note: "Asks whether K_{t,t} is a subgraph of a Diophantine graph for every t. Theorem 2.1(iii) gives, at shift one, infinitely many common neighbours of any two labels with different squarefree parts, in particular 1 and 3. Using Pell's equation, two_labels_common_neighbours and two_labels_infinite extend the case of 1 and 3 to the labels 1 and (|n| + 1)^2 - n for every nonzero integer n. Also published in J. London Math. Soc., doi:10.1112/jlms.70163."
   - title: "On the number of solutions of simultaneous Pell equations"
     authors:
       - "M. A. Bennett"
     id: "https://doi.org/10.1515/crll.1998.049"
     type: paper
     location: "Theorem 3.2; J. reine angew. Math. 498 (1998), 173-199"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
     note: "Theorem 3.2 is the hypothesis BennettTheorem32, assumed and not proved. It is used only in the proof of the growth bound."
   - title: "Bipartite Diophantine tuples and their applications"
@@ -70,9 +70,19 @@ sources:
     id: "https://arxiv.org/abs/2504.04354"
     type: paper
     location: "Theorem 2.7 and Lemma 3.4 (Bugeaud and Gyarmati, On generalizations of a problem of Diophantus, Lemma 4), https://doi.org/10.1112/jlms.70499"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Allows squares but bounds the labels by N. Also published in J. London Math. Soc., doi:10.1112/jlms.70499."
+    note: "Lemma 3.4 restates the ordered edge bound of Bugeaud and Gyarmati, Lemma 4. Lean does not use the lemma: given the bound 15 of Theorem 1(b), sum_card_lowNbrs_le proves the case needed for the edge bound of Theorem 2(iii) directly, by counting the triples of smaller neighbours of each vertex. Theorem 2.7 allows squares but bounds the labels by N. Also published in J. London Math. Soc., doi:10.1112/jlms.70499."
+  - title: "On generalizations of a problem of Diophantus"
+    authors:
+      - "Y. Bugeaud"
+      - "K. Gyarmati"
+    id: "https://doi.org/10.1215/ijm/1258138502"
+    type: paper
+    location: "Lemma 4; Illinois J. Math. 48 (2004), 1105-1115; read in the authors' copy at https://irma.math.unistra.fr/~bugeaud/travaux/Illinois.pdf, p. 6"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Lemma 4 bounds the edges of a bipartite graph with labelled vertices that contains no K_{r,t} in which the r labels on one side are all smaller than the t labels on the other. With r = 3 and t = 16, applied to two copies of V joined as in D(V), it gives the edge bound of Theorem 2(iii) from the bound 15 of Theorem 1(b). Lean proves this case directly in sum_card_lowNbrs_le, which diophantineGraph_edges_of uses; like the proof of Lemma 4, it counts the smaller neighbours of each vertex."
   - title: "Multiplicatively reducible subsets of shifted perfect k-th powers and bipartite Diophantine tuples"
     authors:
       - "C. H. Yip"
