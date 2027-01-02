@@ -36,7 +36,7 @@
     },
     {
       "path": "NoK1616DiophantineGraphs/receipt.json",
-      "source_sha256": "510be3241a46b1a0b7ca0bb7a50da3ead2d3f5e4701247dc8fb85e35ae16c54d",
+      "source_sha256": "61829beada1bd7fd35a485d73769c2d3f1da6c841ef7dacc3b461a5c3962a27e",
       "source_lines": 2529,
       "reader_sha256": "edf2b7fddf9515e783259e43f7f4958ed455241d688324739e8e3e2f0981c396",
       "reader_lines": 2311,
@@ -46,7 +46,7 @@
       "path": "README.md",
       "source_sha256": "d6ab4d81e51ed6994da87a209476dab21f023c8b5619ef9c209817219d1fcb1b",
       "source_lines": 157,
-      "reader_sha256": "61c4a49c16f45e3ffa7eddea0cb75170adbd1238390d25fa94e43d89dd467299",
+      "reader_sha256": "23d6cb3192f460ffb14573fac0b09d3e84f4425b2f30527ef3d284916110f4b4",
       "reader_lines": 159,
       "summary": "reader checksum note added"
     },
@@ -68,10 +68,10 @@
     },
     {
       "path": "sources/proof.md",
-      "source_sha256": "5a1daaee01b7118f0fdb5f45d965676edbad06f158218b50a1b1e091ee8462de",
-      "source_lines": 613,
-      "reader_sha256": "0d9b8fcc06a4f9bca902ad4ce7a05872896a9632e250a87013f5c10ad0f5cb21",
-      "reader_lines": 615,
+      "source_sha256": "c7e60f9bd4886d5676307e5c2c869489db0e993d0f1e3c54ebe5d2fc361be9e8",
+      "source_lines": 629,
+      "reader_sha256": "0d8c08c55980842a42880999e5a40467f13b5b6058c600b68f581a3073e14fe2",
+      "reader_lines": 631,
       "summary": "standalone reader metadata export"
     }
   ]

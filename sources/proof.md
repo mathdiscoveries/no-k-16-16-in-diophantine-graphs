@@ -184,9 +184,9 @@ $$\lambda=1+\frac{\log(33N\Upsilon)}{\log\Big(1.7N^2\prod_{0\le i<j\le2}(a_i-a_j
 ordering, one of the $a_i$ equal to $0$, $q\neq0$ and $N>M^9$. Some later
 quotations add $M\ge3$; in our application $M\ge4$, so either version
 applies. The factor $q^{-\lambda}$ is printed so. For $q<0$ it is read as
-$|q|^{-\lambda}$, because the exponent is real; replacing $p_i,q$ by $-p_i,-q$
-does not change the left side. The proof below uses the theorem with $q\ge1$
-only.)
+$|q|^{-\lambda}$, because the exponent is real; replacing $p_i,q$ by
+$-p_i,-q$ does not change the left side. The proof below uses the theorem
+with $q\ge1$ only.)
 
 **Proposition 3.2.** Let $a_1<a_2<a_3$ and $b_1<b_2$ be positive integers such
 that $a_ib_j+n$ is a square for $i\in\{1,2,3\}$, $j\in\{1,2\}$. If $a_3\ge7$ and
@@ -574,25 +574,41 @@ $(U,V)=(2,1)$, common neighbours $8,120,1680,\dots$) $\blacksquare$
 The proofs above are complete without computation. The external script and
 the data file `pell_summary.json` that it reads are kept with the finding, in
 its `evidence` folder, and are not part of the Lean package. The external script
-re-checks every numerical inequality used (exponent chains, constants of
-Sections 3 and 5, $g(10^4)$, $g'(10^4)$, $\theta(x)\ge x/2$ on
-$[10^4,2\cdot10^6]$ and $\theta(x)<x\log4$ on $[1,2\cdot10^6]$), the algebraic
-identities (3.1), (3.3) and the identity of
+checks selected numerical inequalities, not every one that occurs above, and some
+of them only at sample points. Among them are the exponent chains of Section 4; for
+Section 3, the constant comparisons $1.7\cdot128/(2\cdot33)>1$ and $260<343$, and,
+at $123$ sample parameter sets $(a_1,a_2,a_3,n,b_1)$ only, $N>M^9$, (3.4),
+$Y>b_1^{1/10}$, $X<b_1^2$, $\Omega<b_1^3$ and $2-\lambda>\frac1{20}$; and, for
+Section 5, several constants, $g(10^4)>1383$, $g'(10^4)>0.1682$,
+$\theta(x)\ge x/2$ on $[10^4,2\cdot10^6]$ and
+$\theta(x)<x\log4$ on $[1,2\cdot10^6]$, where logarithms, roots and $\theta$ are
+computed in binary64 floating point. It also checks the algebraic identities (3.1), (3.3) and the identity of
 Theorem 3 symbolically, Lemma 5.1 exhaustively for all odd primes $p\le23$ and
-all $n\not\equiv0$, Lemmas 2.1–2.2 on random real data in high precision and on
+all $n\not\equiv0$, and Lemmas 2.1–2.2 on $1500$ pseudorandom real configurations and on
 the $14$ grids with $ax+n>0$ among the $20$ integer grids with all nine entries
-squares, $1\le|n|\le8$, labels $\le10^4$ (the other six have $ax+n=0$, and the
-largest ratio of $D^2$ to the applicable bound on the $14$ eligible grids rounds
-to $1.14\cdot10^{-3}$),
-and, for each $n$ with $1\le|n|\le20$, up to three common neighbours $x$ of
-$1$ and $(|n|+1)^2-n$ found with $1\le\sqrt{x+n}\le10000$.
+squares, $1\le|n|\le8$, labels $\le10^4$. The other six have $ax+n=0$, so that
+neither lemma applies to them; on the $14$ eligible grids the largest ratio of
+$D^2$ to an applicable bound rounds to $1.14\cdot10^{-3}$. In the $1500$
+pseudorandom configurations the labels $a,b,c,x,y,z$ are generated as binary64
+numbers and from then on taken as the exact rational numbers they represent:
+$ij+n$, the hypotheses and the bounds of Lemma 2.2, (2.1) and (2.2) are computed
+in exact rational arithmetic; only then are the radicands and the bounds rounded,
+and the square roots, $D$ and the ratio of $D^2$ to the bound are computed in
+floating point with $80$ decimal digits. There $|D|$
+exceeds $10^{-60}$ times the product of the three diagonal entries, and each
+ratio is less than $1$. (The program carries
+the list of the $20$ grids and does not repeat the enumeration.) For each $n$
+with $1\le|n|\le20$ it also computes the three smallest common neighbours $x$ of
+$1$ and $(|n|+1)^2-n$ with $1\le\sqrt{x+n}\le10000$; there are at least three for
+each of these $n$. (The range leaves out $x+n=0$, that is $x=|n|$ with $n<0$,
+which is a further common neighbour exactly for $n=-6$ and $n=-13$ among these $n$.)
 An exact search over all $1\le|n|\le8$ and all triples $a<b<c\le300$ of
 $\mathcal N_n(a,b,c)\cap[1,10^{60}]$ (for each pair $a<b$, all solutions of
-$X^2-abY^2=-na(b-a)$ with $X=a\sqrt{bx+n}$, $Y=\sqrt{ax+n}$, obtaining,
-for nonsquare $ab$, class representatives by continued fractions and the
-remaining class members by the fundamental unit. For $ab=m^2$, the equation
-reduces to the finite divisor problem $(X-mY)(X+mY)=-na(b-a)$;
-agreement with brute force for all $x\le10^6$) found at most
+$X^2-abY^2=-na(b-a)$ with $X=a\sqrt{bx+n}$, $Y=\sqrt{ax+n}$: for nonsquare $ab$,
+class representatives by continued fractions and the remaining class members by
+the fundamental unit; for $ab=m^2$, where there is neither a periodic continued
+fraction nor a fundamental unit, the equation is the finite divisor problem
+$(X-mY)(X+mY)=-na(b-a)$; agreement with brute force for all $x\le10^6$) found at most
 $2$ elements above $c$ and at most $1$ above $\max\{c,(10|n|)^6\}$ for every
 triple; the external script re-checks each of the $66\,623$ recorded elements above
 $c$ exactly and recomputes these maxima. For $ab=m^2$ the right side
